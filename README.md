@@ -12,12 +12,12 @@ Figure processing requires Python 3.12.7 and the pinned dependencies; it needs n
 py -3.12 -m venv .venv-figures
 .venv-figures/Scripts/Activate.ps1
 python -m pip install -r requirements.txt
-python reproduce.py fetch --repo OWNER/HDVS_BMCS
+python reproduce.py fetch --repo p20190021/HDVS_BMCS
 python reproduce.py figures
 python reproduce.py verify
 ```
 
-Replace `OWNER/HDVS_BMCS` with the public repository name. Alternatively, download the three assets below and run `python reproduce.py fetch --asset-dir DIRECTORY`. `HDVS_GITHUB_REPOSITORY=OWNER/HDVS_BMCS` supplies an optional default. No source or data-path edits are needed. Downloads use ordinary HTTPS and existing proxy settings; exact sizes and SHA-256 digests in `data/assets.json` are checked before installation.
+Replace `p20190021/HDVS_BMCS` with the public repository name. Alternatively, download the three assets below and run `python reproduce.py fetch --asset-dir DIRECTORY`. `HDVS_GITHUB_REPOSITORY=p20190021/HDVS_BMCS` supplies an optional default. No source or data-path edits are needed. Downloads use ordinary HTTPS and existing proxy settings; exact sizes and SHA-256 digests in `data/assets.json` are checked before installation.
 
 | Public release asset | Purpose | Installed path |
 |---|---|---|
@@ -125,20 +125,16 @@ bash attestation/reproduce_hardware.sh prove
 
 Actual retained-proof SDK re-verification passed in 0.376141903 s; the historical 0.381631934 s remains unchanged. This is not new proof generation or current-application attestation. Original bounded 32-GiB wrapping attempts failed and a separate wrapping recovery succeeded; no continuous end-to-end proving timer or fresh-proof-in-32-GiB claim is established. Proof/journal sizes are 356/1152 bytes. The 591,842-gas historical registration is one receipt; K=1/5/10/20 amortization is derived.
 
-## Upload only after approval
-
-Nothing has been uploaded. After approval, run the following PowerShell commands from this folder; replace `OWNER`. Git and authenticated GitHub CLI are required. No licence flag is selected.
-
 ```powershell
 python scripts/build_public_release.py
 git init -b main
 git add .
 git status --short
 git commit -m "Release HDVS-BMCS reproducible research artifact"
-gh repo create OWNER/HDVS_BMCS --public --source . --remote origin --push
+gh repo create p20190021/HDVS_BMCS --public --source . --remote origin --push
 git tag v1.0.0
 git push origin v1.0.0
 gh release create v1.0.0 release_assets/HDVS_BMCS_evidence.zip release_assets/HDVS_BMCS_fresh_checks.zip release_assets/HDVS_BMCS_public_checks.zip release_assets/SHA256SUMS --verify-tag --title "HDVS-BMCS v1.0.0" --notes "Verified research artifact; see README for reproduction commands and qualifications."
 ```
 
-If an empty remote already exists, replace `gh repo create` with `git remote add origin https://github.com/OWNER/HDVS_BMCS.git` and `git push -u origin main`. Review `git status`: no `release_assets/`, `local_only/`, restored data, environments or caches should be staged. Do not upload the optional complete ZIP, `LOCAL_SHA256SUMS` or `release_summary.json`. `documentation/public_source_manifest.json` lists the intended source files; `repository_size.json` records sizes. Existing third-party documentation/notices are retained alongside this single project README.
+If an empty remote already exists, replace `gh repo create` with `git remote add origin https://github.com/p20190021/HDVS_BMCS.git` and `git push -u origin main`. Review `git status`: no `release_assets/`, `local_only/`, restored data, environments or caches should be staged. Do not upload the optional complete ZIP, `LOCAL_SHA256SUMS` or `release_summary.json`. `documentation/public_source_manifest.json` lists the intended source files; `repository_size.json` records sizes. Existing third-party documentation/notices are retained alongside this single project README.
