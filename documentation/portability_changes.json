@@ -1,0 +1,52 @@
+[
+  {
+    "path": "experiments/readiness/legacy_entry.py",
+    "original_sha256": "518b59605d7b0ea6ec1ebea1767dd6071e07b7120ff89d0cc300ddb888eda52f",
+    "portable_sha256": "9a0017455f13a084105b88e90902d434b3e497cf6aab2dae90642c74d7bc7c56"
+  },
+  {
+    "path": "experiments/readiness/tpv.py",
+    "original_sha256": "bc42ddce040dc6ef6c8b326371542f3b1d25dbd017349123a57e65e1b7389d1a",
+    "portable_sha256": "438146fa31984a3c8092f17bdf17bef5fc00dbda3be76223800604f21048bf46"
+  },
+  {
+    "path": "experiments/baselines/hdvs_batch/prepare_candidate.py",
+    "original_sha256": "b44ab94e616b8d8ee5908b320a34f1dbf3c75e2a97fcd1b30a292db56b73dce4",
+    "portable_sha256": "ded0a3815fa2f602039bd3976bea94b4fabe4e4e875eddae5a2fdc2cf560d80e"
+  },
+  {
+    "path": "experiments/baselines/shared/runtime.py",
+    "original_sha256": "f8afb7dd1b6bb7ca1a5b9806625f97e8639dc175bf46ba45aeb5e40f9e3b8468",
+    "portable_sha256": "79c1da5b955f5c74267d1e47b05e1e8fc82b4ca06d9447c59b64fe419a05a0d7"
+  },
+  {
+    "path": "scripts/run_integration_regressions.py",
+    "original_sha256": "f833451244b75663d7f260e12ae9aefa66a0f0ad9bead3bf816a7416c11ee059",
+    "portable_sha256": "521976bc899a138c55211baa780fce82344db728c7881faa6797444f96a2f6db"
+  },
+  {
+    "path": "archive/implementations/pre_phase4_6C/experiments/baselines/hdvs_batch/prepare_candidate.py",
+    "original_sha256": "b44ab94e616b8d8ee5908b320a34f1dbf3c75e2a97fcd1b30a292db56b73dce4",
+    "portable_sha256": "ded0a3815fa2f602039bd3976bea94b4fabe4e4e875eddae5a2fdc2cf560d80e"
+  },
+  {
+    "path": "archive/implementations/pre_phase4_6C/experiments/baselines/shared/runtime.py",
+    "original_sha256": "f8afb7dd1b6bb7ca1a5b9806625f97e8639dc175bf46ba45aeb5e40f9e3b8468",
+    "portable_sha256": "79c1da5b955f5c74267d1e47b05e1e8fc82b4ca06d9447c59b64fe419a05a0d7"
+  },
+  {
+    "path": "results/publication_final/publication_outputs.py",
+    "original_sha256": "738943ca0fde3644917571c71878fe36de0969ce6634e674f797ca8a56cfaf05",
+    "portable_sha256": "e3880414838d610ba19003ed20575250d5f83f7c3a60986d1f6933379d4ee367"
+  },
+  {
+    "path": "results/formal/RQ3/figures/plot_formal_rq3.py",
+    "original_sha256": "db6cdb997d2c3523e8fcb65da13fbc2b0389d50c30d5301299f9c414f6a032c2",
+    "portable_sha256": "0e680cdcf68d34d894ab7e8d2cab8c0316f6d48af1581c8a295b224b05e4d6ac"
+  },
+  {
+    "path": "results/formal/RQ4/figures/plot_formal_rq4.py",
+    "original_sha256": "4f6fc3050a712d5f5d6e57671607a4873622f449bdcd85ad37c5459366b2ab92",
+    "portable_sha256": "035a47f2640bbed19a2baf4f4fbc343ebfb1e297df460138c661b81a1d5ead35"
+  }
+]

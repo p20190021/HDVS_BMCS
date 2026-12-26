@@ -1,0 +1,164 @@
+{
+  "url_from_pinned_sdk_build_rs": "https://sp1-circuits.s3-us-east-2.amazonaws.com/v6.1.0-groth16.tar.gz",
+  "circuit_version": "v6.1.0",
+  "production": true,
+  "expected_archive_bytes": 6211807514,
+  "published_sha256": null,
+  "checksum_note": "No authoritative SHA256 located in pinned installer or HTTP metadata. TLS source-selected official S3 URL and independently computed digest retained. Multipart ETag is not SHA256.",
+  "pre_download_extracted_size": "Not published in installer/HEAD. Reserve 80 GiB; inspect tar member total before extraction; reject above reservation.",
+  "artifact_env_base": "/local-home/hdvs-bmcs-v4e-zkp-attestation/za3/parameters",
+  "resolved_sdk_artifact_directory": "/local-home/hdvs-bmcs-v4e-zkp-attestation/za3/parameters/v6.1.0",
+  "interrupted_prefix": {
+    "path": "/local-home/hdvs-bmcs-v4e-zkp-attestation/za3/downloads/v6.1.0-groth16.interrupted.gz",
+    "bytes": 3003121664,
+    "sha256": "d7f1a81dad599638ef9056cc5e5e85853485118bd83902101bf6e615d7df47b4",
+    "reason": "Host watcher file-sharing failure; resources remained sufficient"
+  },
+  "http_headers": {
+    "x-amz-id-2": "J4gYbp1fgbaT93B6lWdmQlCLAgR/n6TaWkUe+qipHJlB2W9n/9c/XUPJV8et7XsQhpbQYVvSjL4=",
+    "x-amz-request-id": "BH4HMSK9ZAAETFZN",
+    "Server": "AmazonS3",
+    "Date": "Fri, 27 Nov 2026 22:50:58 GMT",
+    "Last-Modified": "Wed, 15 Apr 2026 23:37:14 GMT",
+    "ETag": "\"06c0c00b698a872f5a78cb31056d077b-741\"",
+    "x-amz-server-side-encryption": "AES256",
+    "Accept-Ranges": "bytes",
+    "Content-Range": "bytes 3003121664-6211807513/6211807514",
+    "Content-Type": "application/x-tar",
+    "Content-Length": "3208685850",
+    "Connection": "close"
+  },
+  "archive_bytes": 6211807514,
+  "archive_sha256": "18beebb6cd0cc9b4d4a240ee4f49511da6c2a7e51724bad4232de538a9147810",
+  "download_seconds": 254.657082393,
+  "extracted_member_bytes": 8414996337,
+  "members": [
+    {
+      "name": "._.",
+      "bytes": 163
+    },
+    {
+      "name": ".",
+      "bytes": 0
+    },
+    {
+      "name": "./._groth16_vk.bin",
+      "bytes": 163
+    },
+    {
+      "name": "./groth16_vk.bin",
+      "bytes": 492
+    },
+    {
+      "name": "./._groth16_circuit.bin",
+      "bytes": 163
+    },
+    {
+      "name": "./groth16_circuit.bin",
+      "bytes": 2437991441
+    },
+    {
+      "name": "./._SP1VerifierGroth16.sol",
+      "bytes": 163
+    },
+    {
+      "name": "./SP1VerifierGroth16.sol",
+      "bytes": 3236
+    },
+    {
+      "name": "./._groth16_pk.bin",
+      "bytes": 163
+    },
+    {
+      "name": "./groth16_pk.bin",
+      "bytes": 5862173061
+    },
+    {
+      "name": "./._Groth16Verifier.sol",
+      "bytes": 163
+    },
+    {
+      "name": "./Groth16Verifier.sol",
+      "bytes": 26770
+    },
+    {
+      "name": "./._constraints.json",
+      "bytes": 163
+    },
+    {
+      "name": "./constraints.json",
+      "bytes": 111997113
+    },
+    {
+      "name": "./._groth16_witness.json",
+      "bytes": 163
+    },
+    {
+      "name": "./groth16_witness.json",
+      "bytes": 2802920
+    }
+  ],
+  "extracted_files": {
+    "._SP1VerifierGroth16.sol": {
+      "bytes": 163,
+      "sha256": "a8d7edcaf5cde6ccdb9d056770ecd3edadcdd9010dad9d9b61e026f4732cd0e0"
+    },
+    "constraints.json": {
+      "bytes": 111997113,
+      "sha256": "1fb0b3d5f59c45b8f41973b111604aba2402db3c8e887074300ab8d164def92b"
+    },
+    "Groth16Verifier.sol": {
+      "bytes": 26770,
+      "sha256": "d5e777120d9f675aefcc8c0c8786d4043acb8e063646e60818564b44fb2ec457"
+    },
+    "._groth16_circuit.bin": {
+      "bytes": 163,
+      "sha256": "a8d7edcaf5cde6ccdb9d056770ecd3edadcdd9010dad9d9b61e026f4732cd0e0"
+    },
+    "._.": {
+      "bytes": 163,
+      "sha256": "a8d7edcaf5cde6ccdb9d056770ecd3edadcdd9010dad9d9b61e026f4732cd0e0"
+    },
+    "groth16_pk.bin": {
+      "bytes": 5862173061,
+      "sha256": "c3760e0e3b58487f8704680d5b3ad32a9fbca9f3cb0749d69055c4f1271ca167"
+    },
+    "._Groth16Verifier.sol": {
+      "bytes": 163,
+      "sha256": "a8d7edcaf5cde6ccdb9d056770ecd3edadcdd9010dad9d9b61e026f4732cd0e0"
+    },
+    "groth16_circuit.bin": {
+      "bytes": 2437991441,
+      "sha256": "d6a66be2702206e2b1a20bebf7096142864feac9e399a309e5e6e00353264cbc"
+    },
+    "SP1VerifierGroth16.sol": {
+      "bytes": 3236,
+      "sha256": "48e1db5baca3b102242ebd88280b3689a088076688146cd0d98876f5dacb76d0"
+    },
+    "._groth16_vk.bin": {
+      "bytes": 163,
+      "sha256": "a8d7edcaf5cde6ccdb9d056770ecd3edadcdd9010dad9d9b61e026f4732cd0e0"
+    },
+    "._groth16_pk.bin": {
+      "bytes": 163,
+      "sha256": "a8d7edcaf5cde6ccdb9d056770ecd3edadcdd9010dad9d9b61e026f4732cd0e0"
+    },
+    "groth16_vk.bin": {
+      "bytes": 492,
+      "sha256": "4388a21c687fdd5f218d7e3d13190cac4c5355818d3605fd5fb811df468ee696"
+    },
+    "groth16_witness.json": {
+      "bytes": 2802920,
+      "sha256": "ee2ac8e094712a87ec3b0dc50ed39704aa90ee066ce4c5bf6160d54f04014c94"
+    },
+    "._constraints.json": {
+      "bytes": 163,
+      "sha256": "a8d7edcaf5cde6ccdb9d056770ecd3edadcdd9010dad9d9b61e026f4732cd0e0"
+    },
+    "._groth16_witness.json": {
+      "bytes": 163,
+      "sha256": "a8d7edcaf5cde6ccdb9d056770ecd3edadcdd9010dad9d9b61e026f4732cd0e0"
+    }
+  },
+  "groth16_vk_exactly_matches_sdk_embedded": true
+}

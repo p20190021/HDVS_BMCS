@@ -1,0 +1,12 @@
+{
+  "scope": "orchestrator confirmation seed selection only",
+  "reason": "Preserve native FORMAL/MEASURED-only selector while retaining warmup checkpoints for resume. Otherwise resolver sees 11 entries, not 10.",
+  "production_and_measurements_unchanged": true,
+  "activation": "activated on next resumed process after observed gate failure; no confirmation was dispatched",
+  "before_sha256": "71e7b80e8ddb61696049a4fbd764a58b996f92b9b813a84c992a88f030af6222",
+  "after_sha256": "7b95af5b501d45f11dbbb113cb265324892bc2dcf5b977887d78ca3e11d7d3c1",
+  "verified_candidates": 11,
+  "measured_candidates": 10,
+  "actual_confirmation_attempts_before_fix": 0,
+  "activated_utc_ns": 1797176619730734200
+}

@@ -1,0 +1,8 @@
+{
+  "experiment": "RQ3-adjudication-references",
+  "warmup": false,
+  "status": "PASS",
+  "utc_start_ns": 1797189149619634400,
+  "utc_end_ns": 1797190940282438300,
+  "elapsed_seconds": 1790.6626249998808
+}

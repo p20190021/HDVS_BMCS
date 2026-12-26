@@ -1,0 +1,144 @@
+{
+  "profile": "solc0.8.30/viaIR/runs200/Shanghai",
+  "lower_optimizer_runs_used": false,
+  "deployments": {
+    "1": [
+      {
+        "contract": "SP1Verifier",
+        "address": "0x9B08123179d7348A261A7419a077C8f843a094EA",
+        "transaction": "5cc8f7abd20104054df50a0e48b49670bb7e1c903de7b571305d60edb0ecba75",
+        "gas_used": 1508005,
+        "creation_bytes": 6756,
+        "constructor_abi_bytes": 0,
+        "initcode_bytes": 6756,
+        "deployment_calldata_bytes": 6756,
+        "runtime_bytes": 6728,
+        "remaining_runtime_bytes": 17848,
+        "original_verifier": true
+      },
+      {
+        "contract": "NitroEnclaveVerifier",
+        "address": "0x8Ad14B335a07cb2Daa25aAA3ccDb80364b8484cd",
+        "transaction": "87285f536d9767dc055b8ac0e12f035dff45c979fa5e687be0dd861100de9120",
+        "gas_used": 2895267,
+        "creation_bytes": 13431,
+        "constructor_abi_bytes": 128,
+        "initcode_bytes": 13559,
+        "deployment_calldata_bytes": 13559,
+        "runtime_bytes": 12886,
+        "remaining_runtime_bytes": 11690,
+        "original_verifier": true
+      },
+      {
+        "source": "hdvs_batch/candidate/BRSC.sol",
+        "address": "0xB18418aC87Ca34E65474d8e218027B595346B1c4",
+        "runtime_bytes": 21439,
+        "creation_bytes": 21601,
+        "full_initcode_bytes": 21633,
+        "runtime_headroom": 3137,
+        "transaction": "3d316738f29381c8debfe1d7d3171b8a585def91206c774333c6129268234a05"
+      },
+      {
+        "source": "hdvs_batch/candidate/TSSC.sol",
+        "address": "0x92917DCb5577D74298A268D672B293074a94d083",
+        "runtime_bytes": 24542,
+        "creation_bytes": 24694,
+        "full_initcode_bytes": 24694,
+        "runtime_headroom": 34,
+        "transaction": "4ab289afbf7b61bdbd7d6c2946044c540e6793939b811f9653a8b89bffc95d90",
+        "deployment": "direct BRSC CREATE; outer createTask calldata separate"
+      }
+    ],
+    "2": [
+      {
+        "contract": "SP1Verifier",
+        "address": "0x9bC48E660Ee53Ab9E8165362cE82416F058E55fD",
+        "transaction": "8ba61744e95fc42e5d8511ad94ff2363bb6173f7277c21c56255870928a45a25",
+        "gas_used": 1508005,
+        "creation_bytes": 6756,
+        "constructor_abi_bytes": 0,
+        "initcode_bytes": 6756,
+        "deployment_calldata_bytes": 6756,
+        "runtime_bytes": 6728,
+        "remaining_runtime_bytes": 17848,
+        "original_verifier": true
+      },
+      {
+        "contract": "NitroEnclaveVerifier",
+        "address": "0xa5b00795AC41290bE9b840706e886b0F78A1327e",
+        "transaction": "91f001cfb21f46a2f06cb8c544765df2797155e5b1938cc89c1bc6504a04b00e",
+        "gas_used": 2895267,
+        "creation_bytes": 13431,
+        "constructor_abi_bytes": 128,
+        "initcode_bytes": 13559,
+        "deployment_calldata_bytes": 13559,
+        "runtime_bytes": 12886,
+        "remaining_runtime_bytes": 11690,
+        "original_verifier": true
+      },
+      {
+        "source": "hdvs_batch/candidate/BRSC.sol",
+        "address": "0xDa1BeEF3b18eafbf4792e0c0dD7B87bc1c908984",
+        "runtime_bytes": 21439,
+        "creation_bytes": 21601,
+        "full_initcode_bytes": 21633,
+        "runtime_headroom": 3137,
+        "transaction": "7cb6f54146d06f18338a78377c5d7ff6b48d05bcd39f5772487e9f2874cfdd77"
+      },
+      {
+        "source": "hdvs_batch/candidate/TSSC.sol",
+        "address": "0x10D59c711BB6c3051cf5095bE91acf61A006754a",
+        "runtime_bytes": 24542,
+        "creation_bytes": 24694,
+        "full_initcode_bytes": 24694,
+        "runtime_headroom": 34,
+        "transaction": "0d9dd8f56af42ef7a99890a2925fbbf8b6fb3d78f4fc9c400d8928ea112269d5",
+        "deployment": "direct BRSC CREATE; outer createTask calldata separate"
+      }
+    ]
+  },
+  "runs": {
+    "1": {
+      "aggregate_file_bytes": 15680,
+      "concurrent_flow_overlap_ms": null,
+      "privacy": {
+        "TMK_unavailable": true,
+        "original_recovery_interface": false,
+        "private_key_export_interface": false,
+        "validation_runs": 1,
+        "pid": 14372
+      }
+    },
+    "2": {
+      "aggregate_file_bytes": 15680,
+      "concurrent_flow_overlap_ms": 27.7156,
+      "privacy": {
+        "TMK_unavailable": true,
+        "original_recovery_interface": false,
+        "private_key_export_interface": false,
+        "validation_runs": 1,
+        "pid": 49048
+      }
+    }
+  },
+  "candidate_progression_runtime_bytes": [
+    24705,
+    24621,
+    24581,
+    24542
+  ],
+  "current": {
+    "BRSC": {
+      "runtime_bytes": 21439,
+      "creation_bytes": 21601,
+      "full_initcode_bytes": 21633,
+      "runtime_headroom": 3137
+    },
+    "TSSC": {
+      "runtime_bytes": 24542,
+      "creation_bytes": 24694,
+      "full_initcode_bytes": 24694,
+      "runtime_headroom": 34
+    }
+  }
+}

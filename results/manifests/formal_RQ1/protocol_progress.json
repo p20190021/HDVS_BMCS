@@ -1,0 +1,8 @@
+{
+  "experiment": "RQ1.1-boundaries",
+  "phase": "MEASURED",
+  "status": "FAILED",
+  "started_utc_ns": 1797096279915617800,
+  "returncode": 1,
+  "completed_utc_ns": 1797097195748490400
+}

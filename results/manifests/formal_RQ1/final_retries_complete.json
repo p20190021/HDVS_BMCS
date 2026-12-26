@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "retried_only": [
+    "RQ1.1-boundaries-c13-HDVS-M-i0",
+    "RQ1.1-boundaries-c16-HDVS-M-i0"
+  ],
+  "selected_observations": 1417,
+  "previous_successes_preserved": 1415
+}

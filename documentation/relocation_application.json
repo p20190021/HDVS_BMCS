@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "command_exit": 0,
+  "source_access": "Original workspace blocked; relocated application source only",
+  "scenario": "matching",
+  "publishers": 2,
+  "subscribers": 2,
+  "summary": {
+    "status": "PASS",
+    "workload": {
+      "NRP": 2,
+      "NR": 2,
+      "NS": 2,
+      "NE": 1,
+      "m": 2,
+      "n": 2
+    },
+    "failed_operation": null,
+    "actual_consumptions": 2,
+    "mandatory_verifications": 1,
+    "adjudications": 0,
+    "conservation_error_wei": 0
+  }
+}

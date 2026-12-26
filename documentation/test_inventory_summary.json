@@ -1,0 +1,61 @@
+{
+  "attempt_counts": {
+    "archived:SUCCESS": 2237,
+    "archived:FAILED": 20,
+    "fresh:FAILED": 3,
+    "fresh:SUCCESS": 1411,
+    "archived-supporting:RETAINED_RECORD": 604,
+    "executable-tests:NOT_RERUN_FOR_PUBLIC_PACKAGING": 24
+  },
+  "cases": 4339,
+  "archived_logical_paths_original": 20716,
+  "archived_logical_paths_released": 20716,
+  "fresh_paths": 9601,
+  "omitted_experimental_attempts": [],
+  "excluded_nonexperimental_material": "Internal documents, repeated workbooks, dependencies, caches, private journals; see redaction ledger.",
+  "not_claimed": "Executable-only tests without retained historical test logs are not asserted as executed or passed.",
+  "by_collection": {
+    "archived": 2257,
+    "fresh": 1414,
+    "archived-supporting": 604,
+    "executable-tests": 24,
+    "catalog-without-attempt-identity": 3,
+    "public-packaging": 9,
+    "hardware-functional-subcase": 28
+  },
+  "by_terminal_status": {
+    "SUCCESS": 2237,
+    "FAILED": 20
+  },
+  "identity_coverage": {
+    "original_formal_attempts": 2256,
+    "released_formal_attempts": 2256,
+    "missing": []
+  },
+  "catalog_without_execution_record": [
+    {
+      "trial_id": "RQ1.3-evidence-c6-HDVS-i0",
+      "configuration": {
+        "publishers": 6,
+        "subscribers": 3,
+        "epochs": 1,
+        "rows": 5,
+        "columns": 10,
+        "sigma": 1,
+        "smt": 5000,
+        "mtv": 6666,
+        "candidates": 6,
+        "scenario": "unavailable",
+        "family": "evidence"
+      },
+      "handler": "guard",
+      "status": "NO_EXECUTED_RECORD_IN_ACCEPTED_ARCHIVE"
+    }
+  ],
+  "fresh_identity_count": 1414,
+  "scope_qualification": "Final frozen experimental inventory and retained historical attestation records. Earlier development/environment-only checks without individual raw logs are not asserted as executed or passed. All retained test functions are explicitly marked with execution status.",
+  "public_packaging_successful_attempts": 4,
+  "public_packaging_resolved_failures": 5,
+  "hardware_functional_subcases": 28,
+  "restored_previously_omitted_hardware_drivers": 6
+}

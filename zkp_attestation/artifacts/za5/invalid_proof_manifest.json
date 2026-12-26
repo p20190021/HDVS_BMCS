@@ -1,0 +1,7 @@
+{
+  "source_proof_sha256": "3e7d412dc922933f29c8b69dda0ad533db808f78a69b2db3a84b0e30124abe1e",
+  "invalid_proof_sha256": "966f7e77bdd53b8f267525ed7e5fe720c4778027c41cb676e087730521de551f",
+  "byte_offset": 355,
+  "xor": 1,
+  "selector_unchanged": true
+}

@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "operation": "Actual SP1 6.1.0 SDK verification of retained genuine hardware proof",
+  "fresh_proof_generation": false,
+  "verification_seconds": 0.376141903,
+  "byte_comparison": {
+    "proof.evm.bin": {
+      "unchanged": true,
+      "bytes": 356,
+      "sha256": "3e7d412dc922933f29c8b69dda0ad533db808f78a69b2db3a84b0e30124abe1e"
+    },
+    "proof.sdk.bin": {
+      "unchanged": true,
+      "bytes": 2847,
+      "sha256": "7f9a70e42dd18889528b398820e11922fe31e4d9685d9460a805a689402d38c4"
+    },
+    "journal.abi": {
+      "unchanged": true,
+      "bytes": 1152,
+      "sha256": "d6f21bf05343cff1d3ea5f7043bd113d653a59ddda0ba810d258821a5b2ac5f1"
+    }
+  }
+}

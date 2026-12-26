@@ -1,0 +1,302 @@
+{
+  "status": "PASS",
+  "selected_measured_successes": {
+    "RQ1": 1417,
+    "RQ2": 120,
+    "RQ3": 373,
+    "RQ4": 250
+  },
+  "numerical_publisher_rows_compared": 5160,
+  "financial_audits_rechecked": 3,
+  "accepted_claims": 40,
+  "independent_verifications": 40,
+  "incorrect_claims": 30,
+  "failed_attempts_retained": 20,
+  "failures": [
+    {
+      "trial_id": "RQ1.1-boundaries-c13-HDVS-M-i0",
+      "RQ": "RQ1",
+      "trial_kind": "MEASURED",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/HDVS_BMCS/HDVS-M/RQ1.1-boundaries-c13-HDVS-M-i0/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "ValueError",
+        "failure_class": "execution_failure",
+        "locations": [
+          {
+            "file": "experiments\\instrumentation\\run.py",
+            "line": 41,
+            "function": "execute_one"
+          },
+          {
+            "file": "experiments\\instrumentation\\hdvs.py",
+            "line": 42,
+            "function": "run"
+          },
+          {
+            "file": "experiments\\baselines\\shared\\fixture.py",
+            "line": 31,
+            "function": "form_common"
+          },
+          {
+            "file": "src\\protocol\\foundations.py",
+            "line": 77,
+            "function": "sensing_requirements"
+          }
+        ]
+      }
+    },
+    {
+      "trial_id": "RQ1.1-boundaries-c16-HDVS-M-i0",
+      "RQ": "RQ1",
+      "trial_kind": "MEASURED",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/HDVS_BMCS/HDVS-M/RQ1.1-boundaries-c16-HDVS-M-i0/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "ValueError",
+        "failure_class": "execution_failure",
+        "locations": [
+          {
+            "file": "experiments\\instrumentation\\run.py",
+            "line": 41,
+            "function": "execute_one"
+          },
+          {
+            "file": "experiments\\instrumentation\\hdvs.py",
+            "line": 42,
+            "function": "run"
+          },
+          {
+            "file": "experiments\\baselines\\shared\\fixture.py",
+            "line": 31,
+            "function": "form_common"
+          },
+          {
+            "file": "src\\protocol\\foundations.py",
+            "line": 77,
+            "function": "sensing_requirements"
+          }
+        ]
+      }
+    },
+    {
+      "trial_id": "RQ3-reference-confirmations-c2-MOCV-i0",
+      "RQ": "RQ3",
+      "trial_kind": "MEASURED",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/MOCV/MOCV/RQ3-reference-confirmations-c2-MOCV-i0/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "AssertionError",
+        "failure_class": "gas_limit"
+      }
+    },
+    {
+      "trial_id": "RQ3-reference-confirmations-c3-MOCV-i0",
+      "RQ": "RQ3",
+      "trial_kind": "MEASURED",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/MOCV/MOCV/RQ3-reference-confirmations-c3-MOCV-i0/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "AssertionError",
+        "failure_class": "gas_limit"
+      }
+    },
+    {
+      "trial_id": "RQ3-reference-confirmations-c4-MOCV-i0",
+      "RQ": "RQ3",
+      "trial_kind": "MEASURED",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/MOCV/MOCV/RQ3-reference-confirmations-c4-MOCV-i0/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "AssertionError",
+        "failure_class": "gas_limit"
+      }
+    },
+    {
+      "trial_id": "RQ3-reference-confirmations-c5-MOCV-i0",
+      "RQ": "RQ3",
+      "trial_kind": "MEASURED",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/MOCV/MOCV/RQ3-reference-confirmations-c5-MOCV-i0/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "AssertionError",
+        "failure_class": "gas_limit"
+      }
+    },
+    {
+      "trial_id": "RQ3-reference-confirmations-c6-MOCV-i0",
+      "RQ": "RQ3",
+      "trial_kind": "MEASURED",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/MOCV/MOCV/RQ3-reference-confirmations-c6-MOCV-i0/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "AssertionError",
+        "failure_class": "gas_limit"
+      }
+    },
+    {
+      "trial_id": "RQ4-epoch-schedules-c0-MOCV-i0",
+      "RQ": "RQ4",
+      "trial_kind": "MEASURED",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/MOCV/MOCV/RQ4-epoch-schedules-c0-MOCV-i0/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "AssertionError",
+        "failure_class": "gas_limit"
+      }
+    },
+    {
+      "trial_id": "RQ4-epoch-schedules-c0-MOCV-i1",
+      "RQ": "RQ4",
+      "trial_kind": "MEASURED",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/MOCV/MOCV/RQ4-epoch-schedules-c0-MOCV-i1/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "AssertionError",
+        "failure_class": "gas_limit"
+      }
+    },
+    {
+      "trial_id": "RQ4-epoch-schedules-c0-MOCV-i2",
+      "RQ": "RQ4",
+      "trial_kind": "MEASURED",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/MOCV/MOCV/RQ4-epoch-schedules-c0-MOCV-i2/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "AssertionError",
+        "failure_class": "gas_limit"
+      }
+    },
+    {
+      "trial_id": "RQ4-epoch-schedules-c0-MOCV-i3",
+      "RQ": "RQ4",
+      "trial_kind": "MEASURED",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/MOCV/MOCV/RQ4-epoch-schedules-c0-MOCV-i3/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "AssertionError",
+        "failure_class": "gas_limit"
+      }
+    },
+    {
+      "trial_id": "RQ4-epoch-schedules-c0-MOCV-i4",
+      "RQ": "RQ4",
+      "trial_kind": "MEASURED",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/MOCV/MOCV/RQ4-epoch-schedules-c0-MOCV-i4/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "AssertionError",
+        "failure_class": "gas_limit"
+      }
+    },
+    {
+      "trial_id": "RQ4-epoch-schedules-c0-MOCV-i5",
+      "RQ": "RQ4",
+      "trial_kind": "MEASURED",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/MOCV/MOCV/RQ4-epoch-schedules-c0-MOCV-i5/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "AssertionError",
+        "failure_class": "gas_limit"
+      }
+    },
+    {
+      "trial_id": "RQ4-epoch-schedules-c0-MOCV-i6",
+      "RQ": "RQ4",
+      "trial_kind": "MEASURED",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/MOCV/MOCV/RQ4-epoch-schedules-c0-MOCV-i6/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "AssertionError",
+        "failure_class": "gas_limit"
+      }
+    },
+    {
+      "trial_id": "RQ4-epoch-schedules-c0-MOCV-i7",
+      "RQ": "RQ4",
+      "trial_kind": "MEASURED",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/MOCV/MOCV/RQ4-epoch-schedules-c0-MOCV-i7/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "AssertionError",
+        "failure_class": "gas_limit"
+      }
+    },
+    {
+      "trial_id": "RQ4-epoch-schedules-c0-MOCV-i8",
+      "RQ": "RQ4",
+      "trial_kind": "MEASURED",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/MOCV/MOCV/RQ4-epoch-schedules-c0-MOCV-i8/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "AssertionError",
+        "failure_class": "gas_limit"
+      }
+    },
+    {
+      "trial_id": "RQ4-epoch-schedules-c0-MOCV-i9",
+      "RQ": "RQ4",
+      "trial_kind": "MEASURED",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/MOCV/MOCV/RQ4-epoch-schedules-c0-MOCV-i9/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "AssertionError",
+        "failure_class": "gas_limit"
+      }
+    },
+    {
+      "trial_id": "warmup-RQ3-scalability-0-MOCV",
+      "RQ": "RQ3",
+      "trial_kind": "WARMUP",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/MOCV/MOCV/warmup-RQ3-scalability-0-MOCV/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "ValueError",
+        "failure_class": "execution_failure"
+      }
+    },
+    {
+      "trial_id": "warmup-RQ3-scalability-2-MOCV",
+      "RQ": "RQ3",
+      "trial_kind": "WARMUP",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/MOCV/MOCV/warmup-RQ3-scalability-2-MOCV/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "ReadTimeout",
+        "failure_class": "execution_failure"
+      }
+    },
+    {
+      "trial_id": "warmup-RQ4-epoch-schedules-0-MOCV",
+      "RQ": "RQ4",
+      "trial_kind": "WARMUP",
+      "attempt": 1,
+      "source": "results/formal/phase4_7-v0.9/MOCV/MOCV/warmup-RQ4-epoch-schedules-0-MOCV/attempt-001/status.json",
+      "failure": {
+        "status": "FAILED",
+        "error_type": "AssertionError",
+        "failure_class": "gas_limit"
+      }
+    }
+  ],
+  "policy": "Failed attempts and warmups remain in the evidence archive; they are not successful numerical observations."
+}

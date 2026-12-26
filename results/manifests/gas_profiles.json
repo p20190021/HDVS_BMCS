@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "reference-cap": {
+    "rpc": "http://127.0.0.1:18547",
+    "transaction_gas_cap": 16777216,
+    "block_gas_limit": "read actual every receipt; current30M",
+    "fork": "Shanghai",
+    "native_fusaka": false
+  },
+  "extended-local": {
+    "rpc": "http://127.0.0.1:18548",
+    "transaction_gas_cap": 200000000,
+    "configured_block_gas_limit": 220000000,
+    "fork": "Shanghai",
+    "purpose": "computational characterization only; no L1 deployability claim",
+    "start_command": "tools/bin/ganache-cli.cmd --server.port 18548 --chain.hardfork shanghai --miner.blockGasLimit 220000000 --wallet.totalAccounts 10 --logging.quiet"
+  },
+  "formal_runs_authorized": false
+}

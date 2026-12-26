@@ -1,0 +1,85 @@
+NRP,NS,path,operation,unit,n,median,Q1,Q3,interpretation
+6,1,HDVS,Submission: transformation,accumulated operation ms/trial,10,0.25235,0.24985000000000002,0.2627,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,HDVS,Submission: encryption,accumulated operation ms/trial,10,43.885549999999995,43.00145,44.5161,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,HDVS,Submission: signing,accumulated operation ms/trial,10,40.029349999999994,39.811775,40.376975,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,HDVS,Submission: SP authentication,accumulated operation ms/trial,10,52.16655,52.028800000000004,53.7047,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,HDVS,Submission: aggregation,accumulated operation ms/trial,10,0.2015,0.189325,0.2104,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,HDVS,Submission: IPFS publication,accumulated operation ms/trial,10,38.850350000000006,34.168525,46.410325,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,HDVS,Validation: evidence/CID reference,accumulated operation ms/trial,10,6.4612,6.427474999999999,6.596125,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,HDVS,Validation: IPFS retrieval,accumulated operation ms/trial,10,9.2295,8.797899999999998,14.447750000000001,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,HDVS,Validation: publisher authentication,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,HDVS,Validation: extraction/decoding,accumulated operation ms/trial,10,0.6356999999999999,0.623075,0.6619499999999999,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,HDVS,Validation: decryption,accumulated operation ms/trial,10,5.8881499999999996,5.8509,6.177625,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,HDVS,Validation: Algorithm 1,accumulated operation ms/trial,10,0.30265,0.301775,0.316775,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,HDVS,Validation: original recovery,accumulated operation ms/trial,10,0.2441,0.239425,0.253425,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,HDVS,Delivery: recipient encryption,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,HDVS,Delivery: assessment signing,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,HDVS,Delivery: envelope publication,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,HDVS,Delivery: CID retrieval,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,HDVS,Delivery: requester retrieval,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,HDVS,Delivery: requester decryption,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,TPV-D,Submission: transformation,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,TPV-D,Submission: encryption,accumulated operation ms/trial,10,21.69045,20.5828,21.956075000000002,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,TPV-D,Submission: signing,accumulated operation ms/trial,10,37.62945,37.38889999999999,38.498374999999996,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,TPV-D,Submission: SP authentication,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,TPV-D,Submission: aggregation,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,TPV-D,Submission: IPFS publication,accumulated operation ms/trial,10,295.8857,283.5725,309.892875,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,TPV-D,Validation: evidence/CID reference,accumulated operation ms/trial,10,69.55975000000001,68.24347499999999,70.341775,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,TPV-D,Validation: IPFS retrieval,accumulated operation ms/trial,10,99.4255,93.72527500000001,105.89085,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,TPV-D,Validation: publisher authentication,accumulated operation ms/trial,10,52.0692,51.11477500000001,52.84065,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,TPV-D,Validation: extraction/decoding,accumulated operation ms/trial,10,4.7821,4.7631499999999996,4.84215,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,TPV-D,Validation: decryption,accumulated operation ms/trial,10,15.129349999999999,14.908925000000002,15.32165,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,TPV-D,Validation: Algorithm 1,accumulated operation ms/trial,10,0.34155,0.33925,0.3438,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,TPV-D,Validation: original recovery,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,TPV-D,Delivery: recipient encryption,accumulated operation ms/trial,10,6.7957,6.73885,6.85255,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,TPV-D,Delivery: assessment signing,accumulated operation ms/trial,10,6.514150000000001,6.306125,6.8765,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,TPV-D,Delivery: envelope publication,accumulated operation ms/trial,10,38.54595,36.45495,49.290375,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,TPV-D,Delivery: CID retrieval,accumulated operation ms/trial,10,8.483,8.242375000000001,8.8235,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,TPV-D,Delivery: requester retrieval,accumulated operation ms/trial,10,54.583200000000005,53.424825000000006,59.75535,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,TPV-D,Delivery: requester decryption,accumulated operation ms/trial,10,14.374200000000002,14.350999999999999,14.437925,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,HDVS,Submission: transformation,accumulated operation ms/trial,10,1.2685,1.2607249999999999,1.29305,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,HDVS,Submission: encryption,accumulated operation ms/trial,10,210.30825,207.53755,211.23090000000002,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,HDVS,Submission: signing,accumulated operation ms/trial,10,199.3199,198.66385,200.937225,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,HDVS,Submission: SP authentication,accumulated operation ms/trial,10,262.9525,259.77825,266.5664,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,HDVS,Submission: aggregation,accumulated operation ms/trial,10,0.6433500000000001,0.63785,0.683175,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,HDVS,Submission: IPFS publication,accumulated operation ms/trial,10,36.14035,31.015674999999998,43.270175,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,HDVS,Validation: evidence/CID reference,accumulated operation ms/trial,10,6.679,6.5600249999999996,6.7415,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,HDVS,Validation: IPFS retrieval,accumulated operation ms/trial,10,13.03815,12.196325,15.477475,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,HDVS,Validation: publisher authentication,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,HDVS,Validation: extraction/decoding,accumulated operation ms/trial,10,2.2104,2.181375,2.24395,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,HDVS,Validation: decryption,accumulated operation ms/trial,10,30.002249999999997,29.345575,30.801175,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,HDVS,Validation: Algorithm 1,accumulated operation ms/trial,10,5.4051,5.38245,5.639025,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,HDVS,Validation: original recovery,accumulated operation ms/trial,10,1.15365,1.150925,1.1656,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,HDVS,Delivery: recipient encryption,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,HDVS,Delivery: assessment signing,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,HDVS,Delivery: envelope publication,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,HDVS,Delivery: CID retrieval,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,HDVS,Delivery: requester retrieval,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,HDVS,Delivery: requester decryption,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,TPV-D,Submission: transformation,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,TPV-D,Submission: encryption,accumulated operation ms/trial,10,52.3562,52.14065,52.62779999999999,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,TPV-D,Submission: signing,accumulated operation ms/trial,10,192.00979999999998,189.96915,193.70722500000002,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,TPV-D,Submission: SP authentication,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,TPV-D,Submission: aggregation,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,TPV-D,Submission: IPFS publication,accumulated operation ms/trial,10,1303.3589000000002,1268.8384500000002,1322.5953249999998,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,TPV-D,Validation: evidence/CID reference,accumulated operation ms/trial,10,342.2889,340.620325,344.4512,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,TPV-D,Validation: IPFS retrieval,accumulated operation ms/trial,10,309.42225,258.36825,323.11227499999995,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,TPV-D,Validation: publisher authentication,accumulated operation ms/trial,10,264.7078,253.773075,266.70095000000003,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,TPV-D,Validation: extraction/decoding,accumulated operation ms/trial,10,22.5113,21.973125000000003,22.742625,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,TPV-D,Validation: decryption,accumulated operation ms/trial,10,38.3244,37.54967499999999,38.692575,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,TPV-D,Validation: Algorithm 1,accumulated operation ms/trial,10,5.229,5.1449750000000005,5.301075000000001,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,TPV-D,Validation: original recovery,accumulated operation ms/trial,0,N/A (absent or not separately timed),N/A,N/A,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,TPV-D,Delivery: recipient encryption,accumulated operation ms/trial,10,33.67515,33.188050000000004,33.9625,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,TPV-D,Delivery: assessment signing,accumulated operation ms/trial,10,7.174799999999999,6.7608250000000005,7.3155,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,TPV-D,Delivery: envelope publication,accumulated operation ms/trial,10,39.882999999999996,38.31455,51.61475,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,TPV-D,Delivery: CID retrieval,accumulated operation ms/trial,10,8.76715,8.546575,9.1368,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,TPV-D,Delivery: requester retrieval,accumulated operation ms/trial,10,60.5835,57.461825,65.894125,Inclusive work; may nest/overlap; never add to elapsed stage totals
+30,1,TPV-D,Delivery: requester decryption,accumulated operation ms/trial,10,36.14935,35.821349999999995,36.185175,Inclusive work; may nest/overlap; never add to elapsed stage totals
+6,1,HDVS,Submission: blockchain registration,accumulated local transaction receipt ms/trial,10,295.10075,291.19165,299.027225,Actual local receipt work; not isolated EVM or public-chain latency
+6,1,HDVS,Delivery: CID registration,accumulated local transaction receipt ms/trial,10,0.0,0.0,0.0,Actual local receipt work; not isolated EVM or public-chain latency
+6,1,TPV-D,Submission: blockchain registration,accumulated local transaction receipt ms/trial,10,357.58395,353.59055,363.558125,Actual local receipt work; not isolated EVM or public-chain latency
+6,1,TPV-D,Delivery: CID registration,accumulated local transaction receipt ms/trial,10,69.46995,68.20802499999999,70.3118,Actual local receipt work; not isolated EVM or public-chain latency
+30,1,HDVS,Submission: blockchain registration,accumulated local transaction receipt ms/trial,10,1954.42005,1909.50225,1988.284725,Actual local receipt work; not isolated EVM or public-chain latency
+30,1,HDVS,Delivery: CID registration,accumulated local transaction receipt ms/trial,10,0.0,0.0,0.0,Actual local receipt work; not isolated EVM or public-chain latency
+30,1,TPV-D,Submission: blockchain registration,accumulated local transaction receipt ms/trial,10,2238.09935,2198.943475,2275.9551,Actual local receipt work; not isolated EVM or public-chain latency
+30,1,TPV-D,Delivery: CID registration,accumulated local transaction receipt ms/trial,10,85.69,83.53425,87.961825,Actual local receipt work; not isolated EVM or public-chain latency

@@ -1,0 +1,10 @@
+{
+  "scope": "excluded local node preparation only; fee collateral correction, no gas limit or protocol change",
+  "gas_price_wei": 20000000,
+  "preparation_empty_blocks": 64,
+  "result": {
+    "id": 1,
+    "jsonrpc": "2.0",
+    "result": true
+  }
+}

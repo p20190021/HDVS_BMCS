@@ -1,0 +1,122 @@
+{
+  "status": "PASS",
+  "observation_class": "DEVELOPMENT_ONLY",
+  "formal_campaigns_executed": 0,
+  "checks": {
+    "prior_nine_groups": {
+      "status": "REUSED_PASS",
+      "source_sha256": "1212ef0a9cc78bf369ab486690e9dc0fa87c06f012138e38a2f2339d4ac665ad",
+      "no_rerun": true
+    },
+    "catalog_and_adapters": {
+      "status": "PASS",
+      "unchanged_dataset_assignments": 2178,
+      "unchanged_warmups": 77,
+      "experiments": 20,
+      "excluded_historical_evidence_slots": 1,
+      "eligible_evidence_observations": 6,
+      "planned_new_observation_slots": 2175,
+      "RQ4_scalability_observations": 180
+    },
+    "independent_financial_adapter": {
+      "status": "PASS",
+      "actual_case": "corrected N6/NS3/NE3 F0 E2",
+      "source": "results\\development\\phase4_7_continuation\\HDVS_BMCS\\HDVS\\continuation-financial-E2-corrected\\attempt-001\\financial_audit.json",
+      "independent_honest_corrected_and_repeated_parameter_checks": true,
+      "exact_credits_and_reputation_match": true,
+      "gas_adjusted_withdrawals_match": true,
+      "conservation_error_wei": "0",
+      "no_honest_or_repeated_full_campaign_rerun": true
+    },
+    "representative_accountability_bridges": {
+      "status": "PASS",
+      "actual_cases": [
+        "publisher challenges inconsistent GC / signed Algorithm2 / fresh restart",
+        "no eligible replacement / exact independent refunds and no service fee",
+        "accepted claim misses authenticated defect / zero fallback without subscriber guilt",
+        "wrong-task signed result rejected with protected ledger unchanged"
+      ],
+      "other_cases": "Existing test helper logic and targeted mechanism verification reused; not a new complete formal family sweep."
+    },
+    "exclusive_RQ2_accounting": {
+      "status": "PASS",
+      "raw_exclusive_rows": 133,
+      "actual_publisher_encryptions": 6,
+      "actual_subscriber_decryptions": 6,
+      "actual_enclave_report_openings": 6,
+      "TMK_plus_EMK_plus_common_reconciles": true,
+      "enclave_TMK_work": false,
+      "high_resolution_primary_wall_and_diagnostic_CPU": true,
+      "setup_only_entry_verified": true,
+      "six_actual_size_records_and_registration_receipts_reconciled": true,
+      "prototype_attributions_excluded_with_retained_sources": true
+    },
+    "prerequisite_enforcement": {
+      "status": "PASS",
+      "missing_approval_rejected": true,
+      "missing_RQ1_rejected": true,
+      "missing_extended_confirmations_rejected": true,
+      "no_approval_token_generated": true,
+      "reference_adapters_exempt_from_new_performance_gates": true
+    },
+    "semantic_exports": {
+      "status": "PASS",
+      "actual_development_coverage": {
+        "RQ4/Subscriber_Scalability": 16,
+        "RQ4/Epoch_Events": 2,
+        "RQ4/Shared_Evidence": 114,
+        "RQ4/Publisher_Scalability": 6,
+        "RQ3/Workflow_Events": 1,
+        "RQ3/Validation_Trials": 1,
+        "RQ1/Protocol_Accountability": 4,
+        "RQ1/Financial_Accountability": 14,
+        "RQ1/E2a_Liability": 3,
+        "RQ1/E2b_Rewards": 6,
+        "RQ2/GDH_Actor_Times": 18,
+        "RQ2/GDH_Trials": 2,
+        "RQ2/Evidence_Trials": 5,
+        "RQ2/Attestation": 8,
+        "RQ4/Batch_Comparison": 1,
+        "RQ3/E4a_Volume_Gas": 1,
+        "RQ3/E4c_Volume_Time": 1,
+        "RQ3/Feasibility_Table": 1,
+        "RQ2/E3a_Publishers": 14,
+        "RQ2/E3b_Subscribers": 14,
+        "RQ2/Setup_Table": 14,
+        "RQ2/E3c_Evidence": 3
+      },
+      "synthetic_mapping_coverage": {
+        "RQ1/E1a_Numerical": 108,
+        "RQ1/Boundary_Fixtures": 3,
+        "RQ3/Workflow_Events": 3,
+        "RQ3/Validation_Trials": 5,
+        "RQ3/Mixed_Tasks": 1,
+        "RQ3/Feasibility": 1,
+        "RQ4/Epoch_Schedules": 4,
+        "RQ4/Epoch_Events": 1,
+        "RQ4/Shared_Evidence": 30,
+        "RQ3/E4a_Volume_Gas": 1,
+        "RQ3/E4b_Publishers_Gas": 1,
+        "RQ3/E4c_Volume_Time": 1,
+        "RQ3/E4d_Publishers_Time": 1,
+        "RQ3/Feasibility_Table": 2,
+        "RQ3/E5a_Rate_Gas": 1,
+        "RQ3/E5b_Rate_Time": 1
+      },
+      "synthetic_fixtures_not_measurements": true,
+      "formal_templates_have_no_measured_observations": true
+    },
+    "confirmation_selection_and_failure_classification": {
+      "status": "PASS",
+      "observation_class": "SYNTHETIC_DEVELOPMENT_CONTROL_FLOW_ONLY",
+      "largest_observed_transaction_seed_selection": true,
+      "logical_reverts_not_labelled_gas_limit": true,
+      "no_completed_formal_observation_or_approval_created": true
+    },
+    "freeze": {
+      "status": "PASS",
+      "unchanged_files": 77,
+      "changed_files": []
+    }
+  }
+}

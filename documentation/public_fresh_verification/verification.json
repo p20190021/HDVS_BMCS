@@ -1,0 +1,39 @@
+{
+  "status": "PASS_WITH_CONDITIONS",
+  "classification": "Fresh representative verification; never pooled with publication records",
+  "trials_processed": 4,
+  "operation_rows": 56,
+  "gas_rows_with_non_intrinsic_residual": 6,
+  "checks": [
+    {
+      "trial_id": "RQ2.2-evidence-c0-HDVS-i0",
+      "transaction_counts_agree": true,
+      "calldata_sizes_agree": true,
+      "validation_outputs_agree": true,
+      "mandatory_verifications": 1
+    },
+    {
+      "trial_id": "RQ3-scalability-c0-TPV-V-i0",
+      "transaction_counts_agree": true,
+      "calldata_sizes_agree": true,
+      "validation_outputs_agree": true,
+      "mandatory_verifications": null
+    },
+    {
+      "trial_id": "RQ4-scalability-c0-TPV-D-i0",
+      "transaction_counts_agree": true,
+      "calldata_sizes_agree": true,
+      "validation_outputs_agree": true,
+      "mandatory_verifications": null
+    },
+    {
+      "trial_id": "RQ3-scalability-c0-MOCV-i0",
+      "transaction_counts_agree": true,
+      "calldata_sizes_agree": true,
+      "validation_outputs_agree": true,
+      "mandatory_verifications": null
+    }
+  ],
+  "outputs": "outputs/representative",
+  "timing_policy": "No off-chain timing equality required"
+}

@@ -1,0 +1,1106 @@
+{
+  "timestamp_utc": "2026-11-27T21:05:48.341372+00:00",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "9dde5ddd18690d2ae2294e53f074c3044bfaeb209c48aff827fbf10082167b96",
+      "size": 11368
+    },
+    {
+      "path": "brownie-config.yaml",
+      "sha256": "03aa73a1d945d88ad86a3a812f7da92df43277c8d62fc3ad080d0786820a05a8",
+      "size": 381
+    },
+    {
+      "path": "src\\crypto\\codec.py",
+      "sha256": "e462ab6ebd1293f130c1187e9ba6093d99876feeda5db2d1174696839f6bcd10",
+      "size": 3046
+    },
+    {
+      "path": "src\\crypto\\gdh.py",
+      "sha256": "21c0b4ff5db8e58bab2fec344922dc9425fd13c6658f27a2a531c826b21afe23",
+      "size": 15709
+    },
+    {
+      "path": "src\\crypto\\keys.py",
+      "sha256": "f9d2e97f37f3bce0cac38386381b8a800e4adc131a558ff9685a24142e430552",
+      "size": 1042
+    },
+    {
+      "path": "src\\crypto\\mask.py",
+      "sha256": "7fded87958c49bb214fe48bcf48556594c7f79f1769d90560e404d4c4888223d",
+      "size": 2988
+    },
+    {
+      "path": "src\\crypto\\nonce.py",
+      "sha256": "03a66df16ca84d696a719ad1a18e829dccaf413806e4db3b7a33336db159bede",
+      "size": 3338
+    },
+    {
+      "path": "src\\crypto\\parameters.py",
+      "sha256": "5e1ca788b1634a041ea499620956563a12bd7dd5889a13f6f49b49a35ca564e1",
+      "size": 1647
+    },
+    {
+      "path": "src\\crypto\\reports.py",
+      "sha256": "c3dea7a6360452d998e2454e1f994cc0b4e9f74cdf93a173dd7758f733887c55",
+      "size": 4922
+    },
+    {
+      "path": "src\\crypto\\__init__.py",
+      "sha256": "9673c288d051f04462be248a6e8c4314c9ae819a2c1c2de93c70dcc5adb5e039",
+      "size": 78
+    },
+    {
+      "path": "src\\enclave\\identity.py",
+      "sha256": "21515b0b72ec9f9959be419b894a52890a912d149561dc074f066fffd465c9a9",
+      "size": 3470
+    },
+    {
+      "path": "src\\enclave\\process.py",
+      "sha256": "44e8ab9b132873895be189cb49d5864841fe0778ebbbde28890acf7484847fc2",
+      "size": 3596
+    },
+    {
+      "path": "src\\enclave\\wire.py",
+      "sha256": "2440496741718dbaad5f120e303444c015efce47089a909cd815bbef7910be97",
+      "size": 2207
+    },
+    {
+      "path": "src\\enclave\\worker.py",
+      "sha256": "318c84f67a81e3be8aad8d3a004c60571feeb4c42e1e28cbd0ef0d2e92130c32",
+      "size": 9577
+    },
+    {
+      "path": "src\\enclave\\__init__.py",
+      "sha256": "62b1f6512155555aedab06a21835c86541127f5f82bd05e5a2729fe6195bf29b",
+      "size": 78
+    },
+    {
+      "path": "src\\protocol\\adjudication.py",
+      "sha256": "bbef90f5708796901d55c5e6d4a66f57acffaff65edb1025384587001012c31e",
+      "size": 7610
+    },
+    {
+      "path": "src\\protocol\\challenges.py",
+      "sha256": "c875f2e55a9bf58e49277402ff1fc0cd8193821f6799aea9fad7f71a4d23327b",
+      "size": 5746
+    },
+    {
+      "path": "src\\protocol\\claim.py",
+      "sha256": "5a740d337dad2e8eb6fe017f276f19cc5e39dd016ce871c2fb54f439f6d846e3",
+      "size": 3534
+    },
+    {
+      "path": "src\\protocol\\evidence.py",
+      "sha256": "4065771b1e5c25d3225a4ba4c15fde9d102e75be8e8f89a69142674560e688ca",
+      "size": 5120
+    },
+    {
+      "path": "src\\protocol\\manifest.py",
+      "sha256": "1844ad3b27c69dbd4d0dea49b1d46c034f6115c135178023f87aed36d5b43858",
+      "size": 7093
+    },
+    {
+      "path": "src\\protocol\\task.py",
+      "sha256": "8c3a091b398262124891c85e5658fc46bd58e8ff1835f1bf4894b8a681ef97c0",
+      "size": 5784
+    },
+    {
+      "path": "src\\protocol\\__init__.py",
+      "sha256": "e79346fc1b061dce88a0895aa3962dbd6bec52a1fb1451bfed1cd3f0b1f65309",
+      "size": 50
+    },
+    {
+      "path": "src\\publisher\\workflow.py",
+      "sha256": "fe259c2b80b4ad30dba7127f331a5341b455179743e0279690dea028e36a46b2",
+      "size": 2595
+    },
+    {
+      "path": "src\\publisher\\__init__.py",
+      "sha256": "e79346fc1b061dce88a0895aa3962dbd6bec52a1fb1451bfed1cd3f0b1f65309",
+      "size": 50
+    },
+    {
+      "path": "src\\subscriber\\workflow.py",
+      "sha256": "277e008966001bfba321cda95476e4d8f2b5e1d9a88b9a3f970e316d1ecb3561",
+      "size": 3562
+    },
+    {
+      "path": "src\\subscriber\\__init__.py",
+      "sha256": "e79346fc1b061dce88a0895aa3962dbd6bec52a1fb1451bfed1cd3f0b1f65309",
+      "size": 50
+    },
+    {
+      "path": "src\\validation\\relation.py",
+      "sha256": "1db9cdb9da3d8d1111eb0113ce509be41c2ab149434ad72374b93b5cd947bec2",
+      "size": 2156
+    },
+    {
+      "path": "src\\validation\\__init__.py",
+      "sha256": "e79346fc1b061dce88a0895aa3962dbd6bec52a1fb1451bfed1cd3f0b1f65309",
+      "size": 50
+    },
+    {
+      "path": "contracts\\BRSC.sol",
+      "sha256": "46f854235bbcfab14d165c52cf62ee3071ab0fd723d615cf66c7ddb337e03853",
+      "size": 4205
+    },
+    {
+      "path": "contracts\\ITSSC.sol",
+      "sha256": "ac70de068a1690e70c8f3c3badc2a6849fd3e23545a29aa3e994abbcf270b8f9",
+      "size": 3683
+    },
+    {
+      "path": "contracts\\ProtocolCodec.sol",
+      "sha256": "526c85e151079f68befb1e71c209edcf05bbf95fcf953e188c7acf0fffc3a820",
+      "size": 7602
+    },
+    {
+      "path": "contracts\\TaskTypes.sol",
+      "sha256": "b51fec6f80f77ffcbb350459a144f8716e5a0a227210a54132df6cc1c6c1927e",
+      "size": 1285
+    },
+    {
+      "path": "contracts\\TSSC.sol",
+      "sha256": "ba29751a95ac57fa3803650b2bd8d86748301d23a63b753957406a31a68aca9c",
+      "size": 2455
+    },
+    {
+      "path": "contracts\\TSSCAccounting.sol",
+      "sha256": "7b8dae1d13e798854564191e6ef468fa8d921d6a736373bfbacbd334568cce04",
+      "size": 6134
+    },
+    {
+      "path": "contracts\\TSSCAdjudication.sol",
+      "sha256": "c33679b8c1e1d0823850c8ed60c732c06e6b8827b7f33cc7274c90b7a9516123",
+      "size": 6047
+    },
+    {
+      "path": "contracts\\TSSCEvidence.sol",
+      "sha256": "02470cfebf9b18883cd32d9f127f6b3426a308caf1bfe293e2fed787e8e03113",
+      "size": 3258
+    },
+    {
+      "path": "contracts\\TSSCInit.sol",
+      "sha256": "6e86ded3fc3317b7c641591f8ad6b5f67b96514c34a44abead95822902c58f03",
+      "size": 2635
+    },
+    {
+      "path": "contracts\\TSSCMembership.sol",
+      "sha256": "01443b5f1f6b58cfcc884a0f657add721fcc4d5fb68692358ba0212b3ae495d5",
+      "size": 3134
+    },
+    {
+      "path": "contracts\\TSSCSetup.sol",
+      "sha256": "bf5620dbf3eae3392aa12e034e0fe67a2b01e5dedf7f5f733cea7ad847f4ac90",
+      "size": 5516
+    },
+    {
+      "path": "contracts\\TSSCStorage.sol",
+      "sha256": "aee9c953d6dc83e57f59c13994ad8ec4eba025cb39c430e6321c0bf0fccf0d83",
+      "size": 7732
+    },
+    {
+      "path": "contracts\\test\\RejectingRelay.sol",
+      "sha256": "06e16dc48eb15b5d675b1afe3a36e853a7f554ddab1e8a73995c7877a80a3bbf",
+      "size": 452
+    },
+    {
+      "path": "tests\\conftest.py",
+      "sha256": "df285cba9d623ba6379b66d7b4d0e5111caaa09c0f79745bf16d120351eadf3b",
+      "size": 105
+    },
+    {
+      "path": "tests\\contracts\\conftest.py",
+      "sha256": "56e599f7565b77d36d0ecfcef626d328c09147666472e3dc1d1fe417a1527cc7",
+      "size": 1145
+    },
+    {
+      "path": "tests\\contracts\\test_contracts.py",
+      "sha256": "8f0f3cf27736844363f82858d540781be4aaab0737491ef11791de807dce67c7",
+      "size": 20756
+    },
+    {
+      "path": "tests\\integration\\test_adjudication.py",
+      "sha256": "e444add71f54a886674b6360470b56a7319082143821920099ea5a78f5d4852c",
+      "size": 16797
+    },
+    {
+      "path": "tests\\integration\\test_workflows.py",
+      "sha256": "cd626656b3dcf86bef556eff34b292032fb7bf2c84ca715eb79acdf77fdb5644",
+      "size": 12927
+    },
+    {
+      "path": "tests\\unit\\test_crypto.py",
+      "sha256": "25ae31a967da9038486c8f357e5db8a78c07ee8960107d3abc1bc2199090f1a4",
+      "size": 13807
+    },
+    {
+      "path": "tests\\unit\\test_validation.py",
+      "sha256": "c3dbada2d437a70963fa110309fdd593d6a8a84c075b94c4ba7e6d959a82bcde",
+      "size": 3721
+    },
+    {
+      "path": "scripts\\phase_00_assess.py",
+      "sha256": "979a95fd13313e2495f2b6d4268d66ffa173df7066ee66087a4c60fef6f6ebc3",
+      "size": 8984
+    },
+    {
+      "path": "docs\\BMCS_Scalability_research_2026.pdf",
+      "sha256": "9e35c933ecdfa3a5a442242a0478c6e59abdca91e0807fec9a6ac4689518bf1e",
+      "size": 2080005
+    },
+    {
+      "path": "docs\\HDVS_BMCS_V4E_Final_MultiSubscriber_Accountability_Mechanism.md",
+      "sha256": "18d5722f0a1cf950a824cb659701c81688a85f2e413271bfc0555e6accca7991",
+      "size": 25255
+    },
+    {
+      "path": "docs\\HDVS_BMCS_V4E_research_Experimental_Plan_Codex.md",
+      "sha256": "eff2826b0d2e7dc923e29e0f832e464b6ed21f178999c52da42fdeb6bc8db2db",
+      "size": 55569
+    },
+    {
+      "path": "docs\\IMPLEMENTATION_PROGRESS.md",
+      "sha256": "7ce3b76e9cd42f453dcd9c94513fb94add89e601cd7d1a719ad74c6ea5fe0025",
+      "size": 15864
+    },
+    {
+      "path": "docs\\architecture\\HDVS_BMCS_V4E_ADJUDICATION_INTERFACE.md",
+      "sha256": "08d52229205b4a76bcf8fddc418142e3bfeb9ab59b376e3cedf25d42ed393caf",
+      "size": 8349
+    },
+    {
+      "path": "docs\\architecture\\HDVS_BMCS_V4E_BROWNIE_CONTRACT_SPECIFICATION.md",
+      "sha256": "cd639e6601f5d106db841822b387aac9003d87e90660d7bec03d956c95f767ba",
+      "size": 12903
+    },
+    {
+      "path": "docs\\architecture\\HDVS_BMCS_V4E_COMMON_COMPONENT_MAPPING.md",
+      "sha256": "0afdb1433d32c5beb02372250c9cf63d903b18f1da96f9359b7e88f85e974545",
+      "size": 4620
+    },
+    {
+      "path": "docs\\architecture\\HDVS_BMCS_V4E_CONTRACT_STATE_MACHINE.md",
+      "sha256": "d9280830199578a3540a0b37adee293288618fb2b7c2c376c7f7668f75b04354",
+      "size": 20038
+    },
+    {
+      "path": "docs\\architecture\\HDVS_BMCS_V4E_EVALUATION_CLASSIFICATION.md",
+      "sha256": "9bbce6d621af55450fdc04d25be5904eb3aa6f6bf06ba2d6f677016ebc0ff2b6",
+      "size": 6675
+    },
+    {
+      "path": "docs\\architecture\\HDVS_BMCS_V4E_EVALUATION_PLAN_ADDENDUM.md",
+      "sha256": "53ec6d55fc6995435d2196b3eb1ed58365baeb79bba5f999656192e4bb724885",
+      "size": 3403
+    },
+    {
+      "path": "docs\\architecture\\HDVS_BMCS_V4E_REQUIREMENTS_TRACEABILITY.md",
+      "sha256": "0b681a4871ac491e4026e78c5c09b40889767777231e6c3c497f76602b755792",
+      "size": 9163
+    },
+    {
+      "path": "docs\\architecture\\HDVS_BMCS_V4E_SIMULATION_SECURITY_BOUNDARY.md",
+      "sha256": "5b1402b1e03884317c17e2008180f68a106ede2b5b6219921a4e3afe3d727fbb",
+      "size": 10815
+    },
+    {
+      "path": "docs\\architecture\\HDVS_BMCS_V4E_SOFTWARE_ARCHITECTURE.md",
+      "sha256": "d712efb03b7ac2ec98113e4882ce8a70207c30b7eb27f6865b2a5f457f92d613",
+      "size": 12740
+    },
+    {
+      "path": "docs\\architecture\\HDVS_BMCS_V4E_TEE_BACKEND_STRATEGY.md",
+      "sha256": "8f230a2b48aa735325742ff3d8c855aef630b93a89ba7b399ec5aa348d91bc6f",
+      "size": 13704
+    },
+    {
+      "path": "docs\\architecture\\HDVS_BMCS_V4E_TEST_PLAN.md",
+      "sha256": "193c31de7e9c88f1446ac38ca8f34fc9b7e3e799640951424fe962e0c3dcfa83",
+      "size": 31112
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_00_ENVIRONMENT_ASSESSMENT.md",
+      "sha256": "bbec540ce12475e730a4b1c4b66b30b1934cb88c37d762f5d4d41fdea009ffbb",
+      "size": 15172
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_00_TECHNOLOGY_STACK.md",
+      "sha256": "95e2777b669c199e63176cbd3e1e546ff59c58593f6eb5939bea4e18818862da",
+      "size": 11645
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_01A_BROWNIE_ENVIRONMENT_READINESS.md",
+      "sha256": "e919ebef999d0b87c7f45460ce3ee9acc72d3bdbd1464ba15844ce75908c09d2",
+      "size": 8167
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_01A_CONNECTIVITY_DIAGNOSTICS.md",
+      "sha256": "ca9e87558f002e601d119bc7bb82211473c968ef342dd28e34235eaf66e67a16",
+      "size": 5890
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_01A_FINAL_ASSESSMENT.md",
+      "sha256": "cc156e445d589434bc5e3339f6cb54249d0d97d97b5c5a6da26e3dcacbc7571e",
+      "size": 5486
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_01A_REQUIRED_SCIENTIFIC_INPUTS.md",
+      "sha256": "f2ba5e7cb68b783d5b4e802fbc022797e53273989b502f0a8080ed2b05df2d87",
+      "size": 8050
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_01B_FINAL_ASSESSMENT.md",
+      "sha256": "f5bd54b6a2fc73dccb075fc68e6b96bea19e5785dcec409abbaac3820f9dada0",
+      "size": 9733
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_01B_PROTOCOL_DISCREPANCIES.md",
+      "sha256": "3f5cd72e34194390180255eaf0685a6bdddd9d20bdf522faea18cc7403e9cbe7",
+      "size": 11493
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_01B_REMAINING_SCIENTIFIC_INPUTS.md",
+      "sha256": "bb69d0a67c5d3694b1958bb708ab6fa780da69ed7e74b8b86c02adb11921b9d7",
+      "size": 6800
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_01C_FINAL_ASSESSMENT.md",
+      "sha256": "203a88ed8fd6c90c813c58ebde701edec37431eaa7d9bbd734ceaa884a3b8910",
+      "size": 9611
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_01C_FINAL_DECISIONS_REQUIRED.md",
+      "sha256": "f667a782ff5e04fd89468f9fc993a8dac1d2a18a111f9279c04cfd8f313c0c26",
+      "size": 5152
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_01C_LEGACY_REFERENCE_REVIEW.md",
+      "sha256": "819701d9b6e43d405f53f781959565d1d0ad9d96741b603393a8cb1f157ae55c",
+      "size": 9499
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_01C_REQUIREMENT_CHANGE_IMPACT.md",
+      "sha256": "0294d3b43e6c33535b27efb5e08629eeea6c78bdb85d820028ad3e4f24230080",
+      "size": 5360
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_01D_BROWNIE_ENVIRONMENT_REPORT.md",
+      "sha256": "266c4368801bbdc63968bc197dab2be258ac830662d68cc1c754fcc4a6ad6994",
+      "size": 6011
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_01D_FINAL_ASSESSMENT.md",
+      "sha256": "674259527c13166b97ddb838c383eafb9fc9e0635fb0c2eb04000d14c73b7b6b",
+      "size": 2534
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_01D_FINAL_DECISION_PACKET.md",
+      "sha256": "9a0db657a96de7d6a103b4d531687d2b19019589208cc019e860f525ca6c6be6",
+      "size": 28191
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_01_DEPENDENCY_COMPATIBILITY.md",
+      "sha256": "cf23b5ed9d180e8a37598bc251cf2740bbdd05cddc71516d084da0df526d8cee",
+      "size": 8309
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_01_FINAL_ASSESSMENT.md",
+      "sha256": "408a628d1aa20e29dcf55d8fea3287967dfdb8cd2b57d6a646a82ba5c0e5fe53",
+      "size": 5166
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_01_MISSING_INPUTS.md",
+      "sha256": "d6663d5e96464213c98ee6926788c2abbfd7f34c15aef98f293140d9e1288591",
+      "size": 2198
+    },
+    {
+      "path": "docs\\phase_reports\\PHASE_01_RESEARCHER_DECISIONS.md",
+      "sha256": "4240536d062699a838b4d1412f30b74581741a62cb0b6183e0547574ae02caee",
+      "size": 8842
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01b_pre_review\\README.md",
+      "sha256": "3cb375a33f991536d9446b823b04bdb2944012c9112b7a3fdafaa45fb183f674",
+      "size": 4832
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01b_pre_review\\docs\\IMPLEMENTATION_PROGRESS.md",
+      "sha256": "e95b0f39a91b6622e5c373e0143503a7694be952b017fe52dbd7718601aefdd7",
+      "size": 4035
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01b_pre_review\\docs\\architecture\\HDVS_BMCS_V4E_BROWNIE_CONTRACT_SPECIFICATION.md",
+      "sha256": "6b1023b38543d2a795beaafb2ac1a72966dd649372aa648686946cd06e3a95d5",
+      "size": 7303
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01b_pre_review\\docs\\architecture\\HDVS_BMCS_V4E_REQUIREMENTS_TRACEABILITY.md",
+      "sha256": "d3d600be1c22a69bf277c4f9334386e920cd2fe9cd54db0fa9709124393fe38e",
+      "size": 4392
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01b_pre_review\\docs\\architecture\\HDVS_BMCS_V4E_SOFTWARE_ARCHITECTURE.md",
+      "sha256": "4bb04fa2ace168d4e31725701c976fb4bdbdf2040f42151d77e44c065e8702ce",
+      "size": 10217
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01b_pre_review\\docs\\architecture\\HDVS_BMCS_V4E_TEST_PLAN.md",
+      "sha256": "53398fec177259a9803dc9ceed6f3608e0175f3310377fb834d430e494cdb973",
+      "size": 7350
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01b_pre_review\\docs\\phase_reports\\PHASE_01_RESEARCHER_DECISIONS.md",
+      "sha256": "322a37e6ee38cc25d6d88ccd3647fd0d6d18cfda16ef58f535411d0b7d4cb3d5",
+      "size": 9775
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01b_pre_review\\docs\\protocol\\HDVS_BMCS_V4E_PROTOCOL_SPECIFICATION.md",
+      "sha256": "46daf86fa1586be1ecfdcc390eaee176d05de703cbe2e2779b7d9f56288a6ab8",
+      "size": 6445
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01b_pre_review\\docs\\protocol\\HDVS_BMCS_V4E_SECURITY_REQUIREMENTS.md",
+      "sha256": "5860375cedb451042bc7ea8c2270e345d8494740238aa44cb9e27e607e0f650a",
+      "size": 5611
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01b_pre_review\\docs\\protocol\\PHASE_01_SOURCE_INVENTORY.md",
+      "sha256": "877a80ef1591c015935210cda56f5ab18085f9fcf7246b92b9d1e98e7d0fabcd",
+      "size": 4768
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01c_pre_review\\README.md",
+      "sha256": "fbff47225b0ae94579aed5192e7cd6a6a6a604ea6310bc5274e67de9312fb2b6",
+      "size": 5628
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01c_pre_review\\docs\\IMPLEMENTATION_PROGRESS.md",
+      "sha256": "0590b5bd1c64f76038cc8cadc7531e72a25d684353430db6425479b0883b71b1",
+      "size": 5451
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01c_pre_review\\docs\\architecture\\HDVS_BMCS_V4E_ADJUDICATION_INTERFACE.md",
+      "sha256": "6c8b3efd42789e924e288c863019b4e44ff02b4096a24aec8e893d65cc0ac796",
+      "size": 9377
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01c_pre_review\\docs\\architecture\\HDVS_BMCS_V4E_BROWNIE_CONTRACT_SPECIFICATION.md",
+      "sha256": "a81bad6d8ec7126b36c98cd144346a7d890cd0f926494bfc1fa148292e66a0ac",
+      "size": 11766
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01c_pre_review\\docs\\architecture\\HDVS_BMCS_V4E_CONTRACT_STATE_MACHINE.md",
+      "sha256": "6710903cb7aa7d83853e369ff42baf76fdf9ab66480b9bde422a62f2c87ff96f",
+      "size": 16771
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01c_pre_review\\docs\\architecture\\HDVS_BMCS_V4E_EVALUATION_CLASSIFICATION.md",
+      "sha256": "97cd9ead2fb6280e9bd8e632782793f52bda893837ed455ad8e649e4241e9095",
+      "size": 5078
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01c_pre_review\\docs\\architecture\\HDVS_BMCS_V4E_REQUIREMENTS_TRACEABILITY.md",
+      "sha256": "2058e872b1365943d75b4385b69c47d6ca5ee393f3a0d379a68f89184b560da7",
+      "size": 7020
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01c_pre_review\\docs\\architecture\\HDVS_BMCS_V4E_SIMULATION_SECURITY_BOUNDARY.md",
+      "sha256": "7a81737dd43d407cc7688cc3340e80f00c45dab90ba7de1661258a574c891733",
+      "size": 8065
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01c_pre_review\\docs\\architecture\\HDVS_BMCS_V4E_SOFTWARE_ARCHITECTURE.md",
+      "sha256": "02fbe6ee0a878c9b784f7664f72090eb5235ffde7b8d12684ebb3653507bb675",
+      "size": 10131
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01c_pre_review\\docs\\architecture\\HDVS_BMCS_V4E_TEE_BACKEND_STRATEGY.md",
+      "sha256": "24eb1cf596478caa7557a3290fbfa2db173711af6a8ff51e12ef21592e7ac99d",
+      "size": 11175
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01c_pre_review\\docs\\architecture\\HDVS_BMCS_V4E_TEST_PLAN.md",
+      "sha256": "d2df9a8e0c07981926876676cb22e00d92fd73e7005232c67a23372d0ed5aca1",
+      "size": 11477
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01c_pre_review\\docs\\phase_reports\\PHASE_01_RESEARCHER_DECISIONS.md",
+      "sha256": "26729a0b3183b9f810cf2aae5c33adb4de48e9cde47a4e50fbbd387b8ed0b63e",
+      "size": 20632
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01c_pre_review\\docs\\protocol\\HDVS_BMCS_V4E_MATHEMATICAL_VERIFICATION.md",
+      "sha256": "11a954cc87a360b0103f06d685ae10b41babf86ae2eee76df154c255982a194c",
+      "size": 14251
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01c_pre_review\\docs\\protocol\\HDVS_BMCS_V4E_PROTOCOL_SPECIFICATION.md",
+      "sha256": "037d10789530f4c3f7ea49dabcf05a3e1356831ff521434a4b77dd35a367a4b4",
+      "size": 20705
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01c_pre_review\\docs\\protocol\\HDVS_BMCS_V4E_SECURITY_REQUIREMENTS.md",
+      "sha256": "4d84d533bcd94eee69ff5a75374e651742dfc237c09c99b5ccd564bd35fb63b4",
+      "size": 10603
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01c_pre_review\\docs\\protocol\\PHASE_01_SOURCE_INVENTORY.md",
+      "sha256": "4d04c8870eaeec2506ea5f99c8ebafdcfcaa3d226054f60d08727afca19506ef",
+      "size": 8123
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01d_pre_review\\README.md",
+      "sha256": "875c6277a327a977bce5ddb29566e07ad2e9d3287b1270c0c2b06ae60522048b",
+      "size": 7031
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01d_pre_review\\docs\\IMPLEMENTATION_PROGRESS.md",
+      "sha256": "3cb8897d10d75665f2ee659699958f52cf0b988970f594c7b80c336a2c827aa3",
+      "size": 6865
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01d_pre_review\\docs\\architecture\\HDVS_BMCS_V4E_CONTRACT_STATE_MACHINE.md",
+      "sha256": "66b1fbf5ba66ee77c4a3eeb8731f34aacf72e84a6cdb463f4c0964fb3b427aa4",
+      "size": 13856
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01d_pre_review\\docs\\architecture\\HDVS_BMCS_V4E_TEST_PLAN.md",
+      "sha256": "978c5c599ee43f891bad1f6130863d16aca5a3c48ad7d9fc8ede275f4433c911",
+      "size": 16778
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01d_pre_review\\docs\\phase_reports\\PHASE_01_RESEARCHER_DECISIONS.md",
+      "sha256": "4a7e822ceefc4835df943439ec9e918083657a47bc4be0021fd2d728342c44a8",
+      "size": 4586
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01d_pre_review\\docs\\protocol\\HDVS_BMCS_V4E_APPROVED_DECISIONS.md",
+      "sha256": "1bf6d14666ba5795387a26944b077971ebdaf0dfb4c4b3b95cef820c82e21abd",
+      "size": 4733
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01d_pre_review\\docs\\protocol\\HDVS_BMCS_V4E_IMPLEMENTATION_PROFILE.md",
+      "sha256": "a566d5b4c0e71cbc696688c849dd33bebac374b4782bec2eb7fd11507f1930c2",
+      "size": 20166
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_01d_pre_review\\docs\\protocol\\HDVS_BMCS_V4E_SETTLEMENT_SPECIFICATION.md",
+      "sha256": "66d00233e1f06fa47c63296c182d4f141ebe259c5d24f4b978386173435dc369",
+      "size": 10191
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_02_pre_alignment\\README.md",
+      "sha256": "3ee243f431fc3856decb2a091ac118f4d29937a62b4d805b31d17072076748f9",
+      "size": 7794
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_02_pre_alignment\\docs\\IMPLEMENTATION_PROGRESS.md",
+      "sha256": "a5857bbe4da0149cd96382b825944b88a6a88b0a1d4b1a8c0f3e09bb4ce3bc55",
+      "size": 8227
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_02_pre_alignment\\docs\\architecture\\HDVS_BMCS_V4E_BROWNIE_CONTRACT_SPECIFICATION.md",
+      "sha256": "a31980632c0c666c2bcc41a10c14e808cecf45f2bcb69889ff52bde97b0b1fd3",
+      "size": 14441
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_02_pre_alignment\\docs\\architecture\\HDVS_BMCS_V4E_CONTRACT_STATE_MACHINE.md",
+      "sha256": "33304242eeaf9989693dafaa8bab5302f9ed388e18f488ab73963985545c496a",
+      "size": 14764
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_02_pre_alignment\\docs\\architecture\\HDVS_BMCS_V4E_TEST_PLAN.md",
+      "sha256": "9e1890418b60889ac2eac42987e28c3e11cde91f6869f349b92a4e1fdbd242dd",
+      "size": 17807
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_02_pre_alignment\\docs\\phase_reports\\PHASE_01_RESEARCHER_DECISIONS.md",
+      "sha256": "aaf91b7ee955c1de130bd138bed8a45d8fda6883c440eedf3108fdea2a2bca08",
+      "size": 5288
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_02_pre_alignment\\docs\\protocol\\HDVS_BMCS_V4E_ALGORITHM_EQUIVALENCE.md",
+      "sha256": "4e22112a10bb5572aef436b03217802953f3c56c93a9198b69be2e15478185a2",
+      "size": 6626
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_02_pre_alignment\\docs\\protocol\\HDVS_BMCS_V4E_APPROVED_DECISIONS.md",
+      "sha256": "fef62802688cd6b1e7604eb408d2f3b60052f181b771a2f80fcc9394c4c4a0a9",
+      "size": 5524
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_02_pre_alignment\\docs\\protocol\\HDVS_BMCS_V4E_IMPLEMENTATION_PROFILE.md",
+      "sha256": "fa00fad83c5e1b518c0f1953456f736f3ce0f6f4eef409cd0fd36a157024a712",
+      "size": 19083
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_02_pre_alignment\\docs\\protocol\\HDVS_BMCS_V4E_PROTOCOL_SPECIFICATION.md",
+      "sha256": "687324202ccaa5a6d275b0c99da35647b9ffcce1a6af3517c561bad45e20b989",
+      "size": 23412
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_02_pre_alignment\\docs\\protocol\\HDVS_BMCS_V4E_SETTLEMENT_SPECIFICATION.md",
+      "sha256": "17fab3d4c4156453f05742fbf69fbd34aa9d7c82abf0e848c2974dd783bd58ce",
+      "size": 11028
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_03_pre_implementation\\README.md",
+      "sha256": "ffa1b9525d5b3078bfde9465b72aebab5ddb8bf8f7ac8304e7886f2dbe42024e",
+      "size": 8721
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_03_pre_implementation\\docs\\IMPLEMENTATION_PROGRESS.md",
+      "sha256": "f133535efd9c66d7f89d83715504a00751e08f9db33bc6498cf2b1674cdef5fa",
+      "size": 9998
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_03_pre_implementation\\docs\\architecture\\HDVS_BMCS_V4E_CONTRACT_STATE_MACHINE.md",
+      "sha256": "69c9fb4a09a629b77eef02c46520156dc3a42014dc58bfc98e9e0b3c3cb9fdac",
+      "size": 16660
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_03_pre_implementation\\docs\\architecture\\HDVS_BMCS_V4E_SOFTWARE_ARCHITECTURE.md",
+      "sha256": "e7eb9d0622ae66e5129e480b6e3557e89706beac3bb644d8832c2064cc743356",
+      "size": 11709
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_03_pre_implementation\\docs\\architecture\\HDVS_BMCS_V4E_TEST_PLAN.md",
+      "sha256": "d4f966ac0c5984e4dcad5431e37b95b61356ac6b04c27e9e65b9ec13d135dba8",
+      "size": 20368
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_03_pre_implementation\\docs\\phase_reports\\PHASE_01_RESEARCHER_DECISIONS.md",
+      "sha256": "729c418b7aa154184eff7ea45cb646767ff9e3563a57e98afc41f0ec58316efb",
+      "size": 6545
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_03_pre_implementation\\docs\\protocol\\HDVS_BMCS_V4E_ALGORITHM_EQUIVALENCE.md",
+      "sha256": "210be638943ccce44562f6474a691863ac8aa5ad24f1413a097a137cee46ea63",
+      "size": 3387
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_03_pre_implementation\\docs\\protocol\\HDVS_BMCS_V4E_APPROVED_DECISIONS.md",
+      "sha256": "b7b9f05b70e64c7cacb958c7b620e081d17162552035aa84575d1c644bbb065f",
+      "size": 7205
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_03_pre_implementation\\docs\\protocol\\HDVS_BMCS_V4E_IMPLEMENTATION_PROFILE.md",
+      "sha256": "0451287d7d56a96dc19ebbfa7e4307ac9dd8e74454a21075b979da917c6824bf",
+      "size": 25729
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_03_pre_implementation\\docs\\protocol\\HDVS_BMCS_V4E_PROTOCOL_SPECIFICATION.md",
+      "sha256": "f6309fea86f8834c0609e4af1658b4aea276b777919a34ef0f61755446b3dc7e",
+      "size": 24566
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_03_pre_implementation\\docs\\protocol\\HDVS_BMCS_V4E_SETTLEMENT_SPECIFICATION.md",
+      "sha256": "a50b45210db4a90a465c14097194760dbe71a5a5edf617a29483a83cdeabd76f",
+      "size": 6609
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_04_pre_implementation\\README.md",
+      "sha256": "f56f973ed9bf712a2b1460900e9a2b2c706f97c640436784f14568b34a19032d",
+      "size": 9523
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_04_pre_implementation\\docs\\IMPLEMENTATION_PROGRESS.md",
+      "sha256": "334e2b7ddb0095da62e5d8d9b9e886e133982bd56650a029f5344cb8f1cddeaa",
+      "size": 11875
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_04_pre_implementation\\docs\\architecture\\HDVS_BMCS_V4E_ADJUDICATION_INTERFACE.md",
+      "sha256": "f633c75106a6b9a52a307bcd8127c1f60027e60dff4df0e4c8da63c7195c7512",
+      "size": 10988
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_04_pre_implementation\\docs\\architecture\\HDVS_BMCS_V4E_CONTRACT_STATE_MACHINE.md",
+      "sha256": "077baad5f2dd2080bd3a34205750d419812a873bfbe268df645b245d88075b80",
+      "size": 17356
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_04_pre_implementation\\docs\\architecture\\HDVS_BMCS_V4E_SIMULATION_SECURITY_BOUNDARY.md",
+      "sha256": "4e45b82063f64133d6fb3873b29aba36f75981d41cdd3f07a8d072dc7ff85c60",
+      "size": 9682
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_04_pre_implementation\\docs\\architecture\\HDVS_BMCS_V4E_TEE_BACKEND_STRATEGY.md",
+      "sha256": "739745eb51401018bd0c96801e8c0a644a754dc97c33ff2102ca305cd14c9e6a",
+      "size": 12811
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_04_pre_implementation\\docs\\architecture\\HDVS_BMCS_V4E_TEST_PLAN.md",
+      "sha256": "da26501f38d898881e475e550aad51e5a857db5f3288bd5b3a76c900bbaf230f",
+      "size": 23959
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_04_pre_implementation\\docs\\phase_reports\\PHASE_01_RESEARCHER_DECISIONS.md",
+      "sha256": "1bebe3216d1ac7d1bf551e51bdecc92561aa9f1e488b23b6382ccc3eaf3c08f1",
+      "size": 7275
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_04_pre_implementation\\docs\\protocol\\HDVS_BMCS_V4E_APPROVED_DECISIONS.md",
+      "sha256": "4c7dd0bca0bd0cc43e816321c265d484b522f62493918b0861b6625b8150bf8d",
+      "size": 8390
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_04_pre_implementation\\docs\\protocol\\HDVS_BMCS_V4E_IMPLEMENTATION_PROFILE.md",
+      "sha256": "c21f179807c65a81adfee7866fbc49215ecd3389a982497bae60c992956d5e99",
+      "size": 32671
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_04_pre_implementation\\docs\\protocol\\HDVS_BMCS_V4E_PROTOCOL_SPECIFICATION.md",
+      "sha256": "485a131bc7fbe0de0dd7c07236a26f894d2376f4e3fa6e945205cb2ee1dc4274",
+      "size": 25057
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_04_pre_implementation\\docs\\protocol\\HDVS_BMCS_V4E_SECURITY_REQUIREMENTS.md",
+      "sha256": "233dbf9e0f897b93f294299489478c48f301db0f76b812ee766adababbb885a8",
+      "size": 11992
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_05_pre_implementation\\README.md",
+      "sha256": "0acbea7cc3b101a83bc78d8828b2ba521de78e100d793248b6d20e68e79c4de6",
+      "size": 10491
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_05_pre_implementation\\docs\\IMPLEMENTATION_PROGRESS.md",
+      "sha256": "bc1bbb5716bb894fcd92ac953fcb7012c055c44d5acce82b7b0b8573e0d05347",
+      "size": 13826
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_05_pre_implementation\\docs\\architecture\\HDVS_BMCS_V4E_BROWNIE_CONTRACT_SPECIFICATION.md",
+      "sha256": "216f315a3692094aca1859314353d79918aebf1f16c1bca523f44531138de3e1",
+      "size": 16311
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_05_pre_implementation\\docs\\architecture\\HDVS_BMCS_V4E_COMMON_COMPONENT_MAPPING.md",
+      "sha256": "74a44c5488034425a2ac2e658f82d43a2c7bac3beeea7c97d6e28c07fbd53c35",
+      "size": 4138
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_05_pre_implementation\\docs\\architecture\\HDVS_BMCS_V4E_CONTRACT_STATE_MACHINE.md",
+      "sha256": "b54611037eeeed2df1ddbae902ee25b477387756e516831316fd72d5e70b70a2",
+      "size": 18348
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_05_pre_implementation\\docs\\architecture\\HDVS_BMCS_V4E_TEST_PLAN.md",
+      "sha256": "d81c9c48dc098f79d1b36ee1d274b236e5bc2938c060ec2709fdf0a3c8077b62",
+      "size": 27304
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_05_pre_implementation\\docs\\phase_reports\\PHASE_01_RESEARCHER_DECISIONS.md",
+      "sha256": "8a70ab2fa6d266db6f5ea56ecc0606b0dbbff914a4c750aba5dbe72b7d486078",
+      "size": 7983
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_05_pre_implementation\\docs\\protocol\\HDVS_BMCS_V4E_APPROVED_DECISIONS.md",
+      "sha256": "41c98a233de1ae537e6793b56ce138ddb6c1f2779a21281838f62306b8dbd937",
+      "size": 9515
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_05_pre_implementation\\docs\\protocol\\HDVS_BMCS_V4E_IMPLEMENTATION_PROFILE.md",
+      "sha256": "9371c6641be0cdc9db8bf56b74abc89ab031243f2a1faeb40cb21465920890d2",
+      "size": 35060
+    },
+    {
+      "path": "docs\\phase_reports\\history\\phase_05_pre_implementation\\docs\\protocol\\HDVS_BMCS_V4E_SETTLEMENT_SPECIFICATION.md",
+      "sha256": "be43166e1647fadd2948876a676ec0326231bdd756137e554645c20329b78e38",
+      "size": 7392
+    },
+    {
+      "path": "docs\\protocol\\HDVS_BMCS_Publisher_Originated_OnDemand_TEE_Protocol_v4E_Updated.tex",
+      "sha256": "643b60b3520b739706c41e68abe4c5ae334b1a89f1aff86c7960f89d4e7deb81",
+      "size": 57127
+    },
+    {
+      "path": "docs\\protocol\\HDVS_BMCS_V4E_ALGORITHM_EQUIVALENCE.md",
+      "sha256": "200b2843200b86c3a2c741004fca8ac502748735f7eb1f3f45b6d58f050e6f7c",
+      "size": 4136
+    },
+    {
+      "path": "docs\\protocol\\HDVS_BMCS_V4E_APPROVED_DECISIONS.md",
+      "sha256": "927d4fc15fa7af438f0a3540185d3302d8bc416020bc5a4ecf2e53c390b90a1e",
+      "size": 11362
+    },
+    {
+      "path": "docs\\protocol\\HDVS_BMCS_V4E_IMPLEMENTATION_PROFILE.md",
+      "sha256": "706dccb725c88b6d9d9cb5e5e5a678a01fd20e0b2287ef2a4c6fe1290a459907",
+      "size": 37469
+    },
+    {
+      "path": "docs\\protocol\\HDVS_BMCS_V4E_MATHEMATICAL_VERIFICATION.md",
+      "sha256": "9cbb888af80a5420ddc96efd8364a280afdcc9caaf7090ea93d805f0e0a7ec42",
+      "size": 15640
+    },
+    {
+      "path": "docs\\protocol\\HDVS_BMCS_V4E_PROTOCOL_SPECIFICATION.md",
+      "sha256": "3a4f50a311afd361b10fa094df2b13187461b0d390e2cd8b18e1d2f62469bfaa",
+      "size": 25821
+    },
+    {
+      "path": "docs\\protocol\\HDVS_BMCS_V4E_SECURITY_REQUIREMENTS.md",
+      "sha256": "f5055f70e51b0061b65f3e49499f3329ab67554459fb694a49804149243a5645",
+      "size": 12904
+    },
+    {
+      "path": "docs\\protocol\\HDVS_BMCS_V4E_SETTLEMENT_SPECIFICATION.md",
+      "sha256": "d33452fb407690b4b4afbe52c92ce0240397912c10eccf0c665d7d40ff2526d0",
+      "size": 11575
+    },
+    {
+      "path": "docs\\protocol\\PHASE_01_SOURCE_INVENTORY.md",
+      "sha256": "75a6fcafd3d979352738e5c9dbbeaac6b21db7af49bd73f0b4d010d4fdb58f38",
+      "size": 7895
+    },
+    {
+      "path": "config\\environment_inventory.json",
+      "sha256": "0fcca58ab76eff793d1dca7d0cafe6179462c464c7f0289f2ad74b3e32f0a3e7",
+      "size": 9114
+    },
+    {
+      "path": "logs\\phase_00_assessment.log",
+      "sha256": "cd072011598a82a1c7ef92dcd512e76ab6f9286a97e2e8a65df73b235b4861c2",
+      "size": 9213
+    },
+    {
+      "path": "logs\\phase_01a_readiness_diagnostics.json",
+      "sha256": "0f1adccba91ea4572b314784c6a02734fb4b5a7437e28c330fa476a7b411d41f",
+      "size": 3745
+    },
+    {
+      "path": "logs\\phase_01b_review_manifest.json",
+      "sha256": "b35899155b93282f40b0a418ff640deeee542ff22e475c148803241524392837",
+      "size": 7915
+    },
+    {
+      "path": "logs\\phase_01c_legacy_reference_access.json",
+      "sha256": "453215654054a69b68d995df01c47d061d8aabffb221151c66bd200fc66170e9",
+      "size": 21780
+    },
+    {
+      "path": "logs\\phase_01c_requirement_impact_inventory.json",
+      "sha256": "975263794d83f96516fc39dc56e3e6af47004d593155b8aba61e42879624f45a",
+      "size": 62114
+    },
+    {
+      "path": "logs\\phase_01c_review_manifest.json",
+      "sha256": "c99666cf32c9828ddca6156faa98e1cb40de939922ecb4107ce1f2f9ad0728c2",
+      "size": 11596
+    },
+    {
+      "path": "logs\\phase_01d_baseline.json",
+      "sha256": "32467fa387635c340f4d1a0c3f681532d862383bd602e21e6b1183c725900440",
+      "size": 1249
+    },
+    {
+      "path": "logs\\phase_01d_environment_diagnostics.json",
+      "sha256": "55b9c66476479de0d26c52c895379192ec780a82e797d49a40868eeb87df4b16",
+      "size": 727
+    },
+    {
+      "path": "logs\\phase_01d_verification.json",
+      "sha256": "4d45570a79d00324ac5c515a67687e0a0202782bd638f4648bcc2fc75ab88108",
+      "size": 1622
+    },
+    {
+      "path": "logs\\phase_01e_install.txt",
+      "sha256": "6b9ba6387804f26711753f285dddae36517d4919ea64c1922841b3e514d2c749",
+      "size": 22208
+    },
+    {
+      "path": "logs\\phase_01e_installed_packages.txt",
+      "sha256": "87b56f937bd418e9bed077fee8fb1d8e71656f9f05a08ea62638c0b3979ad7ce",
+      "size": 1708
+    },
+    {
+      "path": "logs\\phase_01e_local_package_provenance.json",
+      "sha256": "fe8535c6e9205c3cb837b407c3bdc93026e5fd8225e8fb41baf60a26d6851af5",
+      "size": 889
+    },
+    {
+      "path": "logs\\phase_01e_pip_check.txt",
+      "sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf",
+      "size": 31
+    },
+    {
+      "path": "logs\\phase_01e_smoke.txt",
+      "sha256": "cc6b0fa9332cc9d132e3794890ddbcba424955cc8076b1687a41715302582849",
+      "size": 13330
+    },
+    {
+      "path": "logs\\phase_02_crypto_tests.txt",
+      "sha256": "7cc0222b0571285b1cd7d36ffbf333f06662d98ea3d6326765df35701d272646",
+      "size": 460
+    },
+    {
+      "path": "logs\\phase_02_crypto_tests.xml",
+      "sha256": "7165f8532666fe8ea6dcc4eeeb1e13a2a859af7a527b36b87a6067e940be66db",
+      "size": 4115
+    },
+    {
+      "path": "logs\\phase_02_manuscript_extract.txt",
+      "sha256": "8a2361ccf6384b469b37b88d56b6893351591c364eaf62eba36cd1b47985e8c2",
+      "size": 116768
+    },
+    {
+      "path": "logs\\phase_02_source_hashes.json",
+      "sha256": "5227b45cc7a425870f788774754f4878521b69fb38528731ba67d3ccf9c947d8",
+      "size": 552
+    },
+    {
+      "path": "logs\\phase_02_verification.json",
+      "sha256": "95d64799bd49ed52e656b34fd53fb9a14241068f2e7151ffa138162a633dbe2c",
+      "size": 1043
+    },
+    {
+      "path": "logs\\phase_03_verification.json",
+      "sha256": "8d1cf207bed701de60b0e1e316106471181a4985401d1f5db52f4b09140645cb",
+      "size": 2083
+    },
+    {
+      "path": "logs\\phase_03_workflow_tests.txt",
+      "sha256": "7239849905a652b9b94b94841f36495ec39b5d09920428b2eb844932cf96856d",
+      "size": 446
+    },
+    {
+      "path": "logs\\phase_03_workflow_tests.xml",
+      "sha256": "1e34bdb0a318f76fd1ace072fdbaa3bb6c418e66d3ff5b37116d9cd0aa6fd9b2",
+      "size": 2948
+    },
+    {
+      "path": "logs\\phase_04_adjudication_tests.txt",
+      "sha256": "75854c027227e9a409bff643f230d12c2404a32768c2ceb7e2301b3198e9001f",
+      "size": 454
+    },
+    {
+      "path": "logs\\phase_04_adjudication_tests.xml",
+      "sha256": "ce06b6430fa9718659d9b298abada1f0f4a41d46ac7b311d4bbbc693a8bdf5d1",
+      "size": 2661
+    },
+    {
+      "path": "logs\\phase_04_verification.json",
+      "sha256": "afc0001f2d0773f37f1fe6b9a3cf091e85e0d4235b63bb1dfebaa1739ceaf7ce",
+      "size": 2353
+    },
+    {
+      "path": "logs\\phase_05_compile.txt",
+      "sha256": "53485ed8cd9fa5c7b1576ba0b1c1059507b6d09ac70b1318dcdfbba2779a3ca3",
+      "size": 2552
+    },
+    {
+      "path": "logs\\phase_05_contract_deployment.json",
+      "sha256": "e48be8cafa1f479a8969899676b0b2b99f061ccf762d32bd66690343bff38264",
+      "size": 689
+    },
+    {
+      "path": "logs\\phase_05_contract_tests.txt",
+      "sha256": "8256e90081ed12e6b20afe82e2b9e513f29b75cd122bf218c0be544e92dccaa4",
+      "size": 199198
+    },
+    {
+      "path": "logs\\phase_05_contract_tests.xml",
+      "sha256": "37f83c83fe1d1e1c1d8ecb94cbd185ed1141fffcbdb0c2dd9cb6f84e268b430d",
+      "size": 2478
+    },
+    {
+      "path": "logs\\phase_05_legacy_reference_hashes.json",
+      "sha256": "f2094b00798f7e7c7fe46908c3c553b86687bf1def7cbbe5a16b45bb231d1651",
+      "size": 770
+    },
+    {
+      "path": "logs\\phase_05_verification.json",
+      "sha256": "409e6ea840e54e4a8210d71d3a33863c5e82993a84215bfc806d93c046e1e2b6",
+      "size": 3421
+    },
+    {
+      "path": "build\\tests.json",
+      "sha256": "991806d48f005cac6edd6719ad072c35e5298e020d963c48a11ceb6fb67b1872",
+      "size": 22362
+    },
+    {
+      "path": "build\\contracts\\BRSC.json",
+      "sha256": "913e3851ee4ea72d20fe2a37bd5fa1dd9e4370baf5815e2229b564f489e130d3",
+      "size": 918649
+    },
+    {
+      "path": "build\\contracts\\IBroker.json",
+      "sha256": "ec1f67e8e4f541391892cefb858c653337ce362068958e36581ca2e54447d5ef",
+      "size": 63853
+    },
+    {
+      "path": "build\\contracts\\IModule.json",
+      "sha256": "0c22551abc3234e6aa710312af813fdd976ed29db1800faced4c21b67a394e14",
+      "size": 181055
+    },
+    {
+      "path": "build\\contracts\\ITask.json",
+      "sha256": "32bc138135a43679305f7c799abd92a8232513876ce9470a6d5b89d15cc6680b",
+      "size": 62700
+    },
+    {
+      "path": "build\\contracts\\ITSSC.json",
+      "sha256": "0e7517c9bf259a5c7a466800764311c8c3a0739a30ce7ef37ede80cd99974b64",
+      "size": 172083
+    },
+    {
+      "path": "build\\contracts\\ProtocolCodec.json",
+      "sha256": "ca6e4124e5b1edbd008d4ef947b5bef0903c13580797c398a1a30744e4a56499",
+      "size": 2370204
+    },
+    {
+      "path": "build\\contracts\\RejectingRelay.json",
+      "sha256": "580a262377cc9d9ff4c114a9417840eec153a86d5c8dd0e783b4c2ca5867372a",
+      "size": 95976
+    },
+    {
+      "path": "build\\contracts\\TaskTypes.json",
+      "sha256": "868e1815536a14778414d8fe0abd6f27de98a3566599e0ca803a783889e5bdb4",
+      "size": 62649
+    },
+    {
+      "path": "build\\contracts\\TSSC.json",
+      "sha256": "65b9071fcac62a32a10480a5af844841b7bafb7d669df3e449ba91ae79ca552c",
+      "size": 928817
+    },
+    {
+      "path": "build\\contracts\\TSSCAccounting.json",
+      "sha256": "caf15c9c538abb959812733ea29f67229a80d46e7cb0e2ed65e790dfdd51e537",
+      "size": 2179277
+    },
+    {
+      "path": "build\\contracts\\TSSCAdjudication.json",
+      "sha256": "d4788793b52a70e47da3943a422cd75304c07d828f040897163f689f8369aa4b",
+      "size": 3190198
+    },
+    {
+      "path": "build\\contracts\\TSSCEvidence.json",
+      "sha256": "24f469f72c32febd53cb08b06577b3c878e307770fa9d454f67f915fb2ee4a51",
+      "size": 1906359
+    },
+    {
+      "path": "build\\contracts\\TSSCInit.json",
+      "sha256": "5def09838a594fbbe4c12024be355a0df560e9d33dfc43beabc2e5874d85303d",
+      "size": 1600562
+    },
+    {
+      "path": "build\\contracts\\TSSCMembership.json",
+      "sha256": "a91e604794e1efa07dded23d82d10dcf3249e32f7bbb366ab65abb70e209ac8a",
+      "size": 1365567
+    },
+    {
+      "path": "build\\contracts\\TSSCSetup.json",
+      "sha256": "ac152357143ef819977747342472516cdaf71ae472308a81f8e0f387811a3d8d",
+      "size": 2578137
+    },
+    {
+      "path": "build\\contracts\\TSSCStorage.json",
+      "sha256": "e551e837da7a7d47af9c094931a8cc038c351c164b7b1b24008ddd2d0d01be20",
+      "size": 728437
+    }
+  ],
+  "changes_since_za0": []
+}

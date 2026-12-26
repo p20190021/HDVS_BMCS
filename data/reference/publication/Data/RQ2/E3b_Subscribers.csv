@@ -1,0 +1,16 @@
+x,series,median,Q1,Q3,n,unit,configuration_id
+1,Task-wide group,1.18776415,1.183880275,1.19013645,10,s/task,RQ2.1-GDH-c0
+1,All publisher-specific groups,2.69271235,2.68905155,2.6982022,10,s/task,RQ2.1-GDH-c0
+1,Total setup,17.61500965,17.567814125,17.640051125,10,s/task,RQ2.1-GDH-c0
+2,Task-wide group,1.37508615,1.372343975,1.376207075,10,s/task,RQ2.1-GDH-c5
+2,All publisher-specific groups,3.78614405,3.7829186,3.79834465,10,s/task,RQ2.1-GDH-c5
+2,Total setup,21.708945,21.670851225,21.741455725,10,s/task,RQ2.1-GDH-c5
+3,Task-wide group,1.56734335,1.56266665,1.57378495,10,s/task,RQ2.1-GDH-c6
+3,All publisher-specific groups,4.8885502,4.879647075,4.9350873,10,s/task,RQ2.1-GDH-c6
+3,Total setup,25.8785976,25.84519415,26.150819525,10,s/task,RQ2.1-GDH-c6
+4,Task-wide group,1.75386945,1.750535275,1.756690425,10,s/task,RQ2.1-GDH-c7
+4,All publisher-specific groups,5.9945979,5.9809606,6.023379125,10,s/task,RQ2.1-GDH-c7
+4,Total setup,30.1527983,30.120774575,30.17836835,10,s/task,RQ2.1-GDH-c7
+5,Task-wide group,1.94779985,1.94074755,1.9505306,10,s/task,RQ2.1-GDH-c8
+5,All publisher-specific groups,7.1228256,7.1059783,7.150881525,10,s/task,RQ2.1-GDH-c8
+5,Total setup,34.75198395,34.7267003,34.83345195,10,s/task,RQ2.1-GDH-c8

@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{3.5pt}
+\caption{Sampled individual validation-transaction gas and constrained execution outcomes.}
+\label{tab:rq3-feasibility}
+\begin{tabular}{rrrrrr}
+\hline
+$N_{RP}$ & Values/publisher & MOCV & TPV-V & HDVS: honest & HDVS: incorrect \\
+\hline
+6 & 50 & 1.653144 P & 0.162809 P & 0.288741 P & 0.503481 P \\
+6 & 250 & 6.748312 P & 0.162809 P & 0.288741 P & 0.503481 P \\
+6 & 1000 & 25.882988 F & 0.162809 P & 0.288741 P & 0.503469 P \\
+12 & 250 & 24.143082 F & 0.227028 P & 0.456896 P & 0.818227 P \\
+18 & 250 & 52.259316 F & 0.291234 P & 0.637678 P & 1.133479 P \\
+24 & 250 & 91.132925 F & 0.355440 P & 0.818461 P & 1.449345 P \\
+30 & 250 & 140.726209 F & 0.419658 P & 0.999245 P & 1.765743 P \\
+\hline
+\end{tabular}
+\par\smallskip\begin{minipage}{0.98\textwidth}\small
+Entries give the largest sampled individual transaction gas in millions (six decimal places preserve exact integer gas), followed by P (pass) or F (gas-cap failure). Seven workloads and four paths cover all 28 actual confirmations; all five MOCV failures are retained. Maxima come from ten extended-local trials per workload/path (200M transaction allowance, 220M block limit). Outcomes are actual executions under the 16,777,216-gas cap and 30M block limit: a Shanghai cap-enforced approximation, not native Fusaka. TPV-V is the original compact recorder, not the functionality-normalized estimate or supplementary matched variant. HDVS values include the largest applicable claim/finalization/adjudication transaction. These sampled maxima are not worst-case bounds.
+\end{minipage}
+\end{table*}

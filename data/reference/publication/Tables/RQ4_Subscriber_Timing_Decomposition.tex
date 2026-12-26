@@ -1,0 +1,39 @@
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\caption{Subscriber-scalability timing decomposition at $N_{RP}=6$ (medians of ten trial values).}
+\label{tab:rq4-subscriber-timing}
+\begin{tabular}{rlrrrrr}
+\hline
+$N_S$ & Path & Total: first & Total: all & After: first & After: all & Extra delivery \\
+ & & (s) & (s) & (s) & (s) & (s) \\
+\hline
+1 & HDVS-BMCS & 1.130 & 1.130 & 0.306 & 0.306 & 0.000 \\
+1 & TPV-D & 1.495 & 1.495 & 0.573 & 0.573 & 0.280 \\
+2 & HDVS-BMCS & 1.414 & 1.429 & 0.508 & 0.526 & 0.000 \\
+2 & TPV-D & 1.600 & 1.706 & 0.582 & 0.689 & 0.406 \\
+3 & HDVS-BMCS & 1.633 & 1.647 & 0.734 & 0.747 & 0.000 \\
+3 & TPV-D & 1.624 & 1.887 & 0.600 & 0.843 & 0.557 \\
+4 & HDVS-BMCS & 1.899 & 1.933 & 0.985 & 1.012 & 0.000 \\
+4 & TPV-D & 1.632 & 2.013 & 0.595 & 0.977 & 0.689 \\
+5 & HDVS-BMCS & 2.120 & 2.170 & 1.208 & 1.263 & 0.000 \\
+5 & TPV-D & 1.628 & 2.135 & 0.581 & 1.086 & 0.819 \\
+\hline
+\end{tabular}
+\par\medskip
+\begin{tabular}{rrrrrrrr}
+\hline
+$N_S$ & Pre-IPFS & IPFS & Decryption & Similarity & Recovery & Residual & Access/recovery \\
+ & (ms) & (ms) & (ms) & (ms) & (ms) & (ms) & (ms) \\
+\hline
+1 & 286.949 & 7.384 & 5.888 & 0.303 & 0.244 & 2.754 & 17.294 \\
+2 & 494.390 & 7.324 & 9.049 & 0.321 & 0.254 & 4.933 & 20.990 \\
+3 & 709.060 & 5.463 & 12.569 & 0.341 & 0.263 & 9.570 & 30.386 \\
+4 & 961.467 & 5.606 & 15.858 & 0.341 & 0.264 & 13.784 & 38.403 \\
+5 & 1,191.011 & 7.162 & 19.810 & 0.346 & 0.268 & 18.470 & 48.135 \\
+\hline
+\end{tabular}
+\par\smallskip\begin{minipage}{0.98\textwidth}\small
+Total is post-collection processing; after is processing after committed evidence availability. First/all use the actual first/all consumer completions. Bottom: HDVS only; subscriber means are formed within each trial before ten-trial aggregation. Access/recovery begins at each subscriber\textquotesingle s own IPFS request; pre-IPFS precedes that request. Similarity is Algorithm 1. Residual is the remaining request-to-use interval after the union of recorded retrieval/extraction/decryption/validation/recovery spans, not an isolated CPU or RPC cost. Components are medians, may include different timer boundaries and must not be added as a total. Concurrent subscribers share local infrastructure; no specific cause for increasing decryption/residual is established. Extra HDVS delivery is absent, not zero data-access time. Complete five-subscriber times converge and remain unchanged. All component values, Q1--Q3, earliest-request and outer-retrieval measurements remain in the review workbook/CSV inputs; no universal subscriber-independent latency claim is made.
+\end{minipage}
+\end{table*}

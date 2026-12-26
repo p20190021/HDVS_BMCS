@@ -1,0 +1,15 @@
+[package]
+name = "hdvs-za3-wrap-recovery"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.91"
+
+[dependencies]
+anyhow = "1.0"
+serde_json = "1.0"
+sha2 = "0.10"
+sp1-sdk = { version = "=6.1.0", default-features = false, features = ["native-gnark", "blocking"] }
+sp1-recursion-gnark-ffi = { version = "=6.1.0", features = ["native"] }
+
+[profile.release]
+debug = 0

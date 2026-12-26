@@ -1,0 +1,92 @@
+[
+    {
+        "ProcessName":  "vmmemWSL",
+        "Id":  28504,
+        "CPU":  null,
+        "WorkingSet64":  2430738432
+    },
+    {
+        "ProcessName":  "MsMpEng",
+        "Id":  6840,
+        "CPU":  null,
+        "WorkingSet64":  643887104
+    },
+    {
+        "ProcessName":  "OneDrive",
+        "Id":  24216,
+        "CPU":  779.796875,
+        "WorkingSet64":  616386560
+    },
+    {
+        "ProcessName":  "OneDrive.Sync.Service",
+        "Id":  6520,
+        "CPU":  216.921875,
+        "WorkingSet64":  608694272
+    },
+    {
+        "ProcessName":  "Memory Compression",
+        "Id":  4960,
+        "CPU":  null,
+        "WorkingSet64":  595865600
+    },
+    {
+        "ProcessName":  "Dell.TechHub.Instrumentation.SubAgent",
+        "Id":  10244,
+        "CPU":  null,
+        "WorkingSet64":  468582400
+    },
+    {
+        "ProcessName":  "msedge",
+        "Id":  30364,
+        "CPU":  300.3125,
+        "WorkingSet64":  465174528
+    },
+    {
+        "ProcessName":  "Code",
+        "Id":  35960,
+        "CPU":  46.5,
+        "WorkingSet64":  422174720
+    },
+    {
+        "ProcessName":  "explorer",
+        "Id":  19320,
+        "CPU":  273.1875,
+        "WorkingSet64":  378888192
+    },
+    {
+        "ProcessName":  "Secure System",
+        "Id":  820,
+        "CPU":  null,
+        "WorkingSet64":  325238784
+    },
+    {
+        "ProcessName":  "Code",
+        "Id":  10408,
+        "CPU":  86.21875,
+        "WorkingSet64":  280297472
+    },
+    {
+        "ProcessName":  "msedge",
+        "Id":  18616,
+        "CPU":  105.734375,
+        "WorkingSet64":  274505728
+    },
+    {
+        "ProcessName":  "Code",
+        "Id":  15916,
+        "CPU":  27.34375,
+        "WorkingSet64":  242462720
+    },
+    {
+        "ProcessName":  "codex",
+        "Id":  34800,
+        "CPU":  17.265625,
+        "WorkingSet64":  207134720
+    },
+    {
+        "ProcessName":  "StartMenuExperienceHost",
+        "Id":  20780,
+        "CPU":  11.140625,
+        "WorkingSet64":  207097856
+    }
+]

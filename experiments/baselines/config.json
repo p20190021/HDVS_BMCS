@@ -1,0 +1,11 @@
+{
+  "rpc": "http://127.0.0.1:18547",
+  "ipfs": "http://127.0.0.1:15001",
+  "compiler": {"version": "0.8.30", "viaIR": true, "optimizer_runs": 200, "evm_version": "shanghai"},
+  "transaction_gas_cap": 16777216,
+  "profile": "Shanghai cap-enforced approximation; not native applicable-fork execution",
+  "mocv": {"output": "experiments/baselines/mocv/results", "epochs": 2},
+  "tpv-v": {"output": "experiments/baselines/tpv/results/validation", "epochs": 2},
+  "tpv-d": {"output": "experiments/baselines/tpv/results/delivery", "requesters": 1},
+  "development_only": true
+}

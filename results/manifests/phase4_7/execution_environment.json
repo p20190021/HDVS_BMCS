@@ -1,0 +1,25 @@
+{
+  "compiler": "solc0.8.30 / viaIR / runs200 / Shanghai",
+  "production_runtime_bytes": {
+    "BRSC": 21439,
+    "TSSC": 24554
+  },
+  "reference": {
+    "rpc": "http://127.0.0.1:18547",
+    "transaction_cap": 16777216,
+    "block_gas_limit": 30000000,
+    "fork": "Shanghai; cap approximation, not native Fusaka"
+  },
+  "extended": {
+    "rpc": "http://127.0.0.1:18548",
+    "transaction_cap": 200000000,
+    "block_gas_limit": 220000000,
+    "condition": "Previously declared characterization profile; node was not running at readiness inspection. Start this existing profile before RQ3, not a production-limit change."
+  },
+  "IPFS": {
+    "endpoint": "http://127.0.0.1:15001",
+    "kind": "one native local offline Kubo",
+    "internet_latency_claim": false
+  },
+  "cryptographic_randomness": "fresh OS randomness; only public dataset generation seeded"
+}

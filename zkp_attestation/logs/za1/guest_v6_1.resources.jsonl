@@ -1,0 +1,6 @@
+{"elapsed_seconds": 0.008147253999936765, "rss_tree_bytes_sum": 1179648, "wsl_mem_available": 45616021504, "swap_free": 12884901888, "physical_disk_free": 453000421376, "linux_disk_free": 999928971264, "pids": 1}
+{"elapsed_seconds": 2.01183765899998, "rss_tree_bytes_sum": 437936128, "wsl_mem_available": 45134954496, "swap_free": 12884901888, "physical_disk_free": 453000245248, "linux_disk_free": 999928971264, "pids": 2}
+{"elapsed_seconds": 4.017449405999969, "rss_tree_bytes_sum": 437936128, "wsl_mem_available": 45407162368, "swap_free": 12884901888, "physical_disk_free": 453000241152, "linux_disk_free": 999906631680, "pids": 2}
+{"elapsed_seconds": 6.021207279999999, "rss_tree_bytes_sum": 572231680, "wsl_mem_available": 45232644096, "swap_free": 12884901888, "physical_disk_free": 453000237056, "linux_disk_free": 999906631680, "pids": 2}
+{"elapsed_seconds": 8.024941933000036, "rss_tree_bytes_sum": 118644736, "wsl_mem_available": 45598707712, "swap_free": 12884901888, "physical_disk_free": 453000237056, "linux_disk_free": 999894310912, "pids": 2}
+{"elapsed_seconds": 10.029090996000036, "rss_tree_bytes_sum": 201756672, "wsl_mem_available": 45560107008, "swap_free": 12884901888, "physical_disk_free": 453000237056, "linux_disk_free": 999857913856, "pids": 2}

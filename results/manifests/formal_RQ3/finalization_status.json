@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "returncode": 0,
+  "completed_utc_ns": 1797191168380837300,
+  "analysis_only_reader_correction": "Reference matrices read from the recorded expected envelope; no experimental execution repeated.",
+  "integrity_record": "archive/source_changes/formal_RQ3/review_integrity.json"
+}

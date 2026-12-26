@@ -1,0 +1,40 @@
+{
+  "proof_artifact_sha256": "100e60d1400f6cac71e2aab70b589149653182a7d0abe9a3d0efcdf06d8fc8f2",
+  "proof_bytes": 260,
+  "proof_sha256": "121a942a3300d359e8f3f9061e0e5a0cf6e676b18cf279962ead6f8d1b3a06b3",
+  "selector": "0xa4594c59",
+  "metadata": {
+    "zktype": "Succinct",
+    "zkvm_version": "v5.0.0",
+    "program_id": {
+      "verifier_id": "0x00e874289e8c7f42381b6220f438801d2d1478dc8230f866a31e5ceec6e93322",
+      "verifier_proof_id": "0x4f143a748ed01f231e446c03d2018843e4c6a3689ae1c308ddb93c462233e946",
+      "aggregator_id": "0x002bb66c60302a81a621d7899e3f6ee1d0db9fb1eae5d1e80e94a33cb1e24922"
+    },
+    "proof_type": "Verifier"
+  },
+  "journal_sha256": "d6f21bf05343cff1d3ea5f7043bd113d653a59ddda0ba810d258821a5b2ac5f1",
+  "journal_bytes": 1152,
+  "canonical_abi_roundtrip": true,
+  "result": 0,
+  "trusted_prefix": 1,
+  "timestamp_ms": 1723799509167,
+  "public_key_hex": "5075626c69634b657928343032626137353561336335346339653737643937656233663035663562383232373732326666383631653465633537623137356634636263656135613463343534643437613863316637386466343931373533623931346231313738333335636334326435653332666337323864393932613064333337333662633137336529",
+  "public_key_text": "PublicKey(402ba755a3c54c9e77d97eb3f05f5b8227722ff861e4ec57b175f4cbcea5a4c454d47a8c1f78df491753b914b1178335cc42d5e32fc728d992a0d33736bc173e)",
+  "public_key_bytes": 139,
+  "nonce_hex": "31323334",
+  "pcrs": [
+    {
+      "index": 3,
+      "hex": "b0c424e9f3727f78f370d4332f3e6e2bb02a288d9bc3c4697102d70744de0b064366fbb3190402deeb4d144e4ab17d4f"
+    },
+    {
+      "index": 4,
+      "hex": "dcd9866c46ee2878f5fd80f955c12a8c11de276346846579d0d077933757988144c96dc4c5fb708c20c04a4ee34639ab"
+    }
+  ],
+  "module_id": "i-07fd4cc4df935eab0-enc01915a74e6ed4aa6",
+  "exact_match_native_sample1_prefix1": true,
+  "suitable_key_field_for_za2_mutation": true,
+  "proof_verified": false
+}

@@ -1,0 +1,376 @@
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/NitroEnclaveVerifier.sol:183:65
+    |
+183 |     function checkTrustedIntermediateCerts(bytes32[][] calldata _report_certs) public view returns (uint8[] memory) {
+    |                                                                 ^^^^^^^^^^^^^ help: consider using: `_reportCerts`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[unsafe-cheatcode]: usage of unsafe cheatcodes that can perform dangerous operations
+  --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/test/NitroEnclavePicoTest.t.sol:17:31
+   |
+17 |     string picoInputJson = vm.readFile(string.concat(vm.projectRoot(), "/test/assets/inputs.json"));
+   |                               ^^^^^^^^
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#unsafe-cheatcode
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/interfaces/INitroEnclaveVerifier.sol:282:65
+    |
+282 |     function checkTrustedIntermediateCerts(bytes32[][] calldata _report_certs) external view returns (uint8[] memory);
+    |                                                                 ^^^^^^^^^^^^^ help: consider using: `_reportCerts`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[mixed-case-function]: function names should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:128:14
+    |
+128 |     function invert_Fp(uint256 a) internal view returns (uint256 x) {
+    |              ^^^^^^^^^ help: consider using: `invertFp`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-function
+
+note[unsafe-cheatcode]: usage of unsafe cheatcodes that can perform dangerous operations
+  --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/test/NitroEnclavePicoTest.t.sol:19:12
+   |
+19 |         vm.readFile(string.concat(vm.projectRoot(), "/test/assets/inputs-aggregated.json"));
+   |            ^^^^^^^^
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#unsafe-cheatcode
+
+note[unsafe-cheatcode]: usage of unsafe cheatcodes that can perform dangerous operations
+  --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/script/MultiChainSetZkConfig.s.sol:25:19
+   |
+25 |         return vm.readFile(configPath);
+   |                   ^^^^^^^^
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#unsafe-cheatcode
+
+note[unsafe-cheatcode]: usage of unsafe cheatcodes that can perform dangerous operations
+  --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/script/MultiChainDeploy.s.sol:31:19
+   |
+31 |         return vm.readFile(configPath);
+   |                   ^^^^^^^^
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#unsafe-cheatcode
+
+note[screaming-snake-case-const]: constants should use SCREAMING_SNAKE_CASE
+  --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/script/NitroEnclaveVerifier.s.sol:21:31
+   |
+21 |     address internal constant owner = 0xC9b9010654694AF1aa538d108e2140E318Fa78fF;
+   |                               ^^^^^ help: consider using: `OWNER`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#screaming-snake-case-const
+
+note[unsafe-cheatcode]: usage of unsafe cheatcodes that can perform dangerous operations
+  --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/script/NitroEnclaveVerifier.s.sol:33:43
+   |
+33 |             string memory deployment = vm.readFile(fp);
+   |                                           ^^^^^^^^
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#unsafe-cheatcode
+
+note[mixed-case-function]: function names should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:143:14
+    |
+143 |     function sqrt_Fp(uint256 a) internal view returns (uint256 x) {
+    |              ^^^^^^^ help: consider using: `sqrtFp`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-function
+
+note[unused-import]: unused imports should be removed
+ --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/script/MultiChainDeploy.s.sol:4:9
+  |
+4 | import {Script, console} from "forge-std/Script.sol";
+  |         ^^^^^^
+  |
+  = help: https://book.getfoundry.sh/reference/forge/forge-lint#unused-import
+
+note[mixed-case-function]: function names should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:158:14
+    |
+158 |     function isSquare_Fp(uint256 a) internal view returns (bool) {
+    |              ^^^^^^^^^^^ help: consider using: `isSquareFp`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-function
+
+note[mixed-case-function]: function names should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:175:14
+    |
+175 |     function sqrt_Fp2(uint256 a0, uint256 a1, bool hint) internal view returns (uint256 x0, uint256 x1) {
+    |              ^^^^^^^^ help: consider using: `sqrtFp2`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-function
+
+note[mixed-case-function]: function names should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:199:14
+    |
+199 |     function compress_g1(uint256 x, uint256 y) internal view returns (uint256 c) {
+    |              ^^^^^^^^^^^ help: consider using: `compressG1`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-function
+
+note[unsafe-cheatcode]: usage of unsafe cheatcodes that can perform dangerous operations
+  --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/script/NitroEnclaveVerifier.s.sol:54:43
+   |
+54 |             string memory deployment = vm.readFile(fp);
+   |                                           ^^^^^^^^
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#unsafe-cheatcode
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:210:17
+    |
+210 |         uint256 y_pos = sqrt_Fp(addmod(mulmod(mulmod(x, x, P), x, P), 3, P));
+    |                 ^^^^^ help: consider using: `yPos`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[unsafe-cheatcode]: usage of unsafe cheatcodes that can perform dangerous operations
+  --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/script/NitroEnclaveVerifier.s.sol:66:29
+   |
+66 |             deployment = vm.readFile(fp);
+   |                             ^^^^^^^^
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#unsafe-cheatcode
+
+note[unsafe-cheatcode]: usage of unsafe cheatcodes that can perform dangerous operations
+  --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/script/NitroEnclaveVerifier.s.sol:75:12
+   |
+75 |         vm.writeFile(fp, deployment);
+   |            ^^^^^^^^^
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#unsafe-cheatcode
+
+note[mixed-case-function]: function names should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:227:14
+    |
+227 |     function decompress_g1(uint256 c) internal view returns (uint256 x, uint256 y) {
+    |              ^^^^^^^^^^^^^ help: consider using: `decompressG1`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-function
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:234:14
+    |
+234 |         bool negate_point = c & 1 == 1;
+    |              ^^^^^^^^^^^^ help: consider using: `negatePoint`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[mixed-case-function]: function names should use mixedCase
+  --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/script/NitroEnclaveVerifier.s.sol:78:14
+   |
+78 |     function deploySP1Verifier() public {
+   |              ^^^^^^^^^^^^^^^^^ help: consider using: `deploySp1Verifier`
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-function
+
+note[mixed-case-function]: function names should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:262:14
+    |
+262 |     function compress_g2(uint256 x0, uint256 x1, uint256 y0, uint256 y1)
+    |              ^^^^^^^^^^^ help: consider using: `compressG2`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-function
+
+note[unsafe-cheatcode]: usage of unsafe cheatcodes that can perform dangerous operations
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/script/NitroEnclaveVerifier.s.sol:129:35
+    |
+129 |         string memory config = vm.readFile(configPath);
+    |                                   ^^^^^^^^
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#unsafe-cheatcode
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:278:17
+    |
+278 |         uint256 y0_pos;
+    |                 ^^^^^^ help: consider using: `y0Pos`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:279:17
+    |
+279 |         uint256 y1_pos;
+    |                 ^^^^^^ help: consider using: `y1Pos`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:282:21
+    |
+282 |             uint256 a_3 = mulmod(mulmod(x0, x0, P), x0, P);
+    |                     ^^^ help: consider using: `a3`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[unsafe-cheatcode]: usage of unsafe cheatcodes that can perform dangerous operations
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/script/NitroEnclaveVerifier.s.sol:179:38
+    |
+179 |         string memory proofJson = vm.readFile(path);
+    |                                      ^^^^^^^^
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#unsafe-cheatcode
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:283:21
+    |
+283 |             uint256 b_3 = mulmod(mulmod(x1, x1, P), x1, P);
+    |                     ^^^ help: consider using: `b3`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[unsafe-cheatcode]: usage of unsafe cheatcodes that can perform dangerous operations
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/script/NitroEnclaveVerifier.s.sol:223:38
+    |
+223 |         string memory proofJson = vm.readFile(path);
+    |                                      ^^^^^^^^
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#unsafe-cheatcode
+
+note[mixed-case-function]: function names should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:321:14
+    |
+321 |     function decompress_g2(uint256 c0, uint256 c1)
+    |              ^^^^^^^^^^^^^ help: consider using: `decompressG2`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-function
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:332:14
+    |
+332 |         bool negate_point = c0 & 1 == 1;
+    |              ^^^^^^^^^^^^ help: consider using: `negatePoint`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[unsafe-cheatcode]: usage of unsafe cheatcodes that can perform dangerous operations
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/script/NitroEnclaveVerifier.s.sol:240:38
+    |
+240 |         string memory proofJson = vm.readFile(path);
+    |                                      ^^^^^^^^
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#unsafe-cheatcode
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:342:17
+    |
+342 |         uint256 a_3 = mulmod(mulmod(x0, x0, P), x0, P);
+    |                 ^^^ help: consider using: `a3`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[unused-import]: unused imports should be removed
+  --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/script/NitroEnclaveVerifier.s.sol:13:9
+   |
+13 | import {SP1VerifierGateway} from "@sp1-contracts/SP1VerifierGateway.sol";
+   |         ^^^^^^^^^^^^^^^^^^
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#unused-import
+
+note[unused-import]: unused imports should be removed
+  --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/script/NitroEnclaveVerifier.s.sol:15:9
+   |
+15 | import {Ownable} from "@solady/auth/Ownable.sol";
+   |         ^^^^^^^
+   |
+   = help: https://book.getfoundry.sh/reference/forge/forge-lint#unused-import
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:343:17
+    |
+343 |         uint256 b_3 = mulmod(mulmod(x1, x1, P), x1, P);
+    |                 ^^^ help: consider using: `b3`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[mixed-case-function]: function names should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:365:14
+    |
+365 |     function publicInputMSM(uint256[2] calldata input) internal view returns (uint256 x, uint256 y) {
+    |              ^^^^^^^^^^^^^^ help: consider using: `publicInputMsm`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-function
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:427:18
+    |
+427 |         (uint256 Ax, uint256 Ay) = decompress_g1(compressedProof[0]);
+    |                  ^^ help: consider using: `ax`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:427:30
+    |
+427 |         (uint256 Ax, uint256 Ay) = decompress_g1(compressedProof[0]);
+    |                              ^^ help: consider using: `ay`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:428:18
+    |
+428 |         (uint256 Bx0, uint256 Bx1, uint256 By0, uint256 By1) = decompress_g2(compressedProof[2], compressedProof[1]);
+    |                  ^^^ help: consider using: `bx0`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:428:31
+    |
+428 |         (uint256 Bx0, uint256 Bx1, uint256 By0, uint256 By1) = decompress_g2(compressedProof[2], compressedProof[1]);
+    |                               ^^^ help: consider using: `bx1`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:428:44
+    |
+428 |         (uint256 Bx0, uint256 Bx1, uint256 By0, uint256 By1) = decompress_g2(compressedProof[2], compressedProof[1]);
+    |                                            ^^^ help: consider using: `by0`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:428:57
+    |
+428 |         (uint256 Bx0, uint256 Bx1, uint256 By0, uint256 By1) = decompress_g2(compressedProof[2], compressedProof[1]);
+    |                                                         ^^^ help: consider using: `by1`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:429:18
+    |
+429 |         (uint256 Cx, uint256 Cy) = decompress_g1(compressedProof[3]);
+    |                  ^^ help: consider using: `cx`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:429:30
+    |
+429 |         (uint256 Cx, uint256 Cy) = decompress_g1(compressedProof[3]);
+    |                              ^^ help: consider using: `cy`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:430:18
+    |
+430 |         (uint256 Lx, uint256 Ly) = publicInputMSM(input);
+    |                  ^^ help: consider using: `lx`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+
+note[mixed-case-variable]: mutable variables should use mixedCase
+   --> /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/src/pico/Groth16Verifier.sol:430:30
+    |
+430 |         (uint256 Lx, uint256 Ly) = publicInputMSM(input);
+    |                              ^^ help: consider using: `ly`
+    |
+    = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-variable
+

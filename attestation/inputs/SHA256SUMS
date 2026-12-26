@@ -1,0 +1,3 @@
+5e0f43c66a46442c20d094fe3afa1a6519811e0e808da868831a9cca71593413  attestation/inputs/sp1-verifier.elf
+2e35545ebe87494d6fc8f8bdf9f92913162457b5cf1463bb739a4e49a55325c6  attestation/inputs/attestation.input.abi
+d6f21bf05343cff1d3ea5f7043bd113d653a59ddda0ba810d258821a5b2ac5f1  zkp_attestation/artifacts/za3/wrap_recovered/journal.abi

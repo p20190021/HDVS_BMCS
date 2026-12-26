@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "status": "ACTIVE_IDENTIFIED_CURRENT_SOLIDITY_SOURCES",
+  "compiler": {
+    "version": "0.8.30",
+    "viaIR": true,
+    "optimizer_runs": 200,
+    "target": "shanghai"
+  },
+  "entries": {
+    "MOCV": {
+      "compiler_input": "results\\development\\phase4_6\\MOCV\\MOCV\\paired-mocv\\attempt-001\\compiler\\compiler_input.json",
+      "input_sha256": "65065f0f7ce41af0e5336a058fc30b2aed77bd79fb85487c9a21a92ab49a4ae6",
+      "compiler_output": "results\\development\\phase4_6\\MOCV\\MOCV\\paired-mocv\\attempt-001\\compiler\\compiler_output.json",
+      "output_sha256": "7da12baf72da6fbaa44c045d677375f072c7ae005056680d1155f3cb03fe9b41",
+      "source_identification": {
+        "schema_version": "1.0",
+        "status": "ACTIVE_SOURCE_MATCH_REQUIRED",
+        "source_hashes": {
+          "shared/Algorithm1.sol": "e754a974ad1aa433acde84d718e59f0c11367d865f12bf73e130b6d855cfb202",
+          "tpv/contracts/TPVResult.sol": "147237914d1df896fa1b0945b226d4966ba3a8ab4a0150855926d2c7849a2cc2",
+          "mocv/contracts/MOCV.sol": "2e22ed36e5ac995829d867366b07a340104ddb8032956745b0a0dd94dfa8d499"
+        },
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "viaIR": true,
+          "evmVersion": "shanghai",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode.object",
+                "evm.deployedBytecode.object"
+              ]
+            }
+          }
+        },
+        "compiler_input_sha256": "65065f0f7ce41af0e5336a058fc30b2aed77bd79fb85487c9a21a92ab49a4ae6"
+      },
+      "actual_comparison_deployment": [
+        {
+          "source": "mocv/contracts/MOCV.sol",
+          "address": "0x9eA5cF6d1b860746cea5416225833bA5158b6E71",
+          "runtime_bytes": 8682,
+          "creation_bytes": 9859,
+          "full_initcode_bytes": 10563,
+          "runtime_headroom": 15894,
+          "transaction": "1cc09ad318268b1a2c775be375cefa4ddff4ed1b1179a2bffc389aa081ce0418"
+        }
+      ]
+    },
+    "TPV": {
+      "compiler_input": "results\\development\\phase4_6\\TPV\\TPV-V\\paired-tpvv\\attempt-002\\compiler\\compiler_input.json",
+      "input_sha256": "65065f0f7ce41af0e5336a058fc30b2aed77bd79fb85487c9a21a92ab49a4ae6",
+      "compiler_output": "results\\development\\phase4_6\\TPV\\TPV-V\\paired-tpvv\\attempt-002\\compiler\\compiler_output.json",
+      "output_sha256": "7da12baf72da6fbaa44c045d677375f072c7ae005056680d1155f3cb03fe9b41",
+      "source_identification": {
+        "schema_version": "1.0",
+        "status": "ACTIVE_SOURCE_MATCH_REQUIRED",
+        "source_hashes": {
+          "shared/Algorithm1.sol": "e754a974ad1aa433acde84d718e59f0c11367d865f12bf73e130b6d855cfb202",
+          "tpv/contracts/TPVResult.sol": "147237914d1df896fa1b0945b226d4966ba3a8ab4a0150855926d2c7849a2cc2",
+          "mocv/contracts/MOCV.sol": "2e22ed36e5ac995829d867366b07a340104ddb8032956745b0a0dd94dfa8d499"
+        },
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "viaIR": true,
+          "evmVersion": "shanghai",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode.object",
+                "evm.deployedBytecode.object"
+              ]
+            }
+          }
+        },
+        "compiler_input_sha256": "65065f0f7ce41af0e5336a058fc30b2aed77bd79fb85487c9a21a92ab49a4ae6"
+      },
+      "actual_comparison_deployment": [
+        {
+          "source": "tpv/contracts/TPVResult.sol",
+          "address": "0x0Ab862032AdAD006aEEE49389d0076E73FA91bd6",
+          "runtime_bytes": 3579,
+          "creation_bytes": 4333,
+          "full_initcode_bytes": 4493,
+          "runtime_headroom": 20997,
+          "transaction": "f443a325c04f61bed735420223c900bf293f173a14a199131a881c0862aa2e34"
+        }
+      ]
+    },
+    "QuaEva_A1": {
+      "compiler_input": "results\\development\\phase4_6A\\TPV\\QuaEva_A1\\quaeva-six-workers-serialization\\attempt-001\\compiler\\compiler_input.json",
+      "input_sha256": "576334cbc08a9e94940273a71acb1833220769c99f7ef8f9ab3290fd8bd7e357",
+      "compiler_output": "results\\development\\phase4_6A\\TPV\\QuaEva_A1\\quaeva-six-workers-serialization\\attempt-001\\compiler\\compiler_output.json",
+      "output_sha256": "99a947393ef2278f54c911a78cc009041f18a867b48a50a42cc72cbd19cc2e19",
+      "source_identification": {
+        "schema_version": "1.0",
+        "status": "ACTIVE_SOURCE_MATCH_REQUIRED",
+        "source_hashes": {
+          "shared/Algorithm1.sol": "e754a974ad1aa433acde84d718e59f0c11367d865f12bf73e130b6d855cfb202",
+          "tpv/contracts/QuaEvaEvidence.sol": "a073f01ed3619e6a9214ce989827550a583de6edad4c392e948d1891eee59334",
+          "tpv/contracts/TPVResult.sol": "147237914d1df896fa1b0945b226d4966ba3a8ab4a0150855926d2c7849a2cc2",
+          "mocv/contracts/MOCV.sol": "2e22ed36e5ac995829d867366b07a340104ddb8032956745b0a0dd94dfa8d499"
+        },
+        "settings": {
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "viaIR": true,
+          "evmVersion": "shanghai",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode.object",
+                "evm.deployedBytecode.object"
+              ]
+            }
+          }
+        },
+        "compiler_input_sha256": "576334cbc08a9e94940273a71acb1833220769c99f7ef8f9ab3290fd8bd7e357"
+      },
+      "actual_comparison_deployment": [
+        {
+          "source": "tpv/contracts/QuaEvaEvidence.sol",
+          "address": "0xEeF665Ff2F6DD62F5F058ab9A90254479819dAe3",
+          "runtime_bytes": 3142,
+          "creation_bytes": 6350,
+          "full_initcode_bytes": 7950,
+          "runtime_headroom": 21434,
+          "transaction": "2e08afa49888ada472faac5ee86218e2a6b20b411e06cc0399fbbabf09d32e3e"
+        }
+      ],
+      "scope": "Separate reference evidence/key contract only; TPVResult unchanged."
+    }
+  }
+}

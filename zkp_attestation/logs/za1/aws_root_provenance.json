@@ -1,0 +1,6 @@
+{
+  "url": "https://aws-nitro-enclaves.amazonaws.com/AWS_NitroEnclaves_Root-G1.zip",
+  "sha256_zip": "8cf60e2b2efca96c6a9e71e851d00c1b6991cc09eadbe64a6a1d1b1eb9faff7c",
+  "sha256_der": "641a0321a3e244efe456463195d606317ed7cdcc3c1756e09893f3c68f79bb5b",
+  "published_fingerprint_source": "https://docs.aws.amazon.com/enclaves/latest/user/verify-root.html"
+}

@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/native-auth",
+    "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v6/samples/attestation_1.report",
+    "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/aws_root_official.der",
+    "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/native",
+    "1"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 2.0118376679999983,
+  "peak_rss_tree_sum_bytes": 1232896,
+  "minimum_wsl_mem_available": 47297851392,
+  "stopped_reason": null,
+  "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+}

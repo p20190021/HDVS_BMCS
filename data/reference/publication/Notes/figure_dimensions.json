@@ -1,0 +1,66 @@
+{
+  "font_family": "Times New Roman",
+  "axis_labels_pt": 8.2,
+  "ticks_pt": 8,
+  "legends_pt": 8,
+  "panel_identifiers_pt": 8.2,
+  "numerical_annotations_pt": 8,
+  "line_width_pt": 1.0,
+  "markers_pt": 3.2,
+  "figures": [
+    {
+      "figure": "E1",
+      "name": "E1_validation_correctness",
+      "width_in": 7.16,
+      "height_in": 2.08
+    },
+    {
+      "figure": "E2",
+      "name": "E2_financial_accountability",
+      "width_in": 3.486111111111111,
+      "height_in": 1.5
+    },
+    {
+      "figure": "E3",
+      "name": "E3_confidentiality_authentication_overhead",
+      "width_in": 3.486111111111111,
+      "height_in": 1.6388888888888888
+    },
+    {
+      "figure": "E3d",
+      "name": "E3d_setup_gas_breakdown",
+      "width_in": 3.486111111111111,
+      "height_in": 1.8055555555555556
+    },
+    {
+      "figure": "E4",
+      "name": "E4_primary_validation_efficiency",
+      "width_in": 3.486111111111111,
+      "height_in": 1.5
+    },
+    {
+      "figure": "E5",
+      "name": "E5_accountability_overhead",
+      "width_in": 3.486111111111111,
+      "height_in": 1.5
+    },
+    {
+      "figure": "E6a",
+      "name": "E6a_processing_stages",
+      "width_in": 3.486111111111111,
+      "height_in": 1.3611111111111112
+    },
+    {
+      "figure": "E6",
+      "name": "E6_data_utilization_scalability",
+      "width_in": 3.486111111111111,
+      "height_in": 1.5
+    },
+    {
+      "figure": "E7",
+      "name": "E7_epoch_submission_scalability",
+      "width_in": 3.486111111111111,
+      "height_in": 1.5
+    }
+  ]
+}

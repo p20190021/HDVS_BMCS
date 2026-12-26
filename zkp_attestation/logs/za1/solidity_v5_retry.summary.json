@@ -1,0 +1,24 @@
+{
+  "command": [
+    "forge",
+    "build",
+    "--root",
+    "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts",
+    "--use",
+    "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/toolchains/solc-0.8.27",
+    "--out",
+    "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/solidity-v5/out",
+    "--cache-path",
+    "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/solidity-v5/cache",
+    "--build-info",
+    "--extra-output",
+    "metadata",
+    "--offline"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 10.027298200000018,
+  "peak_rss_tree_sum_bytes": 722567168,
+  "minimum_wsl_mem_available": 46480486400,
+  "stopped_reason": null,
+  "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+}

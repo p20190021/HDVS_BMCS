@@ -1,0 +1,90 @@
+{
+  "status": "PASS_WITH_CONDITIONS",
+  "classification": "Fresh representative verification; never pooled with publication records",
+  "trials_processed": 11,
+  "operation_rows": 203,
+  "gas_rows_with_non_intrinsic_residual": 27,
+  "checks": [
+    {
+      "trial_id": "RQ1.1-boundaries-c0-HDVS-M-i0",
+      "transaction_counts_agree": true,
+      "calldata_sizes_agree": true,
+      "validation_outputs_agree": true,
+      "mandatory_verifications": 1
+    },
+    {
+      "trial_id": "RQ1.1-seeded-c0-HDVS-M-i0",
+      "transaction_counts_agree": true,
+      "calldata_sizes_agree": true,
+      "validation_outputs_agree": true,
+      "mandatory_verifications": 1
+    },
+    {
+      "trial_id": "RQ1.3-financial-E2-c1-HDVS-i0",
+      "transaction_counts_agree": true,
+      "calldata_sizes_agree": true,
+      "financial_reference_agreement": true,
+      "published_obligations_agree": true,
+      "validation_outputs_agree": true,
+      "mandatory_verifications": 3
+    },
+    {
+      "trial_id": "RQ1.3-gdh-c3-HDVS-i0",
+      "transaction_counts_agree": true,
+      "calldata_sizes_agree": true,
+      "accountability_outcomes_agree": true
+    },
+    {
+      "trial_id": "RQ2.1-GDH-c0-HDVS-i0",
+      "transaction_counts_agree": true,
+      "calldata_sizes_agree": true,
+      "validation_outputs_agree": null,
+      "group_setup_completed": true,
+      "mandatory_verifications": 0
+    },
+    {
+      "trial_id": "RQ2.2-evidence-c0-HDVS-i0",
+      "transaction_counts_agree": true,
+      "calldata_sizes_agree": true,
+      "validation_outputs_agree": true,
+      "mandatory_verifications": 1
+    },
+    {
+      "trial_id": "RQ3-adjudication-HDVS-c2-HDVS-i0",
+      "transaction_counts_agree": true,
+      "calldata_sizes_agree": true,
+      "validation_outputs_agree": true,
+      "mandatory_verifications": 20
+    },
+    {
+      "trial_id": "RQ4-scalability-c5-HDVS-i0",
+      "transaction_counts_agree": true,
+      "calldata_sizes_agree": true,
+      "validation_outputs_agree": true,
+      "mandatory_verifications": 1
+    },
+    {
+      "trial_id": "RQ3-scalability-c0-TPV-V-i0",
+      "transaction_counts_agree": true,
+      "calldata_sizes_agree": true,
+      "validation_outputs_agree": true,
+      "mandatory_verifications": null
+    },
+    {
+      "trial_id": "RQ4-scalability-c0-TPV-D-i0",
+      "transaction_counts_agree": true,
+      "calldata_sizes_agree": true,
+      "validation_outputs_agree": true,
+      "mandatory_verifications": null
+    },
+    {
+      "trial_id": "RQ3-scalability-c0-MOCV-i0",
+      "transaction_counts_agree": true,
+      "calldata_sizes_agree": true,
+      "validation_outputs_agree": true,
+      "mandatory_verifications": null
+    }
+  ],
+  "outputs": "outputs/representative",
+  "timing_policy": "No off-chain timing equality required"
+}

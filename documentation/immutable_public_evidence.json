@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "files": [
+    {
+      "path": "attestation/inputs/sp1-verifier.elf",
+      "sha256": "5e0f43c66a46442c20d094fe3afa1a6519811e0e808da868831a9cca71593413",
+      "unchanged": true
+    },
+    {
+      "path": "attestation/inputs/attestation.input.abi",
+      "sha256": "2e35545ebe87494d6fc8f8bdf9f92913162457b5cf1463bb739a4e49a55325c6",
+      "unchanged": true
+    },
+    {
+      "path": "zkp_attestation/artifacts/za3/wrap_recovered/journal.abi",
+      "sha256": "d6f21bf05343cff1d3ea5f7043bd113d653a59ddda0ba810d258821a5b2ac5f1",
+      "unchanged": true
+    },
+    {
+      "path": "zkp_attestation/artifacts/za3/wrap_recovered/proof.evm.bin",
+      "sha256": "3e7d412dc922933f29c8b69dda0ad533db808f78a69b2db3a84b0e30124abe1e",
+      "unchanged": true
+    },
+    {
+      "path": "zkp_attestation/artifacts/za3/wrap_recovered/proof.sdk.bin",
+      "sha256": "7f9a70e42dd18889528b398820e11922fe31e4d9685d9460a805a689402d38c4",
+      "unchanged": true
+    }
+  ],
+  "scope": "Retained public cryptographic byte strings; native proof verification itself was already performed and is not rerun for packaging"
+}

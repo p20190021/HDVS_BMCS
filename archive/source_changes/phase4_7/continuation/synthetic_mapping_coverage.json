@@ -1,0 +1,22 @@
+{
+  "classification": "SYNTHETIC_DEVELOPMENT_MAPPING_ONLY; never measured observations",
+  "coverage": {
+    "RQ1/E1a_Numerical": 108,
+    "RQ1/Boundary_Fixtures": 3,
+    "RQ3/Workflow_Events": 3,
+    "RQ3/Validation_Trials": 5,
+    "RQ3/Mixed_Tasks": 1,
+    "RQ3/Feasibility": 1,
+    "RQ4/Epoch_Schedules": 4,
+    "RQ4/Epoch_Events": 1,
+    "RQ4/Shared_Evidence": 30,
+    "RQ3/E4a_Volume_Gas": 1,
+    "RQ3/E4b_Publishers_Gas": 1,
+    "RQ3/E4c_Volume_Time": 1,
+    "RQ3/E4d_Publishers_Time": 1,
+    "RQ3/Feasibility_Table": 2,
+    "RQ3/E5a_Rate_Gas": 1,
+    "RQ3/E5b_Rate_Time": 1
+  },
+  "no_RunStore_or_complete_json_created": true
+}

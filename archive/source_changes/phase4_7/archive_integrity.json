@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "phase_readiness_status": "PASS_WITH_CONDITIONS",
+  "zip": "review/HDVS_BMCS_Source_Review.zip",
+  "bytes": 51871192,
+  "sha256": "d3ef1939c802d0754ad036ab84a51b8a4fee2807c8841e2327e5575b27cd7194",
+  "members": 1668,
+  "verified_sha256_entries": 1667,
+  "CRC": "PASS",
+  "coverage": "PASS",
+  "manifest_excludes_itself": true,
+  "architecture_freeze": {
+    "status": "PASS",
+    "unchanged_files": 77,
+    "changed_files": []
+  },
+  "preserved_review_sha256": "7d904f06a80c9e587d30c86300757e4e986a3e5bae9710dc9c2848e810f7ade6",
+  "preserved_continuation_review_sha256": "004ee52a84ca4e1569c071a8ebd6125df337105b1749ac6a420fd6b70790ab3b"
+}

@@ -1,0 +1,20 @@
+{
+  "historical_attestation": {
+    "path": "results/manifests/historical_attestation.json",
+    "sha256": "c284d4249374d9cdaa2548dfef1d5f7ab57b05bd9daad54dced85001766f48e8",
+    "classification": "HISTORICAL_OR_DERIVED",
+    "limitation": "Historical registration gas provenance is a reported accepted value; this phase does not turn it into a current BRSC hardware measurement."
+  },
+  "flexible_batching": {
+    "path": "archive/source_changes/phase4_6D/verification.json",
+    "sha256": "c1572f5615f83a952e79d005aa0ba8e7465eeafd7784d2b4e562970c8a71fbeb",
+    "classification": "REUSED_DEVELOPMENT_FUNCTIONAL",
+    "no_new_trials": true
+  },
+  "maximum_HDVS": {
+    "path": "archive/source_changes/phase4_6C/native_maximum/execution.json",
+    "sha256": "a57243720ec242b5974bba3097f8735d4d2668a35db59b9a2cc7b79a0a44e0ee",
+    "classification": "REUSED_FUNCTIONAL",
+    "scope": "N30/NS5/m5/n10; not every larger m/n layout or a comparative timing observation."
+  }
+}

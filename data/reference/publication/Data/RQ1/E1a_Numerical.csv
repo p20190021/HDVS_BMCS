@@ -1,0 +1,49 @@
+trial_id,numerical_path,publisher_index,sensing_row,acceptance,score_U,score_percent,source_record_reference
+RQ1.1-boundaries-c0-HDVS-M-i0,independent_reference,1,1,1,6750,67.5,"[""results\\formal\\phase4_7-v0.9\\HDVS_BMCS\\HDVS-M\\RQ1.1-boundaries-c0-HDVS-M-i0\\attempt-001\\execution.json"", ""results\\formal\\phase4_7-v0.9\\MOCV\\MOCV\\RQ1.1-boundaries-c0-MOCV-i0\\attempt-001\\execution.json""]"
+RQ1.1-boundaries-c0-HDVS-M-i0,independent_reference,1,2,1,10000,100.0,"[""results\\formal\\phase4_7-v0.9\\HDVS_BMCS\\HDVS-M\\RQ1.1-boundaries-c0-HDVS-M-i0\\attempt-001\\execution.json"", ""results\\formal\\phase4_7-v0.9\\MOCV\\MOCV\\RQ1.1-boundaries-c0-MOCV-i0\\attempt-001\\execution.json""]"
+RQ1.1-boundaries-c0-HDVS-M-i0,independent_reference,2,1,1,6750,67.5,"[""results\\formal\\phase4_7-v0.9\\HDVS_BMCS\\HDVS-M\\RQ1.1-boundaries-c0-HDVS-M-i0\\attempt-001\\execution.json"", ""results\\formal\\phase4_7-v0.9\\MOCV\\MOCV\\RQ1.1-boundaries-c0-MOCV-i0\\attempt-001\\execution.json""]"
+RQ1.1-boundaries-c0-HDVS-M-i0,independent_reference,2,2,1,10000,100.0,"[""results\\formal\\phase4_7-v0.9\\HDVS_BMCS\\HDVS-M\\RQ1.1-boundaries-c0-HDVS-M-i0\\attempt-001\\execution.json"", ""results\\formal\\phase4_7-v0.9\\MOCV\\MOCV\\RQ1.1-boundaries-c0-MOCV-i0\\attempt-001\\execution.json""]"
+RQ1.1-boundaries-c0-HDVS-M-i0,independent_reference,3,1,1,6250,62.5,"[""results\\formal\\phase4_7-v0.9\\HDVS_BMCS\\HDVS-M\\RQ1.1-boundaries-c0-HDVS-M-i0\\attempt-001\\execution.json"", ""results\\formal\\phase4_7-v0.9\\MOCV\\MOCV\\RQ1.1-boundaries-c0-MOCV-i0\\attempt-001\\execution.json""]"
+RQ1.1-boundaries-c0-HDVS-M-i0,independent_reference,3,2,1,10000,100.0,"[""results\\formal\\phase4_7-v0.9\\HDVS_BMCS\\HDVS-M\\RQ1.1-boundaries-c0-HDVS-M-i0\\attempt-001\\execution.json"", ""results\\formal\\phase4_7-v0.9\\MOCV\\MOCV\\RQ1.1-boundaries-c0-MOCV-i0\\attempt-001\\execution.json""]"
+RQ1.1-boundaries-c0-HDVS-M-i0,independent_reference,4,1,1,7000,70.0,"[""results\\formal\\phase4_7-v0.9\\HDVS_BMCS\\HDVS-M\\RQ1.1-boundaries-c0-HDVS-M-i0\\attempt-001\\execution.json"", ""results\\formal\\phase4_7-v0.9\\MOCV\\MOCV\\RQ1.1-boundaries-c0-MOCV-i0\\attempt-001\\execution.json""]"
+RQ1.1-boundaries-c0-HDVS-M-i0,independent_reference,4,2,1,10000,100.0,"[""results\\formal\\phase4_7-v0.9\\HDVS_BMCS\\HDVS-M\\RQ1.1-boundaries-c0-HDVS-M-i0\\attempt-001\\execution.json"", ""results\\formal\\phase4_7-v0.9\\MOCV\\MOCV\\RQ1.1-boundaries-c0-MOCV-i0\\attempt-001\\execution.json""]"
+RQ1.1-boundaries-c0-HDVS-M-i0,independent_reference,5,1,1,6750,67.5,"[""results\\formal\\phase4_7-v0.9\\HDVS_BMCS\\HDVS-M\\RQ1.1-boundaries-c0-HDVS-M-i0\\attempt-001\\execution.json"", ""results\\formal\\phase4_7-v0.9\\MOCV\\MOCV\\RQ1.1-boundaries-c0-MOCV-i0\\attempt-001\\execution.json""]"
+RQ1.1-boundaries-c0-HDVS-M-i0,independent_reference,5,2,0,0,0.0,"[""results\\formal\\phase4_7-v0.9\\HDVS_BMCS\\HDVS-M\\RQ1.1-boundaries-c0-HDVS-M-i0\\attempt-001\\execution.json"", ""results\\formal\\phase4_7-v0.9\\MOCV\\MOCV\\RQ1.1-boundaries-c0-MOCV-i0\\attempt-001\\execution.json""]"
+RQ1.1-boundaries-c0-HDVS-M-i0,independent_reference,6,1,0,0,0.0,"[""results\\formal\\phase4_7-v0.9\\HDVS_BMCS\\HDVS-M\\RQ1.1-boundaries-c0-HDVS-M-i0\\attempt-001\\execution.json"", ""results\\formal\\phase4_7-v0.9\\MOCV\\MOCV\\RQ1.1-boundaries-c0-MOCV-i0\\attempt-001\\execution.json""]"
+RQ1.1-boundaries-c0-HDVS-M-i0,independent_reference,6,2,0,0,0.0,"[""results\\formal\\phase4_7-v0.9\\HDVS_BMCS\\HDVS-M\\RQ1.1-boundaries-c0-HDVS-M-i0\\attempt-001\\execution.json"", ""results\\formal\\phase4_7-v0.9\\MOCV\\MOCV\\RQ1.1-boundaries-c0-MOCV-i0\\attempt-001\\execution.json""]"
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_subscriber,1,1,1,6750,67.5,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_subscriber,1,2,1,10000,100.0,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_subscriber,2,1,1,6750,67.5,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_subscriber,2,2,1,10000,100.0,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_subscriber,3,1,1,6250,62.5,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_subscriber,3,2,1,10000,100.0,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_subscriber,4,1,1,7000,70.0,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_subscriber,4,2,1,10000,100.0,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_subscriber,5,1,1,6750,67.5,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_subscriber,5,2,0,0,0.0,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_subscriber,6,1,0,0,0.0,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_subscriber,6,2,0,0,0.0,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_enclave,1,1,1,6750,67.5,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_enclave,1,2,1,10000,100.0,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_enclave,2,1,1,6750,67.5,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_enclave,2,2,1,10000,100.0,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_enclave,3,1,1,6250,62.5,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_enclave,3,2,1,10000,100.0,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_enclave,4,1,1,7000,70.0,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_enclave,4,2,1,10000,100.0,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_enclave,5,1,1,6750,67.5,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_enclave,5,2,0,0,0.0,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_enclave,6,1,0,0,0.0,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-HDVS-M-i0,HDVS_enclave,6,2,0,0,0.0,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS-M\RQ1.1-boundaries-c0-HDVS-M-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-MOCV-i0,MOCV,1,1,1,6750,67.5,results\formal\phase4_7-v0.9\MOCV\MOCV\RQ1.1-boundaries-c0-MOCV-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-MOCV-i0,MOCV,1,2,1,10000,100.0,results\formal\phase4_7-v0.9\MOCV\MOCV\RQ1.1-boundaries-c0-MOCV-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-MOCV-i0,MOCV,2,1,1,6750,67.5,results\formal\phase4_7-v0.9\MOCV\MOCV\RQ1.1-boundaries-c0-MOCV-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-MOCV-i0,MOCV,2,2,1,10000,100.0,results\formal\phase4_7-v0.9\MOCV\MOCV\RQ1.1-boundaries-c0-MOCV-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-MOCV-i0,MOCV,3,1,1,6250,62.5,results\formal\phase4_7-v0.9\MOCV\MOCV\RQ1.1-boundaries-c0-MOCV-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-MOCV-i0,MOCV,3,2,1,10000,100.0,results\formal\phase4_7-v0.9\MOCV\MOCV\RQ1.1-boundaries-c0-MOCV-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-MOCV-i0,MOCV,4,1,1,7000,70.0,results\formal\phase4_7-v0.9\MOCV\MOCV\RQ1.1-boundaries-c0-MOCV-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-MOCV-i0,MOCV,4,2,1,10000,100.0,results\formal\phase4_7-v0.9\MOCV\MOCV\RQ1.1-boundaries-c0-MOCV-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-MOCV-i0,MOCV,5,1,1,6750,67.5,results\formal\phase4_7-v0.9\MOCV\MOCV\RQ1.1-boundaries-c0-MOCV-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-MOCV-i0,MOCV,5,2,0,0,0.0,results\formal\phase4_7-v0.9\MOCV\MOCV\RQ1.1-boundaries-c0-MOCV-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-MOCV-i0,MOCV,6,1,0,0,0.0,results\formal\phase4_7-v0.9\MOCV\MOCV\RQ1.1-boundaries-c0-MOCV-i0\attempt-001\execution.json
+RQ1.1-boundaries-c0-MOCV-i0,MOCV,6,2,0,0,0.0,results\formal\phase4_7-v0.9\MOCV\MOCV\RQ1.1-boundaries-c0-MOCV-i0\attempt-001\execution.json

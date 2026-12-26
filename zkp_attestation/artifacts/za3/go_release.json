@@ -1,0 +1,9 @@
+{
+  "filename": "go1.24.0.linux-amd64.tar.gz",
+  "os": "linux",
+  "arch": "amd64",
+  "version": "go1.24.0",
+  "sha256": "dea9ca38a0b852a74e81c26134671af7c0fbe65d81b0dc1c5bfe22cf7d4c8858",
+  "size": 78382844,
+  "kind": "archive"
+}

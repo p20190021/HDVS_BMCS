@@ -1,0 +1,8 @@
+{
+  "experiment": "RQ1.3-authentication",
+  "status": "PASS",
+  "started_utc_ns": 1797093454028876400,
+  "RPC": "existing18546; independent of18547 numerical/runtime controls",
+  "returncode": 0,
+  "completed_utc_ns": 1797094078211427000
+}

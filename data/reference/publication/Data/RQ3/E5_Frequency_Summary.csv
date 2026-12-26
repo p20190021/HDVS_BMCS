@@ -1,0 +1,11 @@
+adjudication_percent,metric,unit,n,mean,median,Q1,Q3,classification
+0,validation_gas,gas/task,10,9023160,9023142.0,9023106.0,9023178.0,MEASURED actual 20-epoch tasks; no epoch extrapolation
+0,active_validation_seconds,s/task,10,130.36516761000001,129.65749245,128.76748775000002,132.33903537499998,MEASURED actual 20-epoch tasks; no epoch extrapolation
+5,validation_gas,gas/task,10,9260110,9260098.0,9260059.5,9260142.0,MEASURED actual 20-epoch tasks; no epoch extrapolation
+5,active_validation_seconds,s/task,10,129.50635121,129.25703844999998,128.925575525,129.568183875,MEASURED actual 20-epoch tasks; no epoch extrapolation
+25,validation_gas,gas/task,10,10139468.2,10139450.0,10139413.0,10139507.5,MEASURED actual 20-epoch tasks; no epoch extrapolation
+25,active_validation_seconds,s/task,10,128.30907317999998,128.2322667,128.108516825,128.44900435,MEASURED actual 20-epoch tasks; no epoch extrapolation
+50,validation_gas,gas/task,10,11238722.2,11238681.0,11238621.0,11238765.5,MEASURED actual 20-epoch tasks; no epoch extrapolation
+50,active_validation_seconds,s/task,10,128.44934848,127.4547504,127.31722685,128.91926877499998,MEASURED actual 20-epoch tasks; no epoch extrapolation
+100,validation_gas,gas/task,10,13427598,13427582.0,13427519.5,13427666.0,MEASURED actual 20-epoch tasks; no epoch extrapolation
+100,active_validation_seconds,s/task,10,127.1500313,126.28061779999999,125.495996775,129.09678480000002,MEASURED actual 20-epoch tasks; no epoch extrapolation

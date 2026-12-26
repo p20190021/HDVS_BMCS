@@ -1,0 +1,65 @@
+{
+  "terms": "Prescribed E2 parameters; illustrative authoritative outputs, not F0/RQ measurements",
+  "deposits": {
+    "publisher": 32760,
+    "subscriber": 9245520
+  },
+  "cases": [
+    {
+      "case": "ordinary",
+      "sensing": [
+        3750000,
+        3750000,
+        3750000
+      ],
+      "verification": [
+        0,
+        0,
+        0
+      ],
+      "publisher_rewards": [
+        4500000,
+        2250000,
+        0,
+        3375000,
+        1125000,
+        0
+      ],
+      "refunds": [
+        5465520,
+        5465520,
+        5465520
+      ],
+      "sp": 90000,
+      "conservation_error": 0
+    },
+    {
+      "case": "one_incorrect_claim",
+      "sensing": [
+        3750000,
+        5500000,
+        3750000
+      ],
+      "verification": [
+        0,
+        50000,
+        0
+      ],
+      "publisher_rewards": [
+        4500000,
+        2500000,
+        500000,
+        3500000,
+        1500000,
+        500000
+      ],
+      "refunds": [
+        5465520,
+        3665520,
+        5465520
+      ],
+      "sp": 140000,
+      "conservation_error": 0
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "classification": "ILLUSTRATIVE; study assumptions, not sampled market prices",
+  "effective_gwei": [1, 10, 30],
+  "eur_per_eth": 3000,
+  "gas_header_million_decimal_places": 3,
+  "gas_input_policy": "Illustrative conversions use the rounded million-gas headers displayed in the study; exact measured medians remain separately reported",
+  "assumption_date": "2026-12-16"
+}

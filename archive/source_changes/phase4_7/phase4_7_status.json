@@ -1,0 +1,23 @@
+{
+  "status": "PASS_WITH_CONDITIONS",
+  "experiments": 20,
+  "blocked_entries": 0,
+  "ready_entries": 10,
+  "conditional_entries": 10,
+  "planned_trial_slots": 2178,
+  "planned_new_observation_slots": 2175,
+  "excluded_historical_evidence_slots": 1,
+  "historical_reference_slots": 2,
+  "warmup_slots": 77,
+  "formal_trials_executed": 0,
+  "architecture_freeze": {
+    "status": "PASS",
+    "unchanged_files": 77,
+    "changed_files": []
+  },
+  "continuation_verification": "archive/source_changes/phase4_7/continuation/verification.json",
+  "catalog_sha256": "99bc02fb0f3b36f5936d751e6191d2b58aefc010faa5ee4a3a257f049e492439",
+  "freeze_sha256": "078ced73874ba11b14ba7ecf334b379d28b983038ee46b2b0b0482a256a836fd",
+  "runner_source_sha256": "c30fcaba848bfb98fd884c0033ddb2142cd47a1efdd106881a97153f27a57d26",
+  "report": "docs/Experimental_Readiness_Report.md"
+}

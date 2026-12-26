@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "templates": {
+    "RQ1_Results.xlsx": {
+      "sheets": 18,
+      "formal_raw_observations": 0
+    },
+    "RQ2_Results.xlsx": {
+      "sheets": 16,
+      "formal_raw_observations": 0
+    },
+    "RQ3_Results.xlsx": {
+      "sheets": 19,
+      "formal_raw_observations": 0
+    },
+    "RQ4_Results.xlsx": {
+      "sheets": 20,
+      "formal_raw_observations": 0
+    }
+  },
+  "financial_exact_integer_text_readback": true,
+  "historical_4_6B_workbook_unchanged": true,
+  "formal_campaign_root_exists": false
+}

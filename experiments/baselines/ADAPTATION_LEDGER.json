@@ -1,0 +1,153 @@
+{
+  "phase": "4.5",
+  "authority": [
+    "docs/HDVS_BMCS_Experimental_Specification_v0.8.md",
+    "docs/HDVS_BMCS_Main_Aligned_Phase4_4D_TPV.tex"
+  ],
+  "separation": {
+    "HDVS-BMCS": "Existing contracts/, src/, run_integrated_hdvs_bmcs.py unchanged; four production types unchanged.",
+    "MOCV": "experiments/baselines/mocv/",
+    "TPV": "experiments/baselines/tpv/; V and D are two paths of one controlled architecture",
+    "shared": "experiments/baselines/shared/; never imported by production contracts or modules",
+    "configuration": "experiments/baselines/config.json",
+    "artifacts": "archive/source_changes/phase4_5/<architecture>/compiler/, deployment_records.json, transactions.json, execution.json"
+  },
+  "entry_points": {
+    "MOCV": ".venv/Scripts/python.exe -B -m experiments.baselines.mocv.run --output <fresh-output> --epochs 2 --reservations 12",
+    "TPV-V": ".venv/Scripts/python.exe -B -m experiments.baselines.tpv.run --path V --output <fresh-output> --epochs 2",
+    "TPV-D": ".venv/Scripts/python.exe -B -m experiments.baselines.tpv.run --path D --output <fresh-output> --requesters 2",
+    "checks": "Set PYTEST_DISABLE_PLUGIN_AUTOLOAD=1; .venv/Scripts/python.exe -B -m pytest experiments/baselines/tests/test_comparisons.py -q",
+    "requirements": "Existing .venv dependencies, native Kubo0.35.0 at127.0.0.1:15001, existing local Shanghai RPC127.0.0.1:18547; no new dependencies. Output directories must be fresh when preserving evidence."
+  },
+  "available_references": [
+    {
+      "source": "docs/HDVS_BMCS_Main_Aligned_Phase4_4D_TPV.tex, Related Work and Experimental Evaluation",
+      "supported": "Pub-SubMCS shared task, on-chain quality evaluation and subsequent encrypted reconstruction-parameter release; QuaEva primary enclave evaluation and requester-specific re-encryption. These are source-supported descriptions in the supplied authoritative study.",
+      "limitation": "No standalone Pub-SubMCS or QuaEva implementation/source archive is available in the active reference materials used here; no exact reproduction claim."
+    },
+    {
+      "source": "archive/original_submission/BRSC.sol; archive/original_submission/TSSC.sol",
+      "supported": "Straightforward registration, subscription, publisher reservation/selection, report references, validation and payment function organization. These are the earlier submitted HDVS contracts, not claimed predecessor source."
+    },
+    {
+      "source": "RQ1 experiments/scripts/FinalMandatory.sol; RefinedMandatory.sol; refine_actors.py",
+      "supported": "Historical exact match-count, self-exclusion, inclusive thresholds and half-up arithmetic reference. Old storage inheritance, certificate/optimistic/dispute machinery and historical gas are not reused as current baselines."
+    }
+  ],
+  "MOCV": {
+    "mechanism": "One actual comparison task contract: constructor formation; authenticated candidate registration/reservation; funded subscriptions; activation selects the first NRP entries of a precommitted priority roster; direct publisher evidence transactions; complete hash-bound cohort; actual Solidity Algorithm1 per epoch; compact complete terminal A/S; post-validation recipient-encrypted reconstruction references; task-end settlement and pull withdrawals.",
+    "controlled_adaptations": [
+      "Algorithm1 replaces predecessor normalization/Pearson quality evaluation under the approved common numerical semantics.",
+      "Independent random common additive reconstruction matrix per epoch (not GDH, TMK, HKDF or proposed key establishment). Transformed matrices are published to Kubo and later exposed in validation calldata.",
+      "Fixed precommitted candidate priority, not a new reputation framework; NR12 registration/formation is actual for the representative NRP6 lifecycle.",
+      "Independent preprovisioned publisher-to-subscriber AES256 keys; actual fresh-nonce GCM encryption of salted committed recovery information after successful validation. Key provisioning is outside post-collection readiness; no invented blockchain provisioning charge.",
+      "Quality-proportional per-row reward n*CPS*S_U/10000, summed over epochs and multiplied by NS, excess funding refunded equally according to each actual equal budget. CPS10000 preserves exact fixture arithmetic. No HDVS verification fees, penalties, GDH, enclave or false claims.",
+      "Payment is task-end and never gates reconstruction. All rows of a successfully computed complete cohort are delivered, including rejected rows with score0.",
+      "Two-byte cell: bit14 acceptance, lower14 score, matching proposed cell density; complete per-epoch results retained."
+    ],
+    "release_dependency": "Publisher application checks actual successful on-chain epoch result before encrypting/uploading recovery objects. Contract rejects early release; authorized subscriber verifies recovery commitment, CID and numeric commitment and decrypts with its own pair key. No pre-delivered recovery object and no sleep/payment gate.",
+    "security_difference": "Public transformed values/differences are not HDVS confidentiality. A common additive representation can reveal additional data to a publisher that knows its own original/transformed pair, and does not prevent statistical inference or voluntary disclosure. The demonstrated release gate concerns the prescribed honest release workflow and outsiders without recovery keys, not cryptographic protection against a colluding report owner. Public view-call authorization alone is not ledger secrecy; recipient AEAD provides recovery-object access control. This adaptation must not support privacy-equivalence claims.",
+    "outputs": "Complete A and S_U; invalidity flags N/A; no invented HDVS defect/accountability semantics.",
+    "scope": [
+      "RQ1 actual Solidity numerical path",
+      "E4",
+      "E5",
+      "E6(a,b,c)",
+      "E7"
+    ],
+    "included": "Per-task deployment/formation, candidates, subscriptions/funding, activation, evidence, validation, reconstruction-reference release, settlement and owed withdrawals; successful lifecycle observations exclude fixture account funding and negative probes. RQ3 includes numeric opening/Algorithm1/terminal output tx, excludes common evidence and lifecycle stages.",
+    "excluded": "One-time infrastructure, fixture ether funding, no unsupported native reputation/fee/security costs manufactured."
+  },
+  "TPV-V": {
+    "mechanism": "Subclass of unchanged simulated Worker, separate process. Common HDVS-generated frozen reports and pinned identity are prepared solely as shared experimental inputs. Worker independently fetches Kubo bytes, authenticates/decrypts with existing report processing, runs production Algorithm1 once as primary evaluator, signs the complete dedicated TPV context. No claim, second evaluation, verification/adjudication or separate terminal finalization.",
+    "authorized_identity": "Actual BRSC service registration in explicit simulation mode; TPVResult constructor queries and pins service identity/version. No proof generation or current hardware attestation claim.",
+    "context": "Dedicated domain, chainID, comparison contract, pinned version, epoch, frozen configuration/cohort and hashes of complete packed A/S and binary invalidity flags. Configuration binds path, publisher/requester rosters, dimensions and thresholds; cohort binds frozen evidence CIDs. Canonical low-s secp256k1 signature; once-only successive epoch state.",
+    "access": "Authorized subscriber recovers originals using the common fixture access before routine result receipt; initially assessed application use waits for primary assessment only. HDVS common fixture setup costs are never labelled TPV task lifecycle.",
+    "scope": [
+      "E4",
+      "E5 successive traces including software support for20epochs",
+      "E6(a)"
+    ],
+    "excluded": "No full TPV formation, payment, financial disputes or settlement; no TPV lifecycle total. Setup/shared evidence outside isolated validation measurements."
+  },
+  "TPV-D": {
+    "mechanism": "Pre-established independent AES256 publisher-enclave and enclave-requester keys. Publishers canonical-encode/sign/encrypt originals and publish/pin. Separate worker retrieves, verifies publisher signature and CID, GCM-authenticates/decrypts, checks int32 originals and shape, evaluates the common cohort once, signs complete primary result, separately encrypts each assessed publisher payload for every requester and publishes/pins. Requesters actually retrieve/authenticate/decrypt/verify originals and assessment before result receipt.",
+    "context": "Every GCM AAD binds TPV-D domain, contract, epoch, frozen configuration, publisher, recipient and ingress/egress direction; fresh96-bit nonces and128-bit tags. Frozen ingress CID manifest and same primary-result contract domain.",
+    "measured": "Actual role-specific encryption/decryption/evaluation durations and operation counts; unique ingress/egress CIDs and bytes; real publication/pin/retrieval events; actual original recovery/use and all-requester readiness. Local elapsed and active operation sums remain distinct.",
+    "scope": [
+      "E6(c)",
+      "Associated delivery-overhead records only"
+    ],
+    "excluded": "Key provisioning outside post-collection timing; no GDH/TMK/sharedEMK, per-requester numerical rerun, receipt/payment release gate, full task lifecycle or settlement.",
+    "interpretation": "Payload re-encryption is a property of this selected design, not every TEE system; envelope/shared-key designs can differ."
+  },
+  "shared_utilities": [
+    "src/validation/relation.py unchanged",
+    "src/enclave/worker.py and process/wire environment reused through comparison-only subclass; only comparison response serialization adds finite timing floats",
+    "src/crypto/codec.py, mask.py and existing actual HDVS report/derivation for common fixture",
+    "src/protocol/storage.py unchanged actual native Kubo adapter",
+    "src/protocol/deployment.py unchanged reference transaction cap and existing registration helpers",
+    "RQ1 experiments/scripts/reference.py independent Fraction oracle; no production validator imports"
+  ],
+  "development_checks": {
+    "record": "archive/source_changes/phase4_5/focused_checks.xml",
+    "current": "Two focused tests pass: actual boundary MOCV/TPV-V executions plus completed-evidence parity/authentication/delivery checks. F0 MOCV and TPV-V each2epochs; boundary4x32 oneepoch each; TPV-D oneepoch at NS1 andNS2. Existing HDVS F0 signed outputs/mandatory-verification evidence reused, no historical suite rerun.",
+    "boundaries": "P1 scores5313/5000/10000/0 for half-up, inclusive SMT, inclusive majority, zero-peer; full24-row output readback vs independent original oracle. F0 adds accepted/rejected/partial scores.",
+    "guards": "Premature/unauthorized reconstruction; duplicate validation/settlement; wrong signer/epoch, schema-valid modified outputs, replay and substituted contract context; actual distinct requester keys/ciphertexts and cross-recipient decryption failure.",
+    "history": "One initial TPV timing-wire failure retained separately; fixed comparison-only serialization. Initial three-byte/fixed-roster observations retained locally as superseded and excluded from final summaries. Rechecks were limited to affected development paths."
+  },
+  "limitations": [
+    "Controlled architectural adaptations, not exact predecessor reproductions or equivalent privacy.",
+    "Single local Kubo, hot retained/pinned content, sequential development recipient processing; no Internet availability, concurrent performance or public-chain latency claims. Phase4.6 independent-process instrumentation/concurrency and seed manifests are not performed here.",
+    "Only representative development workloads executed, not20-epoch or population performance campaigns. No inferred success at untested/high-gas workloads.",
+    "Shanghai reference-cap approximation16777216; no extended characterization or native applicable-fork execution attempted. No MOCV cap failure on tested workloads; no fabricated cap-boundary failure.",
+    "Simulated application enclave, historical genuine attestation separate; no new proof/hardware claim.",
+    "Formal Phase5 correctness and Phase6 timed trials, Excel and figures remain unexecuted."
+  ],
+  "stop_before": "4.6",
+  "phase4_6_instrumentation": {
+    "runner": "experiments/instrumentation/run.py",
+    "production_sources": "47 accepted frozen files unchanged",
+    "MOCV": "Committed transformed matrices are now CID/ABI/hash checked after actual Kubo retrieval before Solidity input. NS recipient threads start per-publisher recovery after actual release receipts.",
+    "TPV-V": "Original recovery starts independently of primary evaluation; assessment future gates use only, result receipt not required.",
+    "TPV-D": "Primary evaluation once; separate recipient delivery calls retain assessed payloads inside worker; each consumer starts after own payload publication, overlapping later requester encryption.",
+    "fairness": "NS independent authorized consumer threads, one producer/control/enclave process. Actual order/timing recorded; no claim all CPU runs simultaneously under Python GIL.",
+    "profiles": "Explicit reference/extended profiles; frozen compiler retained. Current identified artifact registry prevents unidentified or changed-source deployment.",
+    "raw_results": "Append-only development records with source/config identity, archived execution sources and actual receipt references; no formal performance observations.",
+    "scope": "Historical Phase4.5 timing/concurrency descriptions remain historical. Controlled adaptation/privacy limitations and excluded key provisioning remain unchanged."
+  },
+  "phase4_6A_QuaEva_A1": {
+    "source_mapping": "docs/QUAEVA_REFERENCE_MAPPING.md",
+    "primary_source": "https://doi.org/10.1155/2021/9678409",
+    "paper_access": "Original article accessed successfully2026-12-11, particularly4.1/4.1.2/4.2.1/4.2.2/4.2.4/4.2.5.",
+    "distinctions": {
+      "original_QuaEva": "See source-grounded mapping; no exact reproduction claim.",
+      "TPV-V": "Existing common transformed-evidence validation-placement control preserved unchanged.",
+      "historical_TPV-D": "Preprovisioned symmetric keys and IPFS egress measurements remain historical; never relabelled as the new mechanism.",
+      "QuaEva_A1": "Native one-requester original-data validation/direct-delivery reference; Algorithm1 substitution, public-key HPKE, no GDH/BRSC or reusable ZKP identity."
+    },
+    "implementation": [
+      "experiments/baselines/tpv/quaeva.py",
+      "experiments/baselines/tpv/quaeva_role.py",
+      "experiments/baselines/tpv/quaeva_process.py",
+      "experiments/baselines/tpv/quaeva_crypto.py",
+      "experiments/baselines/tpv/contracts/QuaEvaEvidence.sol"
+    ],
+    "setup": "Per-role private keys confined to owning subprocesses. Public key possession and program assertions are explicitly simulated. No genuine/fabricated hardware quote.",
+    "submission": "Individual Kubo publication/commitment and worker-authenticated blockchain transaction/event; explicit packet signature verification inside enclave.",
+    "delivery": "Direct encrypted JSON-pipe forwarding through computing-node host; requester decrypts in own process. No egress IPFS, payment or result-confirmation prerequisite.",
+    "source_vs_choice": "Cryptographic suite, canonical encoding/commitments, signature placement, event reconciliation and forwarding transport are concrete choices; full-cohort Algorithm1 is the controlled evaluation adaptation.",
+    "measurement_boundaries": "A evidence preparation/individual commitments separate from B complete-committed-cohort retrieval to actual requester consumption; setup, reference computation and probes excluded.",
+    "scope_exclusions": [
+      "URC/USC/RWRC ecosystem",
+      "complete reward/result-recording lifecycle",
+      "third-party arbitration",
+      "hardware security/attestation",
+      "multiple-requester native model",
+      "formal populations or epoch campaigns"
+    ],
+    "development_evidence": "results\\development\\phase4_6A\\TPV\\QuaEva_A1\\quaeva-six-workers-serialization\\attempt-001",
+    "historical_pilot": "Initial same-fixture total-IPC pilot retained; corrected detailed-IPC recheck is not another independent statistical sample.",
+    "authorities": "No study, specification, research question or finalized methodology edit."
+  }
+}

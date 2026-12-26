@@ -1,0 +1,12 @@
+[package]
+name = "tdx-phala-attestation"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tdx-attest = { git = "https://github.com/Dstack-TEE/dstack", tag = "v0.5.3" }
+axum = "0.7"
+tokio = { version = "1", features = ["full"] }
+clap = { version = "4", features = ["derive"] }
+hex = "0.4"
+serde = { version = "1", features = ["derive"] }

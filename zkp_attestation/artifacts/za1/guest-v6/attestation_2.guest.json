@@ -1,0 +1,69 @@
+{
+  "elf": "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v6/crates/sp1-methods/elf/sp1-verifier.elf",
+  "elf_sha256": "5e0f43c66a46442c20d094fe3afa1a6519811e0e808da868831a9cca71593413",
+  "execution_seconds": 3.444252284,
+  "input_sha256": "81f8993c2c1d7c155bb2f0d8d49ff829454856a01a152dc9766979ad192f6827",
+  "instruction_count": 80345185,
+  "journal": {
+    "certs": [
+      "0x641a0321a3e244efe456463195d606317ed7cdcc3c1756e09893f3c68f79bb5b",
+      "0x713bd836d52e9aa99f2b44ba50727f5a6474c0496390f4ff4da402be374598af",
+      "0x203e03b1f89e2663f00d7c495bdaa700beee8da74f7f8681760fc3e7ccdc10e3",
+      "0x4e3331c907dbb0fe0562c7aadb399e0ed1b71599f234fae53101bd31366dda06",
+      "0x0b3e91ffc53f7c140336f88fb08e74a68288f721a57aeb9651fbcfc1c7a98319"
+    ],
+    "moduleId": "i-015531f954c54297c-enc018adb700a324d32",
+    "nonce": "0x6537623463376537376339663639666136663032643363383737393666353431",
+    "pcrs": [
+      {
+        "index": 0,
+        "value": {
+          "first": "0xca78fbe0b97bbfe1895dd713639dffcbdd21da5c7e05b8d90fe57a4e122414ed",
+          "second": "0xc0f677d673df31fee1c16a7b34c16f36"
+        }
+      },
+      {
+        "index": 1,
+        "value": {
+          "first": "0xbcdf05fefccaa8e55bf2c8d6dee9e79bbff31e34bf28a99aa19e6b29c37ee80b",
+          "second": "0x214a414b7607236edf26fcb78654e63f"
+        }
+      },
+      {
+        "index": 2,
+        "value": {
+          "first": "0x61d30545473dc728dde6808b502a40face68e7a1bc6cb16515d88cc8ed32c2dd",
+          "second": "0x2cc7d8ca69ec2e103fbd4e58e228aace"
+        }
+      },
+      {
+        "index": 3,
+        "value": {
+          "first": "0xd9071dca803e7031edcd2c0376ee88b4a32ebe9187e15a98877d7ad9ae106c20",
+          "second": "0xf72b694e9a66d54002d99865a405ad11"
+        }
+      },
+      {
+        "index": 4,
+        "value": {
+          "first": "0x4cce4df4a664c9b9431dcb5288f3b539d838a2b00fdbb13b5994c85b82b9c218",
+          "second": "0xcb6e86f8dea067d1da7d2a7db2d6ac4b"
+        }
+      }
+    ],
+    "publicKey": "0x",
+    "result": "Success",
+    "timestamp": 1695899307117,
+    "trustedCertsPrefixLen": 1,
+    "userData": "0x7b22696e7075745f68617368223a22307839366233333338343537303862633830656530613730613033383462666630306331373032643564643630356431663437313032343533653666633161336530222c226f75747075745f68617368223a22307862353961633734303139646438623232653765646434333366326163306664396166616332373862333134633435643563623566323534333931376332663639222c226e6f6e6365223a226537623463376537376339663639666136663032643363383737393666353431222c226d72656e636c617665223a22307866396239653663343732626638313462306235393732363730363166346432326563666431326637636637383935303031356665613765386138396461366561227d"
+  },
+  "journal_length": 1568,
+  "journal_sha256": "2b4ac61b90477a1f7b8979c57bdf24be5bc5acff08e15a832b815d3e25057e44",
+  "mode": "LightProver execution/setup only",
+  "program_vk": "0x00643c7149cf335e7ec9d3f3301e69658a7f0ef2bc7546509c257ed8809f28e1",
+  "proof_generated": false,
+  "sdk": "6.1.0",
+  "setup_seconds": 8.147859679,
+  "syscall_count": 0,
+  "zkp_authenticated_output": false
+}

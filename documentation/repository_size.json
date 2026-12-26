@@ -1,0 +1,70 @@
+{
+  "source_files": 963,
+  "source_bytes": 67633693,
+  "largest_files": [
+    {
+      "bytes": 11828773,
+      "path": "documentation/test_inventory.json"
+    },
+    {
+      "bytes": 6307836,
+      "path": "documentation/redaction_ledger.json"
+    },
+    {
+      "bytes": 5113769,
+      "path": "build/contracts/TSSC.json"
+    },
+    {
+      "bytes": 5104419,
+      "path": "archive/implementations/pre_phase4_6C/build/contracts/TSSC.json"
+    },
+    {
+      "bytes": 4773558,
+      "path": "archive/implementations/pre_phase4_6C/build/contracts/BRSC.json"
+    },
+    {
+      "bytes": 4767105,
+      "path": "data/original/index.json"
+    },
+    {
+      "bytes": 4759102,
+      "path": "build/contracts/BRSC.json"
+    },
+    {
+      "bytes": 2802334,
+      "path": "zkp_attestation/artifacts/za3/retained_wrapping_witness.json"
+    },
+    {
+      "bytes": 2637042,
+      "path": "results/manifests/phase4_7/campaign_catalog.json"
+    },
+    {
+      "bytes": 2517539,
+      "path": "data/verification_fresh_index.json"
+    },
+    {
+      "bytes": 1661048,
+      "path": "attestation/inputs/sp1-verifier.elf"
+    },
+    {
+      "bytes": 644383,
+      "path": "data/reference/publication/Data/RQ4/Figure_Trial_Metrics.csv"
+    },
+    {
+      "bytes": 536387,
+      "path": "zkp_attestation/artifacts/za1/solidity-v6/NitroEnclaveVerifier.json"
+    },
+    {
+      "bytes": 536387,
+      "path": "zkp_attestation/artifacts/za1/solidity-v5/NitroEnclaveVerifier.json"
+    },
+    {
+      "bytes": 536387,
+      "path": "archive/implementations/pre_phase4_6C/zkp_attestation/artifacts/za1/solidity-v6/NitroEnclaveVerifier.json"
+    }
+  ],
+  "git_file_limit_bytes": 104857600,
+  "warning_bytes": 52428800,
+  "all_source_files_below_warning": true,
+  "release_assets_below_2_GiB": true
+}

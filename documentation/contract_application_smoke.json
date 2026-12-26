@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "checks": {
+    "financial_reference": 0,
+    "attestation_receipts": {
+      "status": "PASS_WITH_CONDITIONS",
+      "historical_receipts_verified": 3,
+      "gas": {
+        "deploy_SP1Verifier": 1508005,
+        "deploy_NitroEnclaveVerifier": 2895291,
+        "register_genuine_historical": 591842
+      },
+      "new_hardware_attestation": false,
+      "requirements": "AWS Nitro Enclaves-capable EC2 Linux host, original pinned SP1 v6.1.0 toolchain, proof generation resources and genuine NSM document; see attestation documentation"
+    },
+    "contracts": {
+      "status": "PASS",
+      "compiled": true,
+      "compiler": "solc, the solidity compiler commandline interface\nVersion: 0.8.30+commit.73712a01.Windows.msvc",
+      "deployed": "BRSC",
+      "transaction_hash": "0a21b72f28a265c647b5b35990cdcd4305f320f11f510f9e9da93ec82c49b1c7",
+      "actual_receipt_gas": 4691023
+    }
+  }
+}

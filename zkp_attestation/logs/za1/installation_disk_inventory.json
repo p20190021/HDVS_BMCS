@@ -1,0 +1,71 @@
+{
+  "linux_build_directory": "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1",
+  "disk_bytes": {
+    "toolchains": 3541965454,
+    "build": 8593701498,
+    "logs": 0,
+    "downloads": 85182806,
+    "experiments": 8198,
+    "upstream": 281674004
+  },
+  "downloads": [
+    {
+      "file": "foundry-v1.5.0-release.json",
+      "bytes": 61441,
+      "sha256": "f6d273c7def93bcfa0d6db1200382e386229ffbf91df1c59d05ae7fc84bfadaf"
+    },
+    {
+      "file": "sp1-sdk-5.2.3.crate",
+      "bytes": 157424,
+      "sha256": "f9655067dcadba91f01491729cc78a60ad3a5ffaaf9adab817502f729ddb3761"
+    },
+    {
+      "file": "solc-selected.json",
+      "bytes": 400,
+      "sha256": "65be3aec43f41f830dfdc1bf25c2ff3b23cdcdef9798458c79a6b4b329b142f3"
+    },
+    {
+      "file": "protobuf-v29.3-release.json",
+      "bytes": 24141,
+      "sha256": "4aa14a48354882a96637216b68893a71ca7650b557ec537abc2920dfd6538cc1"
+    },
+    {
+      "file": "solc-list.json",
+      "bytes": 49222,
+      "sha256": "a2e356d3e1c3ba31fa3a9c8ec6ee258be289fdf5e1df3379fa3ab4a48e311609"
+    },
+    {
+      "file": "AWS_NitroEnclaves_Root-G1.zip",
+      "bytes": 749,
+      "sha256": "8cf60e2b2efca96c6a9e71e851d00c1b6991cc09eadbe64a6a1d1b1eb9faff7c"
+    },
+    {
+      "file": "foundry_v1.5.0_linux_amd64.tar.gz",
+      "bytes": 80099301,
+      "sha256": "5cd98f9092bcc28be087939491f786b2bf3ed55e492996a409e29519b8ab4dc8"
+    },
+    {
+      "file": "protoc-29.3-linux-x86_64.zip",
+      "bytes": 3288836,
+      "sha256": "3e866620c5be27664f3d2fa2d656b5f3e09b5152b42f1bedbf427b333e90021a"
+    }
+  ],
+  "cargo_compressed_crate_bytes": {
+    "v5": 102633791,
+    "v6": 103918772
+  },
+  "verification_key_maps": [
+    {
+      "path": "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/v5/target/release/build/sp1-prover-8d2b3fe706665248/out/vk_map.bin",
+      "bytes": 12716576,
+      "sha256": "5e735f6e44f56e9eee91e5626252663afcc5263287d1c5980367b3f9f930a0e8",
+      "role": "compile-time recursion verification-key map, not Groth16 proving parameters"
+    },
+    {
+      "path": "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/v5/target/release/build/sp1-prover-b01daf544b039daa/out/vk_map.bin",
+      "bytes": 12716576,
+      "sha256": "5e735f6e44f56e9eee91e5626252663afcc5263287d1c5980367b3f9f930a0e8",
+      "role": "compile-time recursion verification-key map, not Groth16 proving parameters"
+    }
+  ]
+}

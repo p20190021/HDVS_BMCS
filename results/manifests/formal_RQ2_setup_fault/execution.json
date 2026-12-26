@@ -1,0 +1,9 @@
+{
+  "status": "SUCCESS",
+  "directory": "results\\formal\\RQ2_setup_fault\\HDVS_BMCS\\HDVS\\RQ2-supplement-publisher_GC_fault-1\\attempt-001",
+  "actual_elapsed_seconds": 113.91226099990308,
+  "utc_start_ns": 1797148603814676300,
+  "utc_end_ns": 1797148717726933600,
+  "honest_GDH_observations_unchanged": 90,
+  "evidence_observations_unchanged": 30
+}

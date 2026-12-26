@@ -1,0 +1,8 @@
+{
+  "program_id": {
+    "aggregator_id": "0x3b2a92fbc8ed23754da30eeaa6bfd72c6ee1ed7485a62d11c358092aa2ce91a7",
+    "verifier_id": "0x933285e8d3076b68cd7b59e611924a9aa2a0b836033213f5f6527b3fbd8897b4",
+    "verifier_proof_id": "0x933285e8d3076b68cd7b59e611924a9aa2a0b836033213f5f6527b3fbd8897b4"
+  },
+  "zktype": "RiscZero"
+}

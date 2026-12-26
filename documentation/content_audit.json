@@ -1,0 +1,46 @@
+{
+  "status": "PASS_WITH_DOCUMENTED_BUILD_METADATA",
+  "cached_unchanged_archive_audits": {
+    "HDVS_BMCS_evidence.zip": "ea97feb1fda2abb4007a8fb27eb5497b8167c19149a7bb695d071a1dd6c29582",
+    "HDVS_BMCS_fresh_checks.zip": "6a2aefb15eefd68aaea167ea5a34159287a4c677411e03af6b21bb36994a68cd"
+  },
+  "previous_recursive_members_scanned": 21937,
+  "current_source_and_new_archive_members_scanned": 1268,
+  "new_unique_archives_scanned": 3,
+  "accepted_exceptions": [
+    {
+      "path": "attestation/inputs/sp1-verifier.elf",
+      "category": "personal-path",
+      "matches": 56,
+      "binary": true,
+      "sha256": "5e0f43c66a46442c20d094fe3afa1a6519811e0e808da868831a9cca71593413",
+      "classification": "Immutable program build metadata, not a personal identity or credential",
+      "prefixes": [
+        "/root/.cargo/registry/src",
+        "/root/.cargo/git/checkouts",
+        "/root/program/crates/x509-verifier-rust-crypto"
+      ],
+      "reason": "Exact guest ELF identity is required for verification of preserved public proof; no personal Windows user identifier or submission content present."
+    }
+  ],
+  "findings": [],
+  "scope": "Every original archive and nested source snapshot was recursively scanned; exact unchanged archive SHA256s reused. Public source files and new public-check archive recursively rescanned. No secret values printed.",
+  "explanatory_readme_rescan": "PASS: generic build-path explanation; no personal path",
+  "additional_hardware_driver_and_readme_scan": {
+    "status": "PASS",
+    "files": 7
+  },
+  "final_changed_metadata_scan": "PASS: README, complete inventory, new source provenance, public bindings and verification records",
+  "release_cleanup_validation": {
+    "status": "PASS",
+    "tracked_source_files_scanned": 963,
+    "venue_or_personal_path_or_private_PEM_findings": [],
+    "unchanged_public_archive_sha256": {
+      "HDVS_BMCS_evidence.zip": "ea97feb1fda2abb4007a8fb27eb5497b8167c19149a7bb695d071a1dd6c29582",
+      "HDVS_BMCS_fresh_checks.zip": "6a2aefb15eefd68aaea167ea5a34159287a4c677411e03af6b21bb36994a68cd",
+      "HDVS_BMCS_public_checks.zip": "2738f99c7ec2aeb9580a9cbe6005f2d470a07400e7b1a72ee0d8936cf24feee2"
+    },
+    "recursive_archive_rescan": "Not repeated: bytes match the previously recursively audited safe archives",
+    "local_only_material_excluded": true
+  }
+}

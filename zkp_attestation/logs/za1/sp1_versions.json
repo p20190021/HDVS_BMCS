@@ -1,0 +1,38 @@
+{
+  "v5": [
+    {
+      "name": "sp1-build",
+      "version": "5.2.3"
+    },
+    {
+      "name": "sp1-core-machine",
+      "version": "5.2.3"
+    },
+    {
+      "name": "sp1-prover",
+      "version": "5.2.3"
+    },
+    {
+      "name": "sp1-sdk",
+      "version": "5.2.3"
+    }
+  ],
+  "v6": [
+    {
+      "name": "sp1-build",
+      "version": "6.1.0"
+    },
+    {
+      "name": "sp1-core-machine",
+      "version": "6.1.0"
+    },
+    {
+      "name": "sp1-prover",
+      "version": "6.1.0"
+    },
+    {
+      "name": "sp1-sdk",
+      "version": "6.1.0"
+    }
+  ]
+}

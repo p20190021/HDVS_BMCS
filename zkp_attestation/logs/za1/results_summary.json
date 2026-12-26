@@ -1,0 +1,561 @@
+{
+  "guest": [
+    {
+      "version": "v5",
+      "sample": "attestation_1",
+      "program_vk": "0x00e874289e8c7f42381b6220f438801d2d1478dc8230f866a31e5ceec6e93322",
+      "elf_sha256": "cfec7b7e06ccab21233d93bfd3a82bb44ad09eb10cac24cf12e5c78f285b710f",
+      "setup_seconds": 6.951443715,
+      "execution_seconds": 10.25014086,
+      "instruction_count": 257262275,
+      "syscall_count": 151,
+      "journal_length": 1152,
+      "journal_sha256": "d6f21bf05343cff1d3ea5f7043bd113d653a59ddda0ba810d258821a5b2ac5f1",
+      "native_journal_equal": true
+    },
+    {
+      "version": "v5",
+      "sample": "attestation_2",
+      "program_vk": "0x00e874289e8c7f42381b6220f438801d2d1478dc8230f866a31e5ceec6e93322",
+      "elf_sha256": "cfec7b7e06ccab21233d93bfd3a82bb44ad09eb10cac24cf12e5c78f285b710f",
+      "setup_seconds": 7.130478885,
+      "execution_seconds": 10.307171773,
+      "instruction_count": 257290113,
+      "syscall_count": 149,
+      "journal_length": 1568,
+      "journal_sha256": "2b4ac61b90477a1f7b8979c57bdf24be5bc5acff08e15a832b815d3e25057e44",
+      "native_journal_equal": true
+    },
+    {
+      "version": "v6",
+      "sample": "attestation_1",
+      "program_vk": "0x00643c7149cf335e7ec9d3f3301e69658a7f0ef2bc7546509c257ed8809f28e1",
+      "elf_sha256": "5e0f43c66a46442c20d094fe3afa1a6519811e0e808da868831a9cca71593413",
+      "setup_seconds": 8.004757084,
+      "execution_seconds": 3.360913622,
+      "instruction_count": 80324639,
+      "syscall_count": 0,
+      "journal_length": 1152,
+      "journal_sha256": "d6f21bf05343cff1d3ea5f7043bd113d653a59ddda0ba810d258821a5b2ac5f1",
+      "native_journal_equal": true
+    },
+    {
+      "version": "v6",
+      "sample": "attestation_2",
+      "program_vk": "0x00643c7149cf335e7ec9d3f3301e69658a7f0ef2bc7546509c257ed8809f28e1",
+      "elf_sha256": "5e0f43c66a46442c20d094fe3afa1a6519811e0e808da868831a9cca71593413",
+      "setup_seconds": 8.147859679,
+      "execution_seconds": 3.444252284,
+      "instruction_count": 80345185,
+      "syscall_count": 0,
+      "journal_length": 1568,
+      "journal_sha256": "2b4ac61b90477a1f7b8979c57bdf24be5bc5acff08e15a832b815d3e25057e44",
+      "native_journal_equal": true
+    }
+  ],
+  "native": [
+    {
+      "file": "attestation_1.native.prefix0.json",
+      "sha256": "0637674127de25b7694e9ccd1d3f6a170e47ca470c266d601f5535afc8832aa4",
+      "size": 4620,
+      "timestamp_ms": 1723799509167,
+      "public_key_length": 139,
+      "native_authentication_and_encoding_seconds": 0.047370438,
+      "native_journal_sha256": "5833c53e44c0b77fbdad2ba6aef157a9423899ae1dc9b8a645ebd3df6bb97b58"
+    },
+    {
+      "file": "attestation_1.native.prefix1.json",
+      "sha256": "0637674127de25b7694e9ccd1d3f6a170e47ca470c266d601f5535afc8832aa4",
+      "size": 4620,
+      "timestamp_ms": 1723799509167,
+      "public_key_length": 139,
+      "native_authentication_and_encoding_seconds": 0.043502626,
+      "native_journal_sha256": "d6f21bf05343cff1d3ea5f7043bd113d653a59ddda0ba810d258821a5b2ac5f1"
+    },
+    {
+      "file": "attestation_2.native.prefix0.json",
+      "sha256": "93c85b9b3d81e2c1310469ad5975a5f09a601e5a700ca7c0602ab1c416cab95f",
+      "size": 4766,
+      "timestamp_ms": 1695899307117,
+      "public_key_length": 0,
+      "native_authentication_and_encoding_seconds": 0.046805577,
+      "native_journal_sha256": "56f7c665c93ce828958355c4fdda3994ce43d776d208d82424d50f447f1b3585"
+    },
+    {
+      "file": "attestation_2.native.prefix1.json",
+      "sha256": "93c85b9b3d81e2c1310469ad5975a5f09a601e5a700ca7c0602ab1c416cab95f",
+      "size": 4766,
+      "timestamp_ms": 1695899307117,
+      "public_key_length": 0,
+      "native_authentication_and_encoding_seconds": 0.044213601,
+      "native_journal_sha256": "2b4ac61b90477a1f7b8979c57bdf24be5bc5acff08e15a832b815d3e25057e44"
+    }
+  ],
+  "program_ids": {
+    "v5": {
+      "verifier_id": "0x00e874289e8c7f42381b6220f438801d2d1478dc8230f866a31e5ceec6e93322",
+      "verifier_proof_id": "0x4f143a748ed01f231e446c03d2018843e4c6a3689ae1c308ddb93c462233e946",
+      "aggregator_id": "0x002bb66c60302a81a621d7899e3f6ee1d0db9fb1eae5d1e80e94a33cb1e24922"
+    },
+    "v6": {
+      "verifier_id": "0x00643c7149cf335e7ec9d3f3301e69658a7f0ef2bc7546509c257ed8809f28e1",
+      "verifier_proof_id": "0xa4381e329fd7cc73667e3a595896e6019577f8534219d571b1fd4a38e1289f00",
+      "aggregator_id": "0x00294928e44f0cdc9c74848c4cafcdb29f733a3bc07408c240be3d5afe750b3e"
+    }
+  },
+  "proof_verified": false,
+  "candidate": {
+    "artifact_sha256": "100e60d1400f6cac71e2aab70b589149653182a7d0abe9a3d0efcdf06d8fc8f2",
+    "proof_bytes": 260,
+    "proof_sha256": "121a942a3300d359e8f3f9061e0e5a0cf6e676b18cf279962ead6f8d1b3a06b3",
+    "selector": "0xa4594c59",
+    "circuit_version": "v5.0.0",
+    "sdk_for_matching_historical_guest": "5.2.3",
+    "program_vk_matches_derived": true,
+    "journal_bytes": 1152,
+    "journal_sha256": "d6f21bf05343cff1d3ea5f7043bd113d653a59ddda0ba810d258821a5b2ac5f1",
+    "canonical_abi": true,
+    "result": 0,
+    "trusted_prefix": 1,
+    "timestamp_ms": 1723799509167,
+    "public_key_hex": "5075626c69634b657928343032626137353561336335346339653737643937656233663035663562383232373732326666383631653465633537623137356634636263656135613463343534643437613863316637386466343931373533623931346231313738333335636334326435653332666337323864393932613064333337333662633137336529",
+    "public_key_text": "PublicKey(402ba755a3c54c9e77d97eb3f05f5b8227722ff861e4ec57b175f4cbcea5a4c454d47a8c1f78df491753b914b1178335cc42d5e32fc728d992a0d33736bc173e)",
+    "public_key_bytes": 139,
+    "nonce_hex": "31323334",
+    "user_data_hex": "4175746f6d617461204d50432044656d6f",
+    "pcrs": [
+      {
+        "index": 3,
+        "hex": "b0c424e9f3727f78f370d4332f3e6e2bb02a288d9bc3c4697102d70744de0b064366fbb3190402deeb4d144e4ab17d4f"
+      },
+      {
+        "index": 4,
+        "hex": "dcd9866c46ee2878f5fd80f955c12a8c11de276346846579d0d077933757988144c96dc4c5fb708c20c04a4ee34639ab"
+      }
+    ],
+    "module_id": "i-07fd4cc4df935eab0-enc01915a74e6ed4aa6",
+    "exact_native_sample1_match": true,
+    "suitable_for_key_mutation_if_original_proof_valid": true,
+    "proof_verified": false
+  },
+  "operation_results": {
+    "cli_v5_build": {
+      "command": [
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/toolchains/cargo-v6/bin/cargo",
+        "+1.91.1",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "nitro-attest-cli",
+        "--no-default-features",
+        "--features",
+        "sp1",
+        "-j",
+        "4"
+      ],
+      "exit_code": 101,
+      "elapsed_seconds": 212.37594772,
+      "peak_rss_tree_sum_bytes": 1767362560,
+      "minimum_wsl_mem_available": 46399725568,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "cli_v5_help": {
+      "command": [
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/v5/target/release/nitro-attest-cli",
+        "--help"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.0149011429999995,
+      "peak_rss_tree_sum_bytes": 2449408,
+      "minimum_wsl_mem_available": 48332918784,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "cli_v5_program_id": {
+      "command": [
+        "/usr/bin/time",
+        "-v",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/v5/target/release/nitro-attest-cli",
+        "program-id",
+        "--sp1"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 16.036415027999997,
+      "peak_rss_tree_sum_bytes": 1400934400,
+      "minimum_wsl_mem_available": 46964097024,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "cli_v5_retry_target": {
+      "command": [
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/toolchains/cargo-v6/bin/cargo",
+        "+1.91.1",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "nitro-attest-cli",
+        "--no-default-features",
+        "--features",
+        "sp1",
+        "-j",
+        "4"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 288.4944467759999,
+      "peak_rss_tree_sum_bytes": 3261480960,
+      "minimum_wsl_mem_available": 45633277952,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "cli_v6_build": {
+      "command": [
+        "cargo",
+        "+1.91.1",
+        "build",
+        "--locked",
+        "--release",
+        "-p",
+        "nitro-attest-cli",
+        "--no-default-features",
+        "--features",
+        "sp1",
+        "-j",
+        "4"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 673.152423914,
+      "peak_rss_tree_sum_bytes": 4345507840,
+      "minimum_wsl_mem_available": 42484027392,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "cli_v6_debug_1": {
+      "command": [
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/v6/release/nitro-attest-cli",
+        "debug",
+        "doc",
+        "--report",
+        "samples/attestation_1.report"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.012065560999986,
+      "peak_rss_tree_sum_bytes": 3432448,
+      "minimum_wsl_mem_available": 47315902464,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "cli_v6_debug_2": {
+      "command": [
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/v6/release/nitro-attest-cli",
+        "debug",
+        "doc",
+        "--report",
+        "samples/attestation_2.report"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.0117741090000436,
+      "peak_rss_tree_sum_bytes": 5881856,
+      "minimum_wsl_mem_available": 47167381504,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "cli_v6_help": {
+      "command": [
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/v6/release/nitro-attest-cli",
+        "--help"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.011539235999976,
+      "peak_rss_tree_sum_bytes": 6008832,
+      "minimum_wsl_mem_available": 47461310464,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "cli_v6_program_id": {
+      "command": [
+        "/usr/bin/time",
+        "-v",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/v6/release/nitro-attest-cli",
+        "program-id",
+        "--sp1"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 16.038954403000048,
+      "peak_rss_tree_sum_bytes": 682659840,
+      "minimum_wsl_mem_available": 46706413568,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "guest_v5_1": {
+      "command": [
+        "/usr/bin/time",
+        "-v",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/guest-execute-v5",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/crates/sp1-methods/elf/sp1-verifier-elf",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/native/attestation_1.input.prefix1.abi",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/guest-v5",
+        "attestation_1"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 18.03994356199999,
+      "peak_rss_tree_sum_bytes": 1238286336,
+      "minimum_wsl_mem_available": 47088111616,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "guest_v5_2": {
+      "command": [
+        "/usr/bin/time",
+        "-v",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/guest-execute-v5",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/crates/sp1-methods/elf/sp1-verifier-elf",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/native/attestation_2.input.prefix1.abi",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/guest-v5",
+        "attestation_2"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 18.038103137000007,
+      "peak_rss_tree_sum_bytes": 1240911872,
+      "minimum_wsl_mem_available": 47087071232,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "guest_v6_1": {
+      "command": [
+        "/usr/bin/time",
+        "-v",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/guest-execute-v6",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v6/crates/sp1-methods/elf/sp1-verifier.elf",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/native/attestation_1.input.prefix1.abi",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/guest-v6",
+        "attestation_1"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 12.033237264000036,
+      "peak_rss_tree_sum_bytes": 572231680,
+      "minimum_wsl_mem_available": 45134954496,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "guest_v6_2": {
+      "command": [
+        "/usr/bin/time",
+        "-v",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/guest-execute-v6",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v6/crates/sp1-methods/elf/sp1-verifier.elf",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/native/attestation_2.input.prefix1.abi",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/guest-v6",
+        "attestation_2"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 12.03051501899995,
+      "peak_rss_tree_sum_bytes": 678113280,
+      "minimum_wsl_mem_available": 45134233600,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "native_1_prefix0": {
+      "command": [
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/native-auth",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v6/samples/attestation_1.report",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/aws_root_official.der",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/native",
+        "0"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.011530042000004,
+      "peak_rss_tree_sum_bytes": 1159168,
+      "minimum_wsl_mem_available": 47429505024,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "native_1_prefix1": {
+      "command": [
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/native-auth",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v6/samples/attestation_1.report",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/aws_root_official.der",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/native",
+        "1"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.0118376679999983,
+      "peak_rss_tree_sum_bytes": 1232896,
+      "minimum_wsl_mem_available": 47297851392,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "native_2_prefix0": {
+      "command": [
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/native-auth",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v6/samples/attestation_2.report",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/aws_root_official.der",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/native",
+        "0"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.0115307540000344,
+      "peak_rss_tree_sum_bytes": 1327104,
+      "minimum_wsl_mem_available": 47641059328,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "native_2_prefix1": {
+      "command": [
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/native-auth",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v6/samples/attestation_2.report",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/aws_root_official.der",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/native",
+        "1"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.011509968999974,
+      "peak_rss_tree_sum_bytes": 1327104,
+      "minimum_wsl_mem_available": 47559614464,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "native_timed_1_prefix0": {
+      "command": [
+        "/usr/bin/time",
+        "-v",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/native-auth",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v6/samples/attestation_1.report",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/aws_root_official.der",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/native",
+        "0"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.0139328449999994,
+      "peak_rss_tree_sum_bytes": 1216512,
+      "minimum_wsl_mem_available": 42876747776,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "native_timed_1_prefix1": {
+      "command": [
+        "/usr/bin/time",
+        "-v",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/native-auth",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v6/samples/attestation_1.report",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/aws_root_official.der",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/native",
+        "1"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.01395649899996,
+      "peak_rss_tree_sum_bytes": 1097728,
+      "minimum_wsl_mem_available": 42550128640,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "native_timed_2_prefix0": {
+      "command": [
+        "/usr/bin/time",
+        "-v",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/native-auth",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v6/samples/attestation_2.report",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/aws_root_official.der",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/native",
+        "0"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.01264053400007,
+      "peak_rss_tree_sum_bytes": 1097728,
+      "minimum_wsl_mem_available": 42636247040,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "native_timed_2_prefix1": {
+      "command": [
+        "/usr/bin/time",
+        "-v",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/native-auth",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v6/samples/attestation_2.report",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/aws_root_official.der",
+        "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/native",
+        "1"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 2.012546919999977,
+      "peak_rss_tree_sum_bytes": 1212416,
+      "minimum_wsl_mem_available": 45577834496,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "solidity_v5_build": {
+      "command": [
+        "forge",
+        "build",
+        "--root",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts",
+        "--use",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/toolchains/solc-0.8.27",
+        "--out",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/solidity-v5/out",
+        "--cache-path",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/solidity-v5/cache",
+        "--build-info",
+        "--extra-output",
+        "metadata",
+        "--offline"
+      ],
+      "exit_code": 1,
+      "elapsed_seconds": 2.01281722600001,
+      "peak_rss_tree_sum_bytes": 5009408,
+      "minimum_wsl_mem_available": 47252389888,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "solidity_v5_retry": {
+      "command": [
+        "forge",
+        "build",
+        "--root",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts",
+        "--use",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/toolchains/solc-0.8.27",
+        "--out",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/solidity-v5/out",
+        "--cache-path",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/solidity-v5/cache",
+        "--build-info",
+        "--extra-output",
+        "metadata",
+        "--offline"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 10.027298200000018,
+      "peak_rss_tree_sum_bytes": 722567168,
+      "minimum_wsl_mem_available": 46480486400,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    },
+    "solidity_v6_build": {
+      "command": [
+        "forge",
+        "build",
+        "--root",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v6/contracts",
+        "--use",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/toolchains/solc-0.8.27",
+        "--out",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/solidity-v6/out",
+        "--cache-path",
+        "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/solidity-v6/cache",
+        "--build-info",
+        "--extra-output",
+        "metadata",
+        "--offline"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 10.026746091999996,
+      "peak_rss_tree_sum_bytes": 675958784,
+      "minimum_wsl_mem_available": 46836068352,
+      "stopped_reason": null,
+      "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+    }
+  }
+}

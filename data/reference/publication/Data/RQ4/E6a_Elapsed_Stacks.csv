@@ -1,0 +1,5 @@
+NRP,path,n,submission,primary,delivery,total,classification
+6,HDVS,10,0.82365486,0.30933421,0,1.13298907,MEASURED disjoint per-trial elapsed stages; additive means
+6,TPV-D,10,0.9222147,0.28439259,0.28058165,1.48718894,MEASURED disjoint per-trial elapsed stages; additive means
+30,HDVS,10,5.00100675,0.36498121,0,5.36598796,MEASURED disjoint per-trial elapsed stages; additive means
+30,TPV-D,10,4.86623194,1.16587933,0.45128651,6.48339778,MEASURED disjoint per-trial elapsed stages; additive means

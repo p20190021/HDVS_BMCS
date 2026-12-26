@@ -1,0 +1,34 @@
+2026-11-27T21:07:56+00:00
+               total        used        free      shared  buff/cache   available
+Mem:     49780002816  1503617024 48440926208     3006464   343269376 48276385792
+Swap:    12884901888           0 12884901888
+Filesystem         1B-blocks          Used     Available Use% Mounted on
+/dev/sdc       1081101176832   18954211328 1007154610176   2% /
+C:\            1919083868160 1458957414400  460126453760  77% /mnt/c
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+info: syncing channel updates for 1.91.1-x86_64-unknown-linux-gnu
+info: latest update on 2025-11-10 for version 1.91.1 (ed61e7d7e 2025-11-07)
+info: downloading 3 components
+
+  1.91.1-x86_64-unknown-linux-gnu installed - rustc 1.91.1 (ed61e7d7e 2025-11-07)
+
+info: default toolchain set to 1.91.1-x86_64-unknown-linux-gnu
+cargo 1.91.1 (ea2d97820 2025-10-10)
+rustc 1.91.1 (ed61e7d7e 2025-11-07)
+Cloning into '/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v6'...
+done.
+Cloning into '/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5'...
+done.
+HEAD is now at 65c4a42 Merge pull request #11 from automata-network/fix-sp1-v6-contract-verifier
+HEAD is now at 26c9056 Pico zkVM integration and Boundless transition (#1)
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 28705    0 28705    0     0  74213      0 --:--:-- --:--:-- --:--:-- 74173100 61441    0 61441    0     0   142k      0 --:--:-- --:--:-- --:--:--  142k
+foundry_v1.5.0_linux_amd64.tar.gz https://github.com/foundry-rs/foundry/releases/download/v1.5.0/foundry_v1.5.0_linux_amd64.tar.gz sha256:5cd98f9092bcc28be087939491f786b2bf3ed55e492996a409e29519b8ab4dc8 80099301
+0	/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build
+61441	/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/downloads
+0	/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/experiments
+0	/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/logs
+618936437	/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/toolchains
+34461168	/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream
+2026-11-27T21:08:26+00:00

@@ -1,0 +1,22 @@
+{
+  "command": [
+    "cargo",
+    "+1.91.1",
+    "build",
+    "--locked",
+    "--release",
+    "-p",
+    "nitro-attest-cli",
+    "--no-default-features",
+    "--features",
+    "sp1",
+    "-j",
+    "4"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 673.152423914,
+  "peak_rss_tree_sum_bytes": 4345507840,
+  "minimum_wsl_mem_available": 42484027392,
+  "stopped_reason": null,
+  "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+}

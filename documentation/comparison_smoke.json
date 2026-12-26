@@ -1,0 +1,17 @@
+{
+  "results": {
+    "MOCV": {
+      "status": "PASS",
+      "classification": "DEVELOPMENT functional smoke, not publication measurement"
+    },
+    "TPV-V": {
+      "status": "PASS",
+      "classification": "DEVELOPMENT functional smoke, not publication measurement"
+    },
+    "TPV-D": {
+      "status": "PASS",
+      "classification": "DEVELOPMENT functional smoke, not publication measurement"
+    }
+  },
+  "records": "outputs/comparison-smoke/1798187184678819500"
+}

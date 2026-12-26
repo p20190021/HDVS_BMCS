@@ -1,0 +1,23 @@
+{
+  "tag": "v1.0.0",
+  "assets": [
+    {
+      "name": "HDVS_BMCS_evidence.zip",
+      "destination": "data/original/evidence.zip",
+      "bytes": 179185672,
+      "sha256": "ea97feb1fda2abb4007a8fb27eb5497b8167c19149a7bb695d071a1dd6c29582"
+    },
+    {
+      "name": "HDVS_BMCS_fresh_checks.zip",
+      "destination": "data/verification_fresh_checks.zip",
+      "bytes": 32179898,
+      "sha256": "6a2aefb15eefd68aaea167ea5a34159287a4c677411e03af6b21bb36994a68cd"
+    },
+    {
+      "name": "HDVS_BMCS_public_checks.zip",
+      "destination": "data/public_checks.zip",
+      "bytes": 1013959,
+      "sha256": "2738f99c7ec2aeb9580a9cbe6005f2d470a07400e7b1a72ee0d8936cf24feee2"
+    }
+  ]
+}

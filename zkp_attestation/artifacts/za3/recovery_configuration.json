@@ -1,0 +1,20 @@
+{
+  "timestamp_utc": "2026-11-28T06:34:28.078974+00:00",
+  "reason": "Resume authorization; first configuration hit private 32 GiB cgroup OOM. Changed host shard/trace/allocation controls, same binary and guest relation.",
+  "environment": {
+    "TRACE_CHUNK_SLOTS": "1",
+    "MINIMAL_TRACE_CHUNK_THRESHOLD": "8388608",
+    "SHARD_SIZE": "262144",
+    "ELEMENT_THRESHOLD": "33554432",
+    "HEIGHT_THRESHOLD": "1048576",
+    "MEMORY_LIMIT": "8589934592",
+    "SP1_PROVER": "cpu",
+    "SP1_CIRCUIT_MODE": "release",
+    "RAYON_NUM_THREADS": "4",
+    "GOMAXPROCS": "4",
+    "RUST_LOG": "info,sp1_prover::worker=debug"
+  },
+  "memory_budget_bytes": 34359738368,
+  "fit_claim": false,
+  "binary_reused_without_rebuild": true
+}

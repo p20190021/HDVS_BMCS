@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "source_hashes": {
+    "hdvs_batch/candidate/AttestationTypes.sol": "0c9ae66e9863a94e84835426e7d59d641d30c33dfb1306926bc813ecd1244ef3",
+    "hdvs_batch/candidate/BRSC.sol": "8def64881bfa5db0b1e84dd271306d07545dc3ba6dbdf27cf863b656131486d9",
+    "hdvs_batch/candidate/TaskTypes.sol": "b22846d0b7c54d017d086eee37c85f32d1986d2b9a2d50b54b5ccff0c732837e",
+    "hdvs_batch/candidate/TSSC.sol": "ee7f59ca78309f541498c2908f844d90351433bd82931c7e238fac71e9f26e39"
+  },
+  "settings": {
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "viaIR": true,
+    "evmVersion": "shanghai",
+    "outputSelection": {
+      "*": {
+        "*": [
+          "abi",
+          "storageLayout",
+          "evm.bytecode.object",
+          "evm.deployedBytecode.object"
+        ]
+      }
+    }
+  },
+  "compiler_input_sha256": "be5ed39fd07e9445dfea4b934d4e7faade5e1ccf212a83064c34b9096bbcb140",
+  "status": "CURRENT_SOURCE_MATCHED"
+}

@@ -1,0 +1,6 @@
+operation,gas,percent,trial_id,NRP,NS
+Publisher admission + DH registration,14139870,87.32675762155299,RQ2.1-GDH-c4-HDVS-i6,30,1
+Subscriber admission + DH registration,600206,3.7068264336943573,RQ2.1-GDH-c4-HDVS-i6,30,1
+Authenticated enclave DH registration,365655,2.258257364325765,RQ2.1-GDH-c4-HDVS-i6,30,1
+Group information + master-key commitments,1045642,6.457805163195695,RQ2.1-GDH-c4-HDVS-i6,30,1
+Setup activation,40537,0.25035341723119753,RQ2.1-GDH-c4-HDVS-i6,30,1

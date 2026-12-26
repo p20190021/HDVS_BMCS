@@ -1,0 +1,3777 @@
+{
+  "status": "PASS",
+  "scope": "one local development execution, simulated enclave; not formal RQ data",
+  "workload": {
+    "NRP": 30,
+    "NR": 30,
+    "NS": 5,
+    "NE": 1,
+    "m": 5,
+    "n": 10
+  },
+  "scenario": "matching",
+  "gas_limit": 16777216,
+  "execution_profile": {
+    "name": "EIP-7825 cap-enforced approximation",
+    "transaction_gas_cap": 16777216,
+    "block_gas_limit": 30000000,
+    "execution_fork": "shanghai",
+    "compiler_target": "shanghai",
+    "native_eip7825": false,
+    "cap_enforcement": "Application middleware rejects gas allowances above cap for both eth_sendTransaction and signed eth_sendRawTransaction; actual receipt allowances checked. Ganache Shanghai is not the applicable Ethereum fork.",
+    "rpc_url": "http://127.0.0.1:18547"
+  },
+  "block_gas_limit": 30000000,
+  "events": [
+    {
+      "event": "report_ready",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": null,
+      "at": 1379523.9139977
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x67281926E18C7addeAA7FDa44c25205136995432",
+      "start_ns": 1379523920415200,
+      "end_ns": 1379523920477000
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x67281926E18C7addeAA7FDa44c25205136995432",
+      "start_ns": 1379523920495300,
+      "end_ns": 1379523937662200
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x67281926E18C7addeAA7FDa44c25205136995432",
+      "start_ns": 1379523937671800,
+      "end_ns": 1379523944170300
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x68ce29f2Fa8a90b5B712d272AC39007cF59600b4",
+      "start_ns": 1379523944336700,
+      "end_ns": 1379523944387500
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x68ce29f2Fa8a90b5B712d272AC39007cF59600b4",
+      "start_ns": 1379523944404900,
+      "end_ns": 1379523953168700
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x68ce29f2Fa8a90b5B712d272AC39007cF59600b4",
+      "start_ns": 1379523953177100,
+      "end_ns": 1379523959793500
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0xE76F82AB118AF46988E90C84284f183b757535D5",
+      "start_ns": 1379523959956700,
+      "end_ns": 1379523960004100
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0xE76F82AB118AF46988E90C84284f183b757535D5",
+      "start_ns": 1379523960019200,
+      "end_ns": 1379523968016000
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0xE76F82AB118AF46988E90C84284f183b757535D5",
+      "start_ns": 1379523968023700,
+      "end_ns": 1379523974527200
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x219E8188F38Fcc29dDE1ed02af366ec0d67CaEa7",
+      "start_ns": 1379523974688300,
+      "end_ns": 1379523974738200
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x219E8188F38Fcc29dDE1ed02af366ec0d67CaEa7",
+      "start_ns": 1379523974753900,
+      "end_ns": 1379523982887300
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x219E8188F38Fcc29dDE1ed02af366ec0d67CaEa7",
+      "start_ns": 1379523982896600,
+      "end_ns": 1379523989891100
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0xBe4e8C51B63c01a03F9517fAA9626760a67af09F",
+      "start_ns": 1379523990082900,
+      "end_ns": 1379523990134800
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0xBe4e8C51B63c01a03F9517fAA9626760a67af09F",
+      "start_ns": 1379523990150800,
+      "end_ns": 1379523998840600
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0xBe4e8C51B63c01a03F9517fAA9626760a67af09F",
+      "start_ns": 1379523998850600,
+      "end_ns": 1379524005703200
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0xa5B21DAd8482c276C7Ad6057d2BA391A2447C1cB",
+      "start_ns": 1379524005892300,
+      "end_ns": 1379524005943100
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0xa5B21DAd8482c276C7Ad6057d2BA391A2447C1cB",
+      "start_ns": 1379524005959400,
+      "end_ns": 1379524014008000
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0xa5B21DAd8482c276C7Ad6057d2BA391A2447C1cB",
+      "start_ns": 1379524014017700,
+      "end_ns": 1379524020700100
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x823253b5CB746832164e81c201b82dEB543411fd",
+      "start_ns": 1379524020888700,
+      "end_ns": 1379524020939300
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x823253b5CB746832164e81c201b82dEB543411fd",
+      "start_ns": 1379524020955500,
+      "end_ns": 1379524028214900
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x823253b5CB746832164e81c201b82dEB543411fd",
+      "start_ns": 1379524028223800,
+      "end_ns": 1379524034818000
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x96B31eafBE500F14F8c97b77d672b906BE5b21b2",
+      "start_ns": 1379524035031000,
+      "end_ns": 1379524035084700
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x96B31eafBE500F14F8c97b77d672b906BE5b21b2",
+      "start_ns": 1379524035112600,
+      "end_ns": 1379524042917200
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x96B31eafBE500F14F8c97b77d672b906BE5b21b2",
+      "start_ns": 1379524042925500,
+      "end_ns": 1379524050142000
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x1E237810aF9d44579C6BdA26FdA3663D819545f4",
+      "start_ns": 1379524050330500,
+      "end_ns": 1379524050383100
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x1E237810aF9d44579C6BdA26FdA3663D819545f4",
+      "start_ns": 1379524050400200,
+      "end_ns": 1379524058212400
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x1E237810aF9d44579C6BdA26FdA3663D819545f4",
+      "start_ns": 1379524058222600,
+      "end_ns": 1379524065208800
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0xe890EB60bC5C251773fb2a7D6CeB970cE9dEAF0C",
+      "start_ns": 1379524065388000,
+      "end_ns": 1379524065438600
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0xe890EB60bC5C251773fb2a7D6CeB970cE9dEAF0C",
+      "start_ns": 1379524065454500,
+      "end_ns": 1379524073705800
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0xe890EB60bC5C251773fb2a7D6CeB970cE9dEAF0C",
+      "start_ns": 1379524073715900,
+      "end_ns": 1379524080820600
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x3C6EFae4A744A6c6F22D49615298031AA106d8c6",
+      "start_ns": 1379524081010500,
+      "end_ns": 1379524081060300
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x3C6EFae4A744A6c6F22D49615298031AA106d8c6",
+      "start_ns": 1379524081076000,
+      "end_ns": 1379524088892000
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x3C6EFae4A744A6c6F22D49615298031AA106d8c6",
+      "start_ns": 1379524088901400,
+      "end_ns": 1379524096154700
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x025626D9516e835362EB08Ee7Deec4EFdC7B8F35",
+      "start_ns": 1379524096355800,
+      "end_ns": 1379524096409700
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x025626D9516e835362EB08Ee7Deec4EFdC7B8F35",
+      "start_ns": 1379524096426400,
+      "end_ns": 1379524105887000
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x025626D9516e835362EB08Ee7Deec4EFdC7B8F35",
+      "start_ns": 1379524105896400,
+      "end_ns": 1379524112971900
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0xc6eb5cAdA5A79Ef1b610964baBb0Da4DEDbf186A",
+      "start_ns": 1379524113190000,
+      "end_ns": 1379524113243500
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0xc6eb5cAdA5A79Ef1b610964baBb0Da4DEDbf186A",
+      "start_ns": 1379524113260300,
+      "end_ns": 1379524121555400
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0xc6eb5cAdA5A79Ef1b610964baBb0Da4DEDbf186A",
+      "start_ns": 1379524121565700,
+      "end_ns": 1379524128398600
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x8f6300cfaF598d9a7e2C9637b49109b2bf4169e6",
+      "start_ns": 1379524128577100,
+      "end_ns": 1379524128626800
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x8f6300cfaF598d9a7e2C9637b49109b2bf4169e6",
+      "start_ns": 1379524128643200,
+      "end_ns": 1379524136360500
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x8f6300cfaF598d9a7e2C9637b49109b2bf4169e6",
+      "start_ns": 1379524136369600,
+      "end_ns": 1379524142924700
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x02DC46174db06dcAd1977940d712c20f9aD25935",
+      "start_ns": 1379524143097400,
+      "end_ns": 1379524143146800
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x02DC46174db06dcAd1977940d712c20f9aD25935",
+      "start_ns": 1379524143162500,
+      "end_ns": 1379524150656000
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x02DC46174db06dcAd1977940d712c20f9aD25935",
+      "start_ns": 1379524150665000,
+      "end_ns": 1379524157186800
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x0D0F3Ac3e069a32817F382EaA34ecfAc8fACcD81",
+      "start_ns": 1379524157356300,
+      "end_ns": 1379524157406100
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x0D0F3Ac3e069a32817F382EaA34ecfAc8fACcD81",
+      "start_ns": 1379524157421900,
+      "end_ns": 1379524165293700
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x0D0F3Ac3e069a32817F382EaA34ecfAc8fACcD81",
+      "start_ns": 1379524165302400,
+      "end_ns": 1379524172219800
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0xb45C90183cE7ccff8b410802B1c86f6AB484ca23",
+      "start_ns": 1379524172385500,
+      "end_ns": 1379524172435300
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0xb45C90183cE7ccff8b410802B1c86f6AB484ca23",
+      "start_ns": 1379524172450900,
+      "end_ns": 1379524179970400
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0xb45C90183cE7ccff8b410802B1c86f6AB484ca23",
+      "start_ns": 1379524179978100,
+      "end_ns": 1379524186443600
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x551463254e976fFaB501EFdb418eb8EF322891cb",
+      "start_ns": 1379524186603500,
+      "end_ns": 1379524186652200
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x551463254e976fFaB501EFdb418eb8EF322891cb",
+      "start_ns": 1379524186668100,
+      "end_ns": 1379524194597300
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x551463254e976fFaB501EFdb418eb8EF322891cb",
+      "start_ns": 1379524194606300,
+      "end_ns": 1379524201339400
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x58ae571dA38d44fd056833D3C88ABFFC934b03b1",
+      "start_ns": 1379524201527100,
+      "end_ns": 1379524201579000
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x58ae571dA38d44fd056833D3C88ABFFC934b03b1",
+      "start_ns": 1379524201595100,
+      "end_ns": 1379524209584600
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x58ae571dA38d44fd056833D3C88ABFFC934b03b1",
+      "start_ns": 1379524209593700,
+      "end_ns": 1379524216336100
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x01e625795409d887a0bC9506C6C39cd1c4ffe7B3",
+      "start_ns": 1379524216523900,
+      "end_ns": 1379524216574300
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x01e625795409d887a0bC9506C6C39cd1c4ffe7B3",
+      "start_ns": 1379524216590200,
+      "end_ns": 1379524223849200
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x01e625795409d887a0bC9506C6C39cd1c4ffe7B3",
+      "start_ns": 1379524223858800,
+      "end_ns": 1379524230198200
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x5dab49c84d00b622d7F5A213d3149b3b61F11C29",
+      "start_ns": 1379524230359800,
+      "end_ns": 1379524230408500
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x5dab49c84d00b622d7F5A213d3149b3b61F11C29",
+      "start_ns": 1379524230423800,
+      "end_ns": 1379524237406700
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x5dab49c84d00b622d7F5A213d3149b3b61F11C29",
+      "start_ns": 1379524237414200,
+      "end_ns": 1379524243883300
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x899F902a2a2A8fcD7ab4F5Ff3a70E8720e97aff7",
+      "start_ns": 1379524244034700,
+      "end_ns": 1379524244081300
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x899F902a2a2A8fcD7ab4F5Ff3a70E8720e97aff7",
+      "start_ns": 1379524244097900,
+      "end_ns": 1379524250856100
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x899F902a2a2A8fcD7ab4F5Ff3a70E8720e97aff7",
+      "start_ns": 1379524250863200,
+      "end_ns": 1379524257360200
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0xFc3578FA491Cf41A66cAA3ad38E6876149d03072",
+      "start_ns": 1379524257509600,
+      "end_ns": 1379524257556400
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0xFc3578FA491Cf41A66cAA3ad38E6876149d03072",
+      "start_ns": 1379524257572000,
+      "end_ns": 1379524264625700
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0xFc3578FA491Cf41A66cAA3ad38E6876149d03072",
+      "start_ns": 1379524264632000,
+      "end_ns": 1379524270931100
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0xa384FBb303cA11bB1dd59edDf56Ba3Ad95A55880",
+      "start_ns": 1379524271084800,
+      "end_ns": 1379524271132600
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0xa384FBb303cA11bB1dd59edDf56Ba3Ad95A55880",
+      "start_ns": 1379524271148300,
+      "end_ns": 1379524278321300
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0xa384FBb303cA11bB1dd59edDf56Ba3Ad95A55880",
+      "start_ns": 1379524278327900,
+      "end_ns": 1379524284919300
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x4cD769eAe31f1Ef92a9bF6E10D9f44bae5C1E2A7",
+      "start_ns": 1379524285078700,
+      "end_ns": 1379524285127000
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x4cD769eAe31f1Ef92a9bF6E10D9f44bae5C1E2A7",
+      "start_ns": 1379524285142300,
+      "end_ns": 1379524292591300
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x4cD769eAe31f1Ef92a9bF6E10D9f44bae5C1E2A7",
+      "start_ns": 1379524292597900,
+      "end_ns": 1379524299145700
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0xbfa245d3c8b1f3A4340F835cba23e1bD4Ffc0a16",
+      "start_ns": 1379524299321500,
+      "end_ns": 1379524299369400
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0xbfa245d3c8b1f3A4340F835cba23e1bD4Ffc0a16",
+      "start_ns": 1379524299386900,
+      "end_ns": 1379524306872000
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0xbfa245d3c8b1f3A4340F835cba23e1bD4Ffc0a16",
+      "start_ns": 1379524306878800,
+      "end_ns": 1379524313519800
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x900988Cede28b33CEb0e8d8CE9788C85179513Aa",
+      "start_ns": 1379524313681900,
+      "end_ns": 1379524313730200
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x900988Cede28b33CEb0e8d8CE9788C85179513Aa",
+      "start_ns": 1379524313746000,
+      "end_ns": 1379524322592100
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x900988Cede28b33CEb0e8d8CE9788C85179513Aa",
+      "start_ns": 1379524322600300,
+      "end_ns": 1379524329228200
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x098E542ea8434FCF9a827A03a441BB61D26E244e",
+      "start_ns": 1379524329391900,
+      "end_ns": 1379524329439900
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x098E542ea8434FCF9a827A03a441BB61D26E244e",
+      "start_ns": 1379524329455500,
+      "end_ns": 1379524337190500
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x098E542ea8434FCF9a827A03a441BB61D26E244e",
+      "start_ns": 1379524337197800,
+      "end_ns": 1379524343646900
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0xfBfFb3bfBBb5aaC7ACB19346928A93230f20A2B5",
+      "start_ns": 1379524343809300,
+      "end_ns": 1379524343856900
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0xfBfFb3bfBBb5aaC7ACB19346928A93230f20A2B5",
+      "start_ns": 1379524343872300,
+      "end_ns": 1379524351262900
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0xfBfFb3bfBBb5aaC7ACB19346928A93230f20A2B5",
+      "start_ns": 1379524351270000,
+      "end_ns": 1379524357800200
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_transformation",
+      "actor": "0x90724c536b02A2f4b5a76b086045F0865Ef9FfEC",
+      "start_ns": 1379524357966900,
+      "end_ns": 1379524358014200
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_encryption",
+      "actor": "0x90724c536b02A2f4b5a76b086045F0865Ef9FfEC",
+      "start_ns": 1379524358029800,
+      "end_ns": 1379524365926800
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_signing",
+      "actor": "0x90724c536b02A2f4b5a76b086045F0865Ef9FfEC",
+      "start_ns": 1379524365935100,
+      "end_ns": 1379524372602600
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x67281926E18C7addeAA7FDa44c25205136995432",
+      "start_ns": 1379524372786300,
+      "end_ns": 1379524373113800
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x67281926E18C7addeAA7FDa44c25205136995432",
+      "start_ns": 1379524373119200,
+      "end_ns": 1379524382599500
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x68ce29f2Fa8a90b5B712d272AC39007cF59600b4",
+      "start_ns": 1379524382703400,
+      "end_ns": 1379524382966600
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x68ce29f2Fa8a90b5B712d272AC39007cF59600b4",
+      "start_ns": 1379524382972200,
+      "end_ns": 1379524392178200
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0xE76F82AB118AF46988E90C84284f183b757535D5",
+      "start_ns": 1379524392275500,
+      "end_ns": 1379524392524000
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0xE76F82AB118AF46988E90C84284f183b757535D5",
+      "start_ns": 1379524392528900,
+      "end_ns": 1379524401680200
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x219E8188F38Fcc29dDE1ed02af366ec0d67CaEa7",
+      "start_ns": 1379524401777500,
+      "end_ns": 1379524402014500
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x219E8188F38Fcc29dDE1ed02af366ec0d67CaEa7",
+      "start_ns": 1379524402019400,
+      "end_ns": 1379524411249200
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0xBe4e8C51B63c01a03F9517fAA9626760a67af09F",
+      "start_ns": 1379524411346900,
+      "end_ns": 1379524411594600
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0xBe4e8C51B63c01a03F9517fAA9626760a67af09F",
+      "start_ns": 1379524411599700,
+      "end_ns": 1379524420972400
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0xa5B21DAd8482c276C7Ad6057d2BA391A2447C1cB",
+      "start_ns": 1379524421064200,
+      "end_ns": 1379524421288600
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0xa5B21DAd8482c276C7Ad6057d2BA391A2447C1cB",
+      "start_ns": 1379524421294300,
+      "end_ns": 1379524430372300
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x823253b5CB746832164e81c201b82dEB543411fd",
+      "start_ns": 1379524430463300,
+      "end_ns": 1379524430685800
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x823253b5CB746832164e81c201b82dEB543411fd",
+      "start_ns": 1379524430691200,
+      "end_ns": 1379524439458700
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x96B31eafBE500F14F8c97b77d672b906BE5b21b2",
+      "start_ns": 1379524439550500,
+      "end_ns": 1379524439779600
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x96B31eafBE500F14F8c97b77d672b906BE5b21b2",
+      "start_ns": 1379524439784700,
+      "end_ns": 1379524448598600
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x1E237810aF9d44579C6BdA26FdA3663D819545f4",
+      "start_ns": 1379524448686200,
+      "end_ns": 1379524448891200
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x1E237810aF9d44579C6BdA26FdA3663D819545f4",
+      "start_ns": 1379524448896100,
+      "end_ns": 1379524457342800
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0xe890EB60bC5C251773fb2a7D6CeB970cE9dEAF0C",
+      "start_ns": 1379524457435100,
+      "end_ns": 1379524457662200
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0xe890EB60bC5C251773fb2a7D6CeB970cE9dEAF0C",
+      "start_ns": 1379524457667500,
+      "end_ns": 1379524465872600
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x3C6EFae4A744A6c6F22D49615298031AA106d8c6",
+      "start_ns": 1379524465958000,
+      "end_ns": 1379524466161600
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x3C6EFae4A744A6c6F22D49615298031AA106d8c6",
+      "start_ns": 1379524466166500,
+      "end_ns": 1379524474679000
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x025626D9516e835362EB08Ee7Deec4EFdC7B8F35",
+      "start_ns": 1379524474774000,
+      "end_ns": 1379524475010200
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x025626D9516e835362EB08Ee7Deec4EFdC7B8F35",
+      "start_ns": 1379524475015300,
+      "end_ns": 1379524483701100
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0xc6eb5cAdA5A79Ef1b610964baBb0Da4DEDbf186A",
+      "start_ns": 1379524483793500,
+      "end_ns": 1379524484011300
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0xc6eb5cAdA5A79Ef1b610964baBb0Da4DEDbf186A",
+      "start_ns": 1379524484016500,
+      "end_ns": 1379524492819500
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x8f6300cfaF598d9a7e2C9637b49109b2bf4169e6",
+      "start_ns": 1379524492913800,
+      "end_ns": 1379524493139600
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x8f6300cfaF598d9a7e2C9637b49109b2bf4169e6",
+      "start_ns": 1379524493144400,
+      "end_ns": 1379524502420100
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x02DC46174db06dcAd1977940d712c20f9aD25935",
+      "start_ns": 1379524502512000,
+      "end_ns": 1379524502731700
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x02DC46174db06dcAd1977940d712c20f9aD25935",
+      "start_ns": 1379524502736300,
+      "end_ns": 1379524511819700
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x0D0F3Ac3e069a32817F382EaA34ecfAc8fACcD81",
+      "start_ns": 1379524511915200,
+      "end_ns": 1379524512147000
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x0D0F3Ac3e069a32817F382EaA34ecfAc8fACcD81",
+      "start_ns": 1379524512152100,
+      "end_ns": 1379524520930200
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0xb45C90183cE7ccff8b410802B1c86f6AB484ca23",
+      "start_ns": 1379524521024900,
+      "end_ns": 1379524521252100
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0xb45C90183cE7ccff8b410802B1c86f6AB484ca23",
+      "start_ns": 1379524521256800,
+      "end_ns": 1379524530187800
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x551463254e976fFaB501EFdb418eb8EF322891cb",
+      "start_ns": 1379524530282400,
+      "end_ns": 1379524530509100
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x551463254e976fFaB501EFdb418eb8EF322891cb",
+      "start_ns": 1379524530513800,
+      "end_ns": 1379524539312400
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x58ae571dA38d44fd056833D3C88ABFFC934b03b1",
+      "start_ns": 1379524539404100,
+      "end_ns": 1379524539635300
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x58ae571dA38d44fd056833D3C88ABFFC934b03b1",
+      "start_ns": 1379524539640300,
+      "end_ns": 1379524548564900
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x01e625795409d887a0bC9506C6C39cd1c4ffe7B3",
+      "start_ns": 1379524548658200,
+      "end_ns": 1379524548877900
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x01e625795409d887a0bC9506C6C39cd1c4ffe7B3",
+      "start_ns": 1379524548882600,
+      "end_ns": 1379524557783400
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x5dab49c84d00b622d7F5A213d3149b3b61F11C29",
+      "start_ns": 1379524557869200,
+      "end_ns": 1379524558075700
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x5dab49c84d00b622d7F5A213d3149b3b61F11C29",
+      "start_ns": 1379524558080000,
+      "end_ns": 1379524566624200
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x899F902a2a2A8fcD7ab4F5Ff3a70E8720e97aff7",
+      "start_ns": 1379524566718900,
+      "end_ns": 1379524566946600
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x899F902a2a2A8fcD7ab4F5Ff3a70E8720e97aff7",
+      "start_ns": 1379524566952800,
+      "end_ns": 1379524576130500
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0xFc3578FA491Cf41A66cAA3ad38E6876149d03072",
+      "start_ns": 1379524576216000,
+      "end_ns": 1379524576421500
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0xFc3578FA491Cf41A66cAA3ad38E6876149d03072",
+      "start_ns": 1379524576426800,
+      "end_ns": 1379524584874600
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0xa384FBb303cA11bB1dd59edDf56Ba3Ad95A55880",
+      "start_ns": 1379524584965700,
+      "end_ns": 1379524585216500
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0xa384FBb303cA11bB1dd59edDf56Ba3Ad95A55880",
+      "start_ns": 1379524585221800,
+      "end_ns": 1379524593738500
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x4cD769eAe31f1Ef92a9bF6E10D9f44bae5C1E2A7",
+      "start_ns": 1379524593823800,
+      "end_ns": 1379524594029100
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x4cD769eAe31f1Ef92a9bF6E10D9f44bae5C1E2A7",
+      "start_ns": 1379524594034000,
+      "end_ns": 1379524602839600
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0xbfa245d3c8b1f3A4340F835cba23e1bD4Ffc0a16",
+      "start_ns": 1379524602934900,
+      "end_ns": 1379524603140200
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0xbfa245d3c8b1f3A4340F835cba23e1bD4Ffc0a16",
+      "start_ns": 1379524603145400,
+      "end_ns": 1379524612155800
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x900988Cede28b33CEb0e8d8CE9788C85179513Aa",
+      "start_ns": 1379524612257100,
+      "end_ns": 1379524612497300
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x900988Cede28b33CEb0e8d8CE9788C85179513Aa",
+      "start_ns": 1379524612503000,
+      "end_ns": 1379524621584400
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x098E542ea8434FCF9a827A03a441BB61D26E244e",
+      "start_ns": 1379524621679600,
+      "end_ns": 1379524621908800
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x098E542ea8434FCF9a827A03a441BB61D26E244e",
+      "start_ns": 1379524621914200,
+      "end_ns": 1379524630799700
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0xfBfFb3bfBBb5aaC7ACB19346928A93230f20A2B5",
+      "start_ns": 1379524630889900,
+      "end_ns": 1379524631141100
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0xfBfFb3bfBBb5aaC7ACB19346928A93230f20A2B5",
+      "start_ns": 1379524631146100,
+      "end_ns": 1379524640324200
+    },
+    {
+      "event": "operation",
+      "operation": "publisher_to_SP_transmission",
+      "actor": "0x90724c536b02A2f4b5a76b086045F0865Ef9FfEC",
+      "start_ns": 1379524640418600,
+      "end_ns": 1379524640638600
+    },
+    {
+      "event": "operation",
+      "operation": "SP_authentication",
+      "actor": "0x90724c536b02A2f4b5a76b086045F0865Ef9FfEC",
+      "start_ns": 1379524640643200,
+      "end_ns": 1379524649504600
+    },
+    {
+      "event": "operation",
+      "operation": "SP_aggregation",
+      "actor": null,
+      "start_ns": 1379524649511500,
+      "end_ns": 1379524650272300
+    },
+    {
+      "event": "operation",
+      "operation": "aggregate_IPFS_publication",
+      "actor": null,
+      "start_ns": 1379524650278400,
+      "end_ns": 1379524695566800
+    },
+    {
+      "event": "operation",
+      "operation": "aggregate_CID_read",
+      "actor": "0x6a8880B37Fc61aCeb4bcae588E1F7bd145fdd8d5",
+      "start_ns": 1379529464954400,
+      "end_ns": 1379529479875700
+    },
+    {
+      "event": "operation",
+      "operation": "aggregate_IPFS_retrieval",
+      "actor": "0x6a8880B37Fc61aCeb4bcae588E1F7bd145fdd8d5",
+      "start_ns": 1379529479882000,
+      "end_ns": 1379529484970000
+    },
+    {
+      "event": "operation",
+      "operation": "aggregate_report_extraction",
+      "actor": "0x6a8880B37Fc61aCeb4bcae588E1F7bd145fdd8d5",
+      "start_ns": 1379529484978100,
+      "end_ns": 1379529504519200
+    },
+    {
+      "event": "operation",
+      "operation": "aggregate_CID_read",
+      "actor": "0x313a44C6da08F8C12C7f24d783253255d9487A47",
+      "start_ns": 1379529543976100,
+      "end_ns": 1379529565694600
+    },
+    {
+      "event": "operation",
+      "operation": "aggregate_CID_read",
+      "actor": "0xeD3bedBD938161A8202B50ff1CCb0C1f9F398e25",
+      "start_ns": 1379529545806800,
+      "end_ns": 1379529566777900
+    },
+    {
+      "event": "operation",
+      "operation": "aggregate_IPFS_retrieval",
+      "actor": "0xeD3bedBD938161A8202B50ff1CCb0C1f9F398e25",
+      "start_ns": 1379529566782800,
+      "end_ns": 1379529578454700
+    },
+    {
+      "event": "operation",
+      "operation": "aggregate_IPFS_retrieval",
+      "actor": "0x313a44C6da08F8C12C7f24d783253255d9487A47",
+      "start_ns": 1379529565700500,
+      "end_ns": 1379529581951600
+    },
+    {
+      "event": "operation",
+      "operation": "aggregate_CID_read",
+      "actor": "0xFF86977F85BE5C7Ce69Cc4365494aF2F49Ea3afA",
+      "start_ns": 1379529570653300,
+      "end_ns": 1379529587779700
+    },
+    {
+      "event": "operation",
+      "operation": "aggregate_report_extraction",
+      "actor": "0xeD3bedBD938161A8202B50ff1CCb0C1f9F398e25",
+      "start_ns": 1379529578464600,
+      "end_ns": 1379529598589300
+    },
+    {
+      "event": "operation",
+      "operation": "aggregate_IPFS_retrieval",
+      "actor": "0xFF86977F85BE5C7Ce69Cc4365494aF2F49Ea3afA",
+      "start_ns": 1379529587784800,
+      "end_ns": 1379529599179300
+    },
+    {
+      "event": "operation",
+      "operation": "aggregate_report_extraction",
+      "actor": "0x313a44C6da08F8C12C7f24d783253255d9487A47",
+      "start_ns": 1379529581961300,
+      "end_ns": 1379529601010400
+    },
+    {
+      "event": "operation",
+      "operation": "aggregate_CID_read",
+      "actor": "0x5d14955a05D33b04F4879A4a46BcaF55c64c28Ca",
+      "start_ns": 1379529583444100,
+      "end_ns": 1379529602212100
+    },
+    {
+      "event": "operation",
+      "operation": "aggregate_IPFS_retrieval",
+      "actor": "0x5d14955a05D33b04F4879A4a46BcaF55c64c28Ca",
+      "start_ns": 1379529602217300,
+      "end_ns": 1379529617419900
+    },
+    {
+      "event": "operation",
+      "operation": "aggregate_report_extraction",
+      "actor": "0xFF86977F85BE5C7Ce69Cc4365494aF2F49Ea3afA",
+      "start_ns": 1379529599192800,
+      "end_ns": 1379529627437200
+    },
+    {
+      "event": "operation",
+      "operation": "aggregate_report_extraction",
+      "actor": "0x5d14955a05D33b04F4879A4a46BcaF55c64c28Ca",
+      "start_ns": 1379529617429700,
+      "end_ns": 1379529641568100
+    },
+    {
+      "event": "operation",
+      "operation": "subscriber_decryption",
+      "actor": "0x6a8880B37Fc61aCeb4bcae588E1F7bd145fdd8d5",
+      "start_ns": 1379529504527600,
+      "end_ns": 1379529643435700
+    },
+    {
+      "event": "operation",
+      "operation": "subscriber_Algorithm1",
+      "actor": "0x6a8880B37Fc61aCeb4bcae588E1F7bd145fdd8d5",
+      "start_ns": 1379529645012000,
+      "end_ns": 1379529651172700
+    },
+    {
+      "event": "initial_quality_assessed",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": "0x6a8880B37Fc61aCeb4bcae588E1F7bd145fdd8d5",
+      "at": 1379529.651179
+    },
+    {
+      "event": "operation",
+      "operation": "subscriber_original_recovery",
+      "actor": "0x6a8880B37Fc61aCeb4bcae588E1F7bd145fdd8d5",
+      "start_ns": 1379529651183900,
+      "end_ns": 1379529652446100
+    },
+    {
+      "event": "data_recovered",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": "0x6a8880B37Fc61aCeb4bcae588E1F7bd145fdd8d5",
+      "at": 1379529.6524482
+    },
+    {
+      "event": "application_consumed",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": "0x6a8880B37Fc61aCeb4bcae588E1F7bd145fdd8d5",
+      "at": 1379529.652681
+    },
+    {
+      "event": "operation",
+      "operation": "subscriber_decryption",
+      "actor": "0x313a44C6da08F8C12C7f24d783253255d9487A47",
+      "start_ns": 1379529601018700,
+      "end_ns": 1379529764793300
+    },
+    {
+      "event": "operation",
+      "operation": "subscriber_Algorithm1",
+      "actor": "0x313a44C6da08F8C12C7f24d783253255d9487A47",
+      "start_ns": 1379529765436000,
+      "end_ns": 1379529771192400
+    },
+    {
+      "event": "initial_quality_assessed",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": "0x313a44C6da08F8C12C7f24d783253255d9487A47",
+      "at": 1379529.7711972
+    },
+    {
+      "event": "operation",
+      "operation": "subscriber_original_recovery",
+      "actor": "0x313a44C6da08F8C12C7f24d783253255d9487A47",
+      "start_ns": 1379529771201000,
+      "end_ns": 1379529772542900
+    },
+    {
+      "event": "data_recovered",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": "0x313a44C6da08F8C12C7f24d783253255d9487A47",
+      "at": 1379529.7725455
+    },
+    {
+      "event": "application_consumed",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": "0x313a44C6da08F8C12C7f24d783253255d9487A47",
+      "at": 1379529.7727889
+    },
+    {
+      "event": "operation",
+      "operation": "subscriber_decryption",
+      "actor": "0xeD3bedBD938161A8202B50ff1CCb0C1f9F398e25",
+      "start_ns": 1379529598598200,
+      "end_ns": 1379529779530300
+    },
+    {
+      "event": "operation",
+      "operation": "subscriber_Algorithm1",
+      "actor": "0xeD3bedBD938161A8202B50ff1CCb0C1f9F398e25",
+      "start_ns": 1379529780995500,
+      "end_ns": 1379529786436700
+    },
+    {
+      "event": "initial_quality_assessed",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": "0xeD3bedBD938161A8202B50ff1CCb0C1f9F398e25",
+      "at": 1379529.7864401
+    },
+    {
+      "event": "operation",
+      "operation": "subscriber_original_recovery",
+      "actor": "0xeD3bedBD938161A8202B50ff1CCb0C1f9F398e25",
+      "start_ns": 1379529786443100,
+      "end_ns": 1379529787605900
+    },
+    {
+      "event": "data_recovered",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": "0xeD3bedBD938161A8202B50ff1CCb0C1f9F398e25",
+      "at": 1379529.7876075
+    },
+    {
+      "event": "application_consumed",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": "0xeD3bedBD938161A8202B50ff1CCb0C1f9F398e25",
+      "at": 1379529.7877897
+    },
+    {
+      "event": "operation",
+      "operation": "subscriber_decryption",
+      "actor": "0xFF86977F85BE5C7Ce69Cc4365494aF2F49Ea3afA",
+      "start_ns": 1379529627445600,
+      "end_ns": 1379529797994700
+    },
+    {
+      "event": "operation",
+      "operation": "subscriber_Algorithm1",
+      "actor": "0xFF86977F85BE5C7Ce69Cc4365494aF2F49Ea3afA",
+      "start_ns": 1379529798204100,
+      "end_ns": 1379529803495700
+    },
+    {
+      "event": "initial_quality_assessed",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": "0xFF86977F85BE5C7Ce69Cc4365494aF2F49Ea3afA",
+      "at": 1379529.8034988
+    },
+    {
+      "event": "operation",
+      "operation": "subscriber_original_recovery",
+      "actor": "0xFF86977F85BE5C7Ce69Cc4365494aF2F49Ea3afA",
+      "start_ns": 1379529803501900,
+      "end_ns": 1379529804651600
+    },
+    {
+      "event": "data_recovered",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": "0xFF86977F85BE5C7Ce69Cc4365494aF2F49Ea3afA",
+      "at": 1379529.8046531
+    },
+    {
+      "event": "application_consumed",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": "0xFF86977F85BE5C7Ce69Cc4365494aF2F49Ea3afA",
+      "at": 1379529.8048276
+    },
+    {
+      "event": "operation",
+      "operation": "subscriber_decryption",
+      "actor": "0x5d14955a05D33b04F4879A4a46BcaF55c64c28Ca",
+      "start_ns": 1379529641576100,
+      "end_ns": 1379529809589500
+    },
+    {
+      "event": "operation",
+      "operation": "subscriber_Algorithm1",
+      "actor": "0x5d14955a05D33b04F4879A4a46BcaF55c64c28Ca",
+      "start_ns": 1379529809747800,
+      "end_ns": 1379529814978200
+    },
+    {
+      "event": "initial_quality_assessed",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": "0x5d14955a05D33b04F4879A4a46BcaF55c64c28Ca",
+      "at": 1379529.8149812
+    },
+    {
+      "event": "operation",
+      "operation": "subscriber_original_recovery",
+      "actor": "0x5d14955a05D33b04F4879A4a46BcaF55c64c28Ca",
+      "start_ns": 1379529814984000,
+      "end_ns": 1379529816141000
+    },
+    {
+      "event": "data_recovered",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": "0x5d14955a05D33b04F4879A4a46BcaF55c64c28Ca",
+      "at": 1379529.8161426
+    },
+    {
+      "event": "application_consumed",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": "0x5d14955a05D33b04F4879A4a46BcaF55c64c28Ca",
+      "at": 1379529.8162814
+    },
+    {
+      "event": "claim_submitted",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": "0x5d14955a05D33b04F4879A4a46BcaF55c64c28Ca",
+      "at": 1379534.7744749
+    },
+    {
+      "event": "independent_verification_dispatched",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": null,
+      "at": 1379534.7787849
+    },
+    {
+      "event": "independent_verification_started",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": null,
+      "at": 1379534.778788
+    },
+    {
+      "event": "independent_verification_completed",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": null,
+      "at": 1379552.7401169
+    },
+    {
+      "event": "ordinary_finalization",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": null,
+      "at": 1379553.2678103
+    },
+    {
+      "event": "finalized",
+      "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+      "epoch_index": 0,
+      "actor": null,
+      "at": 1379553.2678115
+    }
+  ],
+  "transactions": [
+    {
+      "operation": "registerSP",
+      "transaction": "e0be13651b654efe9d3f040afe3527b50edc423895378fbeaaf2bef96c102c3e",
+      "status": 1,
+      "gas_used": 47006,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "requestRegistrationNonce",
+      "transaction": "5fcc2b3c36806d4ad5d4bf16184349acba81f545793bb78bf999270d0435d9fb",
+      "status": 1,
+      "gas_used": 77170,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "registerSimulatedIdentity",
+      "transaction": "b4fd04542bc9798c31c2458c90d38c07887ab555ecbed8c0dd55e9a6412e35ab",
+      "status": 1,
+      "gas_used": 270315,
+      "calldata_bytes": 292,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "registerEnclaveEncryptionKey",
+      "transaction": "2cfa12cabf7b4034330276f1c79155a876d3baf554244ed7b86f9e50a9ec087b",
+      "status": 1,
+      "gas_used": 54453,
+      "calldata_bytes": 196,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "a8adec946e16de5f3fff77c06813dbcceeca0dd29c33ca82fd24d56af9226293",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "3c8e13c3745d79090e158c446091682161d55c09e4b9ad0078e554d9773304e9",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "605bb6c3e11a2d352de000cb30297eab93e0ebb3fdab527cc1aeee6fb3551676",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "6fe0be4e235e425097716ec044b330478e8680a7b4645970faff5b9df0bd8c7e",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "8a2a329aad788f1680e9cd79e628e6ce19cd27ce0173625a60e45f9b8f325063",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "b25d8349b154e3c491d9da3fd2e935ab41e4db6f9cad316824c88d0c6072c589",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "4e558e924bdb621c45842b3f59f3d0ad7e7f11f6f8285f3c39b8f8d6c21056ba",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "3b83c1bbd52989060952b76561c1e7d2b5c879eefd6ae0d3e5c3270e554dd1e1",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "716d08ebebf1e36bac9d3135c8c08ab39f88f1e22cc88ab9f6ef4f58e99a1b7f",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "56385d78b1dd832c83d17e16caea814e27054c765d541a2c173a66274bba9c6d",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "1f11cf774a7e42524325d5e2cabd0569ac94de4557a86287de28cdf5a23097ab",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "a41c9c9323de1490e4260137e4af3fe96d9da9dccf1f5f518fe1bbcf1fa397f5",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "d3f712377825913275655ee56c07a139c3dcdde402a66a2588468b5097c701cd",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "9efdd352a138ca90b9ab180e9ea48ba858878507ba0074be7185635785ae4245",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "022089753ee4e5b2af9fb6b918387255662bfeb00a96529dc72809a4745f25ab",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "28f4850cc55ac9beca1e0d315325d60d15f7732c797e6c847688cdc5d2b9caa6",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "57c71a69fe429b4ee960c23e5f83d7f90dcb947e2c4cda59e17b026e7e2a8e5c",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "1ae8bd58d505cf08fc9e29d3cb36772b0b71a27ea2de3f7961c5de4a71b1d0cb",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "097819ab87c6a9b5bf92663ca901624d7ea028239f8c69d20378e70d68a99e21",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "8ada85fa2775ced4c146150c31180d1327697505d0cb5c111bf34b69ff97e8a0",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "82f3819d1952180a28e9d40e7a6d2dfd23cba1694e33a9f60952ebecdd26c617",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "7de2eadd5e85adc954cc6762a8f982f189bdf44136febd3945406c8abe9bca8c",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "9f3547bfcca6067d112bf5c20a528a550f9fd443275bd9d30029fe8c082897f3",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "956e40ee2a9dadcca8c7ef794297991f5a968bce4a7ee3f858f54b16c0e9788d",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "216d08eeaa71a12055b9883dcc33d3aac6488e99b61ee22091453677b44325b0",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "6abd01db295bae0a60f48f6c3682c7c119cd0e6a471a9fd2faa1c95087caf97b",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "a288a95bfc984fa7e5c1ed93fe477f305786f64d1ea658c6d4ec77795c060fca",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "b414949b0181d42e6ef851c35d8e4ee4b4788d0ae15176a61f5bc54b1144e322",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "567fd3e353c23b0405217fbdf254aa4ac251ad19dbcaaa589bd76d919e0d1c42",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "c77b3601d8ca6c3860eaa10d1f7cbb142ca927402d8b8d3325043fa3748d8a45",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "0b4d63c9b23a7d0c540153e3388b837aee41bd7d2e79785db23daef1246d6dea",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "07ba419f94f75033bc9f09df3e6edb3419278029298b7587e1bce67d3699aa6f",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "34dcc6a626e89f08dc31dc6698f5998790b2243c249b6fe916cb4fac6e136d8d",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "20f115a7a7c95a921d9369a36e4a30a35425f3fa15b0a2101ef6bd7885a49554",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "register",
+      "transaction": "ad44d39d676bca2dfb5849e6cf00d83f469402a22dca713845df567ec3257bf4",
+      "status": 1,
+      "gas_used": 48231,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "task_creation",
+      "transaction": "5bf36e4e73b9fd1c6bbdb4c89aa883c45fb7f4000df3f5eeea88eae398d9263c",
+      "status": 1,
+      "gas_used": 6334477,
+      "calldata_bytes": 26372,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_subscription",
+      "transaction": "a0313da4c701a48b44ed2e1e073e7d4a245852c6ef850f4b72ff921b380e8501",
+      "status": 1,
+      "gas_used": 600194,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_subscription",
+      "transaction": "ffbb62c0de5554cf1664e5a972d22346f5250550e16572457da2e49dbe213f1c",
+      "status": 1,
+      "gas_used": 563867,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_subscription",
+      "transaction": "7fce82da2c4f0d77fa40ce570a46946db0132990c931483365813811612ee6f2",
+      "status": 1,
+      "gas_used": 563879,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_subscription",
+      "transaction": "2163806bf0284ab5a3f14e2ff4fab4a728d231af11ad218257c30ae6c632f95b",
+      "status": 1,
+      "gas_used": 563879,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_subscription",
+      "transaction": "5e47cc639a05bfa4b0e91e980ee7e6fd5477cc80843a5a6beaed45314be0b6b6",
+      "status": 1,
+      "gas_used": 563867,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "799ca52d605f565ee85506c9f1d1032509e34027a988ddafea5d96cea4aab88f",
+      "status": 1,
+      "gas_used": 487853,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "9866d8ec35a156bad66cec80936f4cc48e93b0be458e69a441c5257f88aa1b7f",
+      "status": 1,
+      "gas_used": 470729,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "5710ea02c6cf1ee182e2adc605bfa12e993fef25870b7df9d2038d504d1c240f",
+      "status": 1,
+      "gas_used": 470765,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "d8a5019f0faed9fc9dc4e392747101a9b5d937cca9c1b7bb3bd21227ad5134d3",
+      "status": 1,
+      "gas_used": 470741,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "cfb5e1be5613863937146954740b60f7c1f769669b46d81d32250b5c1538d057",
+      "status": 1,
+      "gas_used": 470777,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "c76d6feebd661d90e0458a86eb67fe56f54360b616f9aab3218cadcdcc8bd0f5",
+      "status": 1,
+      "gas_used": 470765,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "b436c561af4f9216035fcf865353d5aad7ff1a7a29196f2eed90428112f352f6",
+      "status": 1,
+      "gas_used": 470753,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "ed6596e9b13197c32c08adea8ecb915ab2919d4223de1958e3722151d96e74de",
+      "status": 1,
+      "gas_used": 470777,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "66ff024ac945728379dbe538184ff11fa8d093685df1d82d8556f786eecad366",
+      "status": 1,
+      "gas_used": 470753,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "f341c92b76475ffc92a5d54f75edbfa07426d15bb0f82a5b02d2dd7652767c16",
+      "status": 1,
+      "gas_used": 470777,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "be8983d88e0f8dc20e111faaa4abd9753d537abc00012f454b336e8a16ae70d3",
+      "status": 1,
+      "gas_used": 470753,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "2b787e2e7655961b5c021e1f97ef3a72fbed1518c9ec712933d4140f03dcad8c",
+      "status": 1,
+      "gas_used": 470765,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "b6345ec800a7847ee96afd49b4c025cd1c69d1f90d3dd28871f49c1a0e36a314",
+      "status": 1,
+      "gas_used": 470741,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "2fa827f899b978c95fe4373df66f1d422962e3db59f3b0fc1cfc8d355a2868d0",
+      "status": 1,
+      "gas_used": 470753,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "8079626e6da17ccfae300b3243857e7a22c7ba42c948d3a055517ad60f4e5a0d",
+      "status": 1,
+      "gas_used": 470753,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "296f949363a45040bfb64f71f664db7b566fe3d7fadb6ee5188350c6d97ca657",
+      "status": 1,
+      "gas_used": 470777,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "7bf78c615e664ae717e6318130ccd3fa3206923f685352d626ab0f26b66ab49a",
+      "status": 1,
+      "gas_used": 470777,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "5dcc2cdb35986b1121b4e1eca1be73e6e75743fb5e5b4055a55e8569de07a451",
+      "status": 1,
+      "gas_used": 470741,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "fb6364153c5d64406a91b933a727d908f9805c90587808003bce1a4f5624166b",
+      "status": 1,
+      "gas_used": 470765,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "6e7737e4f87c8a32bd0b7b144d5560b4501c54468529afcbf188c75c14538235",
+      "status": 1,
+      "gas_used": 470741,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "6f789698a5c64dd9500ce6fc15ccb57fce74c458b4d57b8eae3787c3b42021f9",
+      "status": 1,
+      "gas_used": 470765,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "e286d045e1d805dbc9513d1ffe3965f599ede1fc0f0732904d50f18eced8c91a",
+      "status": 1,
+      "gas_used": 470765,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "cbba78810ae2cef0eea912244168d5fda2bc5cdc4b4a5a2513de2e61295f0f4f",
+      "status": 1,
+      "gas_used": 470765,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "1fb38c69e06905621c873ee96ebb8bc71dc8a04ba032645a0a55c6d86ccaf01b",
+      "status": 1,
+      "gas_used": 470765,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "45e2d0b81f568f32c7c7c529f52b21d231a59c9bd2340ec3209fe9e7e54bb6fe",
+      "status": 1,
+      "gas_used": 470777,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "228366a78cb0bad770cf7eb163b8d54032917b65120c62c2b3456e0de93bc44f",
+      "status": 1,
+      "gas_used": 470777,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "6acb13739de637432ae589780e3f99fcd20ca27f87c477bb30fdde7672f85463",
+      "status": 1,
+      "gas_used": 470765,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "7dc327b7483024a94b06a2aa9ffab6b56b9e085a9e7b4b49d72a8eaa92787d7f",
+      "status": 1,
+      "gas_used": 470765,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "58ba79f759445995cef471005f37d5c796a5df444e8d3024aad94c9884d6428f",
+      "status": 1,
+      "gas_used": 470777,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "funded_reservation",
+      "transaction": "f225855a7463aeb382cac5eebf647b3cef0fe3e40c46f01de07a6003c8172943",
+      "status": 1,
+      "gas_used": 470753,
+      "calldata_bytes": 484,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "selectPublishers",
+      "transaction": "3286e6c230964abaf139c387e817dc5689c9f4a0cf72ad4fa49be3aedcca91fd",
+      "status": 1,
+      "gas_used": 217964,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "registerEnclaveDH",
+      "transaction": "90cf67fc4da3fe7a424a0d0348ecea24d17ad32ea7e2ca0cfc83e1fab64bd8a9",
+      "status": 1,
+      "gas_used": 365633,
+      "calldata_bytes": 612,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "commitGroupInformation",
+      "transaction": "da0c7b8522b55461e776e4cfae8ca8ebd9c2ed1ca2ecbe2fd6a8b14565e4d275",
+      "status": 1,
+      "gas_used": 1064666,
+      "calldata_bytes": 1188,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "activateSetup",
+      "transaction": "50d7dfa8baf2447c024b4ecd58c27bc54cfcbb51b6ce0d22bf2712b534a9bae2",
+      "status": 1,
+      "gas_used": 40537,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "evidence_commit",
+      "transaction": "0a923ee3630221d1dc620ac1119b89b058c8923859e2f1807a8f2b94e421162e",
+      "status": 1,
+      "gas_used": 4814070,
+      "calldata_bytes": 9764,
+      "gas_allowance": 5364909,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "initial_claim",
+      "transaction": "96c13e4b25f68bfb712b863da84ec734bf31beb46a553262e36ced3e3569614a",
+      "status": 1,
+      "gas_used": 857482,
+      "calldata_bytes": 14724,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "ordinary_finalization",
+      "transaction": "179836df906695e8d81c14169eb756f85be72ad474dbf7cb0e49f03976437149",
+      "status": 1,
+      "gas_used": 1005309,
+      "calldata_bytes": 36,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "payment",
+      "transaction": "f166a34b9b09b8800431a2b653d81a7e25d2628108fd01151303cf362e030bdb",
+      "status": 1,
+      "gas_used": 2236308,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "a48309e7beac5f99a465b139fa485c42fb74414577f40046148bd44b8bf059a1",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "3195f158f51ae786a40d591e9a3b38678f400b22ceb835ec0c950299eb3f151f",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "d8ee623850a51d893dbfd3ca3666e353e65b0f776abef8d3d2e51d7bc007841c",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "67bcfea385d7d06caeccfd371698f4d8c3dd4f109095c943be454c21e2f89e2b",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "97e2b492e5d22f952c50a7c2ecec8124cdd6c56e3cf2829e5212919674d15dc4",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "5c94b49aa82e30b4e851e9a7f7584bd393eb110deb0b0db692585f49a7cfd3dc",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "5ca66f20df00c611df4c036b7636a81034030e4345ba9d5c70411e524a558adb",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "3307977eaacd9a2fff2d0d3ba550b2e40ec25d0c008f281f4f4bc94cde4411bc",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "9f0553d869a59dce8396476ec92175721280dc803018a9a067b8cebf32e4f1bc",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "6a10e033b7bc424991276f507eb5c8f85f424dd325390a8cbccb08b3b414a161",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "0a0ebacea7d5eb92247d00a9f986b24ea2301a3dca3a2eb441d2f973ecacec92",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "4b945a1f0eafd881b4e238134c1f3efa94214ca4caa196bc97f3a8af8cb2d486",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "0751d2823de6df371e55ff1b13085a499bf2d3576424f2318f8cb89950e43a39",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "4139eaafde35688e6984f90154aa3c4d0e89deb1aa637937e89599e13ee85db5",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "839c2ca4a0229cd8dce06bb161ac30fe0ecbc31cd0176558f0e72f17f786b970",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "fb8529d716d6e9d6c807271b138a6d04c9175e4695a9b79f24326d50c3a1e92a",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "b75a5693421519111650d9776ec651fd04061ba34abac9b4a9abcb0c8971ee36",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "511bd7f275bce7f14703cd574454fd6f3dca60b277502ce4183a81138756448c",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "14896293ac1c68a47d76d402ac499496585b82f3edcb816eb3359632965b91a5",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "f4fbdc869558035ca906bd78c07476c26196e9033e1e7fbbd02b17a9d4fd477a",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "2fe08fbbec85a63e94f8a7ea8d37763525cba0f820f7ea53e1644e39dd61cf44",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "1b80030f571ec0fb2fee411c5a87ded924b4bf9601b01857ed4663ac046e5054",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "c37d72261ddef9bd57757c06928788400939c8b19955d3af6be5c6fdd3a4762a",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "843bdcfb4dec57c268c045eb922360bdbad47868e92f5e2c3cfcc41260e2890f",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "395b954496e54f62885c543041646c6639d41c320679a5b4f18a2df1fe82ddc2",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "4fad47c7a74fd708902c9eabf2c4a8c559c0d2b2ed1b48b73f5b16c7c7b812f7",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "b041d5df8e983dd4302df7a1d355662e2a1853ec882640606b6869f430d6a529",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "927914d121aa0f35b4303695fa7f0d24593f573d6ee98f8eced7590be33cbbbd",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "e70658cec3fbc612f09fb36cfe2adfd0d7ba416f2e81408a7d10fa88bd23a0e1",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "c12f44f940be3901f66f167aebf5f32584d5608c8c5b235257f80b532f92ffb2",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "91c0da1725db7155f629f596d5514ad39e9a7d686904ddcfcf2fb7a1f2c2e1b2",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "a2f3c039c56559a993bccb52eec681186167eeb5bed8f42733294b4699e514fc",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "ee9a2b6c397704b8d21feac1005c99581a558279cd4f84d0bfc8ca4e6f86afd7",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "311e9a99fb8b94da5e4c72319d81caacff6bf97ab0c186b37f75531245298396",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "826a6229a41f4ed1a5d9dead44af43a93d3958d8df74329429943d97c3fb34d1",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    },
+    {
+      "operation": "withdraw",
+      "transaction": "1d4bb4cf34172f93bc78cb61cfe14385f9d4940b00cb4fe2a1b26f1bcff13b40",
+      "status": 1,
+      "gas_used": 32389,
+      "calldata_bytes": 4,
+      "gas_allowance": 16777216,
+      "block_gas_limit": 30000000
+    }
+  ],
+  "storage": "IPFSStorage",
+  "logical_deadline_advances": [
+    9985,
+    3600,
+    86273,
+    997,
+    1000,
+    971
+  ],
+  "epoch_outputs": [
+    {
+      "epoch_index": 0,
+      "original_compact": "0000001e000000000000000000000000000000000000000000000000000000000000671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710671067106710",
+      "authoritative_compact": "",
+      "digest": "0bdcb90f1e4cfa7c2030fab182d16ceadc6d3a57452228817db4fe2571572c5e",
+      "signed_acceptance": [
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      ],
+      "signed_scores": [
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ],
+        [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ]
+      ],
+      "signed_flags": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "setup_event_processing": [],
+  "setup_checks": [
+    {
+      "attempt": 1,
+      "status": "MATCH",
+      "source": "routine",
+      "failures": []
+    }
+  ],
+  "setup_fault": null,
+  "initial_subscribers": [
+    "0x5d14955a05D33b04F4879A4a46BcaF55c64c28Ca",
+    "0x6a8880B37Fc61aCeb4bcae588E1F7bd145fdd8d5",
+    "0x313a44C6da08F8C12C7f24d783253255d9487A47",
+    "0xeD3bedBD938161A8202B50ff1CCb0C1f9F398e25",
+    "0xFF86977F85BE5C7Ce69Cc4365494aF2F49Ea3afA"
+  ],
+  "deployments": [
+    {
+      "contract": "SP1Verifier",
+      "address": "0x2a91d26B998d92Ec9F911b4d0D3bbf503D2a271d",
+      "transaction": "1ce857a4cb03dc0949b83f369a89fd7ef088f7eeb6f87b447c777f1de8500175",
+      "gas_used": 1508005,
+      "creation_bytes": 6756,
+      "constructor_abi_bytes": 0,
+      "initcode_bytes": 6756,
+      "deployment_calldata_bytes": 6756,
+      "runtime_bytes": 6728,
+      "remaining_runtime_bytes": 17848,
+      "original_verifier": true
+    },
+    {
+      "contract": "NitroEnclaveVerifier",
+      "address": "0xE6c22aa3d787Ee110d7BF2fE81cfbCdd013BDEBb",
+      "transaction": "b75e8bc3cc2761afdc5b2d9789e650e28543399d6ecce4722c7c3460bdbd4875",
+      "gas_used": 2895267,
+      "creation_bytes": 13431,
+      "constructor_abi_bytes": 128,
+      "initcode_bytes": 13559,
+      "deployment_calldata_bytes": 13559,
+      "runtime_bytes": 12886,
+      "remaining_runtime_bytes": 11690,
+      "original_verifier": true
+    },
+    {
+      "contract": "BRSC",
+      "address": "0xE3EA866d7B17e7c6A025815CC92EAc01ce65cc68",
+      "transaction": "11a75da1c6403abc6ce62c405978b3469789ce1a392ceb487b0d0edf00c106fd",
+      "gas_used": 4691023,
+      "creation_bytes": 21601,
+      "constructor_abi_bytes": 32,
+      "initcode_bytes": 21633,
+      "deployment_calldata_bytes": 21633,
+      "runtime_bytes": 21439,
+      "remaining_runtime_bytes": 3137,
+      "original_verifier": false
+    }
+  ],
+  "broker": "0xE3EA866d7B17e7c6A025815CC92EAc01ce65cc68",
+  "financial_terms": {
+    "NH": 34,
+    "CPS": 10000,
+    "FV": 50000,
+    "SF": 30000,
+    "CKG_FKV_FC_IC": 2520,
+    "alpha": 2
+  },
+  "task": "0xB58d5e3b974604089E92c47C6Ab11923fb4DE27e",
+  "task_runtime_bytes": 24542,
+  "subscribers": [
+    "0x5d14955a05D33b04F4879A4a46BcaF55c64c28Ca",
+    "0x6a8880B37Fc61aCeb4bcae588E1F7bd145fdd8d5",
+    "0x313a44C6da08F8C12C7f24d783253255d9487A47",
+    "0xeD3bedBD938161A8202B50ff1CCb0C1f9F398e25",
+    "0xFF86977F85BE5C7Ce69Cc4365494aF2F49Ea3afA"
+  ],
+  "selected_publishers": [
+    "0x67281926E18C7addeAA7FDa44c25205136995432",
+    "0x68ce29f2Fa8a90b5B712d272AC39007cF59600b4",
+    "0xE76F82AB118AF46988E90C84284f183b757535D5",
+    "0x219E8188F38Fcc29dDE1ed02af366ec0d67CaEa7",
+    "0xBe4e8C51B63c01a03F9517fAA9626760a67af09F",
+    "0xa5B21DAd8482c276C7Ad6057d2BA391A2447C1cB",
+    "0x823253b5CB746832164e81c201b82dEB543411fd",
+    "0x96B31eafBE500F14F8c97b77d672b906BE5b21b2",
+    "0x1E237810aF9d44579C6BdA26FdA3663D819545f4",
+    "0xe890EB60bC5C251773fb2a7D6CeB970cE9dEAF0C",
+    "0x3C6EFae4A744A6c6F22D49615298031AA106d8c6",
+    "0x025626D9516e835362EB08Ee7Deec4EFdC7B8F35",
+    "0xc6eb5cAdA5A79Ef1b610964baBb0Da4DEDbf186A",
+    "0x8f6300cfaF598d9a7e2C9637b49109b2bf4169e6",
+    "0x02DC46174db06dcAd1977940d712c20f9aD25935",
+    "0x0D0F3Ac3e069a32817F382EaA34ecfAc8fACcD81",
+    "0xb45C90183cE7ccff8b410802B1c86f6AB484ca23",
+    "0x551463254e976fFaB501EFdb418eb8EF322891cb",
+    "0x58ae571dA38d44fd056833D3C88ABFFC934b03b1",
+    "0x01e625795409d887a0bC9506C6C39cd1c4ffe7B3",
+    "0x5dab49c84d00b622d7F5A213d3149b3b61F11C29",
+    "0x899F902a2a2A8fcD7ab4F5Ff3a70E8720e97aff7",
+    "0xFc3578FA491Cf41A66cAA3ad38E6876149d03072",
+    "0xa384FBb303cA11bB1dd59edDf56Ba3Ad95A55880",
+    "0x4cD769eAe31f1Ef92a9bF6E10D9f44bae5C1E2A7",
+    "0xbfa245d3c8b1f3A4340F835cba23e1bD4Ffc0a16",
+    "0x900988Cede28b33CEb0e8d8CE9788C85179513Aa",
+    "0x098E542ea8434FCF9a827A03a441BB61D26E244e",
+    "0xfBfFb3bfBBb5aaC7ACB19346928A93230f20A2B5",
+    "0x90724c536b02A2f4b5a76b086045F0865Ef9FfEC"
+  ],
+  "reserved_publishers": [
+    "0x67281926E18C7addeAA7FDa44c25205136995432",
+    "0x68ce29f2Fa8a90b5B712d272AC39007cF59600b4",
+    "0xE76F82AB118AF46988E90C84284f183b757535D5",
+    "0x219E8188F38Fcc29dDE1ed02af366ec0d67CaEa7",
+    "0xBe4e8C51B63c01a03F9517fAA9626760a67af09F",
+    "0xa5B21DAd8482c276C7Ad6057d2BA391A2447C1cB",
+    "0x823253b5CB746832164e81c201b82dEB543411fd",
+    "0x96B31eafBE500F14F8c97b77d672b906BE5b21b2",
+    "0x1E237810aF9d44579C6BdA26FdA3663D819545f4",
+    "0xe890EB60bC5C251773fb2a7D6CeB970cE9dEAF0C",
+    "0x3C6EFae4A744A6c6F22D49615298031AA106d8c6",
+    "0x025626D9516e835362EB08Ee7Deec4EFdC7B8F35",
+    "0xc6eb5cAdA5A79Ef1b610964baBb0Da4DEDbf186A",
+    "0x8f6300cfaF598d9a7e2C9637b49109b2bf4169e6",
+    "0x02DC46174db06dcAd1977940d712c20f9aD25935",
+    "0x0D0F3Ac3e069a32817F382EaA34ecfAc8fACcD81",
+    "0xb45C90183cE7ccff8b410802B1c86f6AB484ca23",
+    "0x551463254e976fFaB501EFdb418eb8EF322891cb",
+    "0x58ae571dA38d44fd056833D3C88ABFFC934b03b1",
+    "0x01e625795409d887a0bC9506C6C39cd1c4ffe7B3",
+    "0x5dab49c84d00b622d7F5A213d3149b3b61F11C29",
+    "0x899F902a2a2A8fcD7ab4F5Ff3a70E8720e97aff7",
+    "0xFc3578FA491Cf41A66cAA3ad38E6876149d03072",
+    "0xa384FBb303cA11bB1dd59edDf56Ba3Ad95A55880",
+    "0x4cD769eAe31f1Ef92a9bF6E10D9f44bae5C1E2A7",
+    "0xbfa245d3c8b1f3A4340F835cba23e1bD4Ffc0a16",
+    "0x900988Cede28b33CEb0e8d8CE9788C85179513Aa",
+    "0x098E542ea8434FCF9a827A03a441BB61D26E244e",
+    "0xfBfFb3bfBBb5aaC7ACB19346928A93230f20A2B5",
+    "0x90724c536b02A2f4b5a76b086045F0865Ef9FfEC"
+  ],
+  "service_provider": "0xFF57bA130062337aD26bF01211d35D97fdEB7408",
+  "epochs": [
+    [
+      1,
+      1798902565,
+      1798903565,
+      1798904565,
+      1000,
+      5,
+      10,
+      0,
+      1,
+      5000,
+      6666
+    ]
+  ],
+  "active_subscriber_count": 5,
+  "actual_consumptions": 5,
+  "mandatory_verifications": 1,
+  "actual_enclave_Algorithm1_runs": 1,
+  "adjudications": 0,
+  "payouts": {
+    "0x5d14955a05D33b04F4879A4a46BcaF55c64c28Ca": 236480,
+    "0x6a8880B37Fc61aCeb4bcae588E1F7bd145fdd8d5": 236480,
+    "0x313a44C6da08F8C12C7f24d783253255d9487A47": 236480,
+    "0xeD3bedBD938161A8202B50ff1CCb0C1f9F398e25": 236480,
+    "0xFF86977F85BE5C7Ce69Cc4365494aF2F49Ea3afA": 236480,
+    "0x67281926E18C7addeAA7FDa44c25205136995432": 2593240,
+    "0x68ce29f2Fa8a90b5B712d272AC39007cF59600b4": 2593240,
+    "0xE76F82AB118AF46988E90C84284f183b757535D5": 2593240,
+    "0x219E8188F38Fcc29dDE1ed02af366ec0d67CaEa7": 2593240,
+    "0xBe4e8C51B63c01a03F9517fAA9626760a67af09F": 2593240,
+    "0xa5B21DAd8482c276C7Ad6057d2BA391A2447C1cB": 2593240,
+    "0x823253b5CB746832164e81c201b82dEB543411fd": 2593240,
+    "0x96B31eafBE500F14F8c97b77d672b906BE5b21b2": 2593240,
+    "0x1E237810aF9d44579C6BdA26FdA3663D819545f4": 2593240,
+    "0xe890EB60bC5C251773fb2a7D6CeB970cE9dEAF0C": 2593240,
+    "0x3C6EFae4A744A6c6F22D49615298031AA106d8c6": 2593240,
+    "0x025626D9516e835362EB08Ee7Deec4EFdC7B8F35": 2593240,
+    "0xc6eb5cAdA5A79Ef1b610964baBb0Da4DEDbf186A": 2593240,
+    "0x8f6300cfaF598d9a7e2C9637b49109b2bf4169e6": 2593240,
+    "0x02DC46174db06dcAd1977940d712c20f9aD25935": 2593240,
+    "0x0D0F3Ac3e069a32817F382EaA34ecfAc8fACcD81": 2593240,
+    "0xb45C90183cE7ccff8b410802B1c86f6AB484ca23": 2593240,
+    "0x551463254e976fFaB501EFdb418eb8EF322891cb": 2593240,
+    "0x58ae571dA38d44fd056833D3C88ABFFC934b03b1": 2593240,
+    "0x01e625795409d887a0bC9506C6C39cd1c4ffe7B3": 2593240,
+    "0x5dab49c84d00b622d7F5A213d3149b3b61F11C29": 2593240,
+    "0x899F902a2a2A8fcD7ab4F5Ff3a70E8720e97aff7": 2593240,
+    "0xFc3578FA491Cf41A66cAA3ad38E6876149d03072": 2593240,
+    "0xa384FBb303cA11bB1dd59edDf56Ba3Ad95A55880": 2593240,
+    "0x4cD769eAe31f1Ef92a9bF6E10D9f44bae5C1E2A7": 2593240,
+    "0xbfa245d3c8b1f3A4340F835cba23e1bD4Ffc0a16": 2593240,
+    "0x900988Cede28b33CEb0e8d8CE9788C85179513Aa": 2593240,
+    "0x098E542ea8434FCF9a827A03a441BB61D26E244e": 2593240,
+    "0xfBfFb3bfBBb5aaC7ACB19346928A93230f20A2B5": 2593240,
+    "0x90724c536b02A2f4b5a76b086045F0865Ef9FfEC": 2593240,
+    "0xFF57bA130062337aD26bF01211d35D97fdEB7408": 150000
+  },
+  "conservation_error_wei": 0,
+  "reputation": {
+    "0x5d14955a05D33b04F4879A4a46BcaF55c64c28Ca": 5200,
+    "0x6a8880B37Fc61aCeb4bcae588E1F7bd145fdd8d5": 5200,
+    "0x313a44C6da08F8C12C7f24d783253255d9487A47": 5200,
+    "0xeD3bedBD938161A8202B50ff1CCb0C1f9F398e25": 5200,
+    "0xFF86977F85BE5C7Ce69Cc4365494aF2F49Ea3afA": 5200,
+    "0x67281926E18C7addeAA7FDa44c25205136995432": 5200,
+    "0x68ce29f2Fa8a90b5B712d272AC39007cF59600b4": 5200,
+    "0xE76F82AB118AF46988E90C84284f183b757535D5": 5200,
+    "0x219E8188F38Fcc29dDE1ed02af366ec0d67CaEa7": 5200,
+    "0xBe4e8C51B63c01a03F9517fAA9626760a67af09F": 5200,
+    "0xa5B21DAd8482c276C7Ad6057d2BA391A2447C1cB": 5200,
+    "0x823253b5CB746832164e81c201b82dEB543411fd": 5200,
+    "0x96B31eafBE500F14F8c97b77d672b906BE5b21b2": 5200,
+    "0x1E237810aF9d44579C6BdA26FdA3663D819545f4": 5200,
+    "0xe890EB60bC5C251773fb2a7D6CeB970cE9dEAF0C": 5200,
+    "0x3C6EFae4A744A6c6F22D49615298031AA106d8c6": 5200,
+    "0x025626D9516e835362EB08Ee7Deec4EFdC7B8F35": 5200,
+    "0xc6eb5cAdA5A79Ef1b610964baBb0Da4DEDbf186A": 5200,
+    "0x8f6300cfaF598d9a7e2C9637b49109b2bf4169e6": 5200,
+    "0x02DC46174db06dcAd1977940d712c20f9aD25935": 5200,
+    "0x0D0F3Ac3e069a32817F382EaA34ecfAc8fACcD81": 5200,
+    "0xb45C90183cE7ccff8b410802B1c86f6AB484ca23": 5200,
+    "0x551463254e976fFaB501EFdb418eb8EF322891cb": 5200,
+    "0x58ae571dA38d44fd056833D3C88ABFFC934b03b1": 5200,
+    "0x01e625795409d887a0bC9506C6C39cd1c4ffe7B3": 5200,
+    "0x5dab49c84d00b622d7F5A213d3149b3b61F11C29": 5200,
+    "0x899F902a2a2A8fcD7ab4F5Ff3a70E8720e97aff7": 5200,
+    "0xFc3578FA491Cf41A66cAA3ad38E6876149d03072": 5200,
+    "0xa384FBb303cA11bB1dd59edDf56Ba3Ad95A55880": 5200,
+    "0x4cD769eAe31f1Ef92a9bF6E10D9f44bae5C1E2A7": 5200,
+    "0xbfa245d3c8b1f3A4340F835cba23e1bD4Ffc0a16": 5200,
+    "0x900988Cede28b33CEb0e8d8CE9788C85179513Aa": 5200,
+    "0x098E542ea8434FCF9a827A03a441BB61D26E244e": 5200,
+    "0xfBfFb3bfBBb5aaC7ACB19346928A93230f20A2B5": 5200,
+    "0x90724c536b02A2f4b5a76b086045F0865Ef9FfEC": 5200
+  },
+  "ipfs_operations": [
+    {
+      "operation": "block/put",
+      "started_at": 1379334.6343763,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 84,
+      "integrity_verified": true,
+      "seconds": 0.07529899990186095
+    },
+    {
+      "operation": "pin/add",
+      "started_at": 1379334.7100628,
+      "content_bytes": null,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 73,
+      "seconds": 0.029019400011748075
+    },
+    {
+      "operation": "pin/ls",
+      "started_at": 1379334.7391195,
+      "content_bytes": null,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 104,
+      "pin_confirmed": true,
+      "seconds": 0.028337200172245502
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379335.0080476,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.012632600031793118
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379346.7124317,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.016069900011643767
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379351.0943912,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.012407900067046285
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379358.5387372,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.023821100126951933
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379366.0161712,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.0356324000749737
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379373.4927428,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.012745999963954091
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379380.9394945,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.0039007000159472227
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379385.6303613,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.015344900079071522
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379390.4259173,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.015227100113406777
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379395.297326,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.0040731001645326614
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379400.021667,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.014931800076738
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379404.7004851,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.0040235999040305614
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379409.3500943,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.004705999977886677
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379414.0336101,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.0204282000195235
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379418.8085532,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.01024520001374185
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379423.5543369,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.014856800204142928
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379428.5763464,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.004722200101241469
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379433.4077897,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.01975590013898909
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379438.1759515,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.015261100139468908
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379442.9418472,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.016905999975278974
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379447.7040842,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.01799659989774227
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379452.3793313,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.01509470003657043
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379457.0908238,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.012898299843072891
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379461.9113886,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.014211500063538551
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379466.59588,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.025862400187179446
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379471.2780978,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.015402100048959255
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379476.0099701,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.016081999987363815
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379480.8258471,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.0038777999579906464
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379485.5452132,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.011701000155881047
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379490.2572811,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.0038723000325262547
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379494.9461422,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.014237200142815709
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379499.6754388,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.018349300138652325
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379504.3743759,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.005880499957129359
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379509.1518021,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.00803159992210567
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379513.8789672,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.011240700026974082
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379518.5529848,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.005661000031977892
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379523.2479575,
+      "content_bytes": 110816,
+      "cid": "bafkreiaeuier625kcqowdd63f5rijk22g5lwywmy26jamxcxlg2zonb5ey",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 110816,
+      "integrity_verified": true,
+      "seconds": 0.0196579999756068
+    },
+    {
+      "operation": "block/put",
+      "started_at": 1379524.6506199,
+      "content_bytes": 77888,
+      "cid": "bafkreihnaj2czh44j5tgdokclui3ksxm4tudo7vxo3kh66npa3wacd5xge",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 83,
+      "integrity_verified": true,
+      "seconds": 0.017675000010058284
+    },
+    {
+      "operation": "pin/add",
+      "started_at": 1379524.6686184,
+      "content_bytes": null,
+      "cid": "bafkreihnaj2czh44j5tgdokclui3ksxm4tudo7vxo3kh66npa3wacd5xge",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 73,
+      "seconds": 0.011861899867653847
+    },
+    {
+      "operation": "pin/ls",
+      "started_at": 1379524.6805233,
+      "content_bytes": null,
+      "cid": "bafkreihnaj2czh44j5tgdokclui3ksxm4tudo7vxo3kh66npa3wacd5xge",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 104,
+      "pin_confirmed": true,
+      "seconds": 0.014760499820113182
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379529.4799431,
+      "content_bytes": 77888,
+      "cid": "bafkreihnaj2czh44j5tgdokclui3ksxm4tudo7vxo3kh66npa3wacd5xge",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 77888,
+      "integrity_verified": true,
+      "seconds": 0.004607700044289231
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379529.5668365,
+      "content_bytes": 77888,
+      "cid": "bafkreihnaj2czh44j5tgdokclui3ksxm4tudo7vxo3kh66npa3wacd5xge",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 77888,
+      "integrity_verified": true,
+      "seconds": 0.010410499991849065
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379529.5657602,
+      "content_bytes": 77888,
+      "cid": "bafkreihnaj2czh44j5tgdokclui3ksxm4tudo7vxo3kh66npa3wacd5xge",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 77888,
+      "integrity_verified": true,
+      "seconds": 0.014183300081640482
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379529.5878375,
+      "content_bytes": 77888,
+      "cid": "bafkreihnaj2czh44j5tgdokclui3ksxm4tudo7vxo3kh66npa3wacd5xge",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 77888,
+      "integrity_verified": true,
+      "seconds": 0.010012499988079071
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379529.6022673,
+      "content_bytes": 77888,
+      "cid": "bafkreihnaj2czh44j5tgdokclui3ksxm4tudo7vxo3kh66npa3wacd5xge",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 77888,
+      "integrity_verified": true,
+      "seconds": 0.012851099949330091
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1379544.4296511,
+      "content_bytes": 77888,
+      "cid": "bafkreihnaj2czh44j5tgdokclui3ksxm4tudo7vxo3kh66npa3wacd5xge",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 77888,
+      "integrity_verified": true,
+      "seconds": 0.009402200113981962
+    }
+  ]
+}

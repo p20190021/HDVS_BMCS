@@ -1,0 +1,219 @@
+   Compiling rustls v0.23.35
+   Compiling sp1-recursion-core v5.2.3
+   Compiling pasta_curves v0.5.1
+   Compiling p3-keccak-air v0.2.3-succinct
+   Compiling aws-smithy-observability v0.1.4
+   Compiling blake2 v0.10.6
+   Compiling num_cpus v1.17.0
+   Compiling rustc-demangle v0.1.26
+   Compiling tokio-rustls v0.26.4
+   Compiling iri-string v0.7.9
+   Compiling hyper-rustls v0.27.7
+   Compiling web-time v1.1.0
+   Compiling size v0.4.1
+   Compiling aws-smithy-http-client v1.1.4
+   Compiling sp1-core-machine v5.2.3
+   Compiling tower-http v0.6.7
+   Compiling aws-smithy-runtime v1.9.4
+   Compiling backtrace v0.3.76
+   Compiling zkhash v0.2.0
+   Compiling hyper-tls v0.6.0
+   Compiling aws-types v1.3.10
+   Compiling aws-sigv4 v1.3.6
+   Compiling alloy-consensus-any v1.1.2
+   Compiling alloy-network-primitives v1.1.2
+   Compiling alloy-json-rpc v1.1.2
+   Compiling p3-bn254-fr v0.2.3-succinct
+   Compiling itertools v0.14.0
+   Compiling foldhash v0.1.5
+   Compiling futures-utils-wasm v0.1.0
+   Compiling uuid v1.19.0
+   Compiling aws-runtime v1.5.16
+   Compiling hashbrown v0.15.5
+   Compiling alloy-rpc-types-eth v1.1.2
+   Compiling reqwest v0.12.24
+   Compiling aws-smithy-json v0.61.7
+   Compiling thiserror v2.0.17
+   Compiling parking_lot_core v0.9.12
+   Compiling scopeguard v1.2.0
+   Compiling regex-lite v0.1.8
+   Compiling powerfmt v0.2.0
+   Compiling deranged v0.5.5
+   Compiling lock_api v0.4.14
+   Compiling sp1-recursion-compiler v5.2.3
+   Compiling sp1-recursion-gnark-ffi v5.2.3
+   Compiling crossbeam-channel v0.5.15
+   Compiling pin-project-internal v1.1.10
+   Compiling rustc-hex v2.1.0
+   Compiling mime v0.3.17
+   Compiling option-ext v0.2.0
+   Compiling sdd v3.0.10
+   Compiling cfg_aliases v0.2.1
+   Compiling dirs-sys v0.4.1
+   Compiling substrate-bn-succinct v0.6.0-v5.0.0
+   Compiling pin-project v1.1.10
+   Compiling scc v2.4.0
+   Compiling nix v0.30.1
+   Compiling prost-derive v0.13.5
+   Compiling axum-core v0.4.5
+   Compiling parking_lot v0.12.5
+   Compiling time v0.3.44
+   Compiling alloy-rpc-types-any v1.1.2
+   Compiling rusticata-macros v4.1.0
+   Compiling camino v1.2.1
+   Compiling alloy-signer v1.1.2
+   Compiling asn1-rs-derive v0.5.1
+   Compiling serde_path_to_error v0.1.20
+   Compiling asn1-rs-impl v0.2.0
+   Compiling indexmap v1.9.3
+   Compiling matchit v0.7.3
+   Compiling xmlparser v0.13.6
+   Compiling urlencoding v2.1.3
+   Compiling aws-smithy-xml v0.60.12
+   Compiling aws-smithy-query v0.60.8
+   Compiling axum v0.7.9
+   Compiling asn1-rs v0.6.2
+   Compiling tracing-appender v0.2.4
+   Compiling alloy-network v1.1.2
+   Compiling serial_test v3.2.0
+   Compiling sp1-recursion-circuit v5.2.3
+   Compiling sp1-verifier v5.2.3
+   Compiling prost v0.13.5
+   Compiling dirs v5.0.1
+   Compiling lru v0.12.5
+   Compiling sp1-prover v5.2.3
+   Compiling tokio-stream v0.1.17
+   Compiling cargo-platform v0.1.9
+   Compiling async-stream-impl v0.3.6
+   Compiling iana-time-zone v0.1.64
+   Compiling hashbrown v0.12.3
+   Compiling num-bigint-dig v0.8.6
+   Compiling oid-registry v0.7.1
+   Compiling portable-atomic v1.11.1
+   Compiling async-stream v0.3.6
+   Compiling chrono v0.4.42
+   Compiling cargo_metadata v0.18.1
+   Compiling aws-sdk-sts v1.94.0
+   Compiling aws-sdk-sso v1.90.0
+   Compiling aws-sdk-ssooidc v1.92.0
+   Compiling semver v1.0.27
+   Compiling unicode-width v0.2.2
+   Compiling sp1-cuda v5.2.3
+   Compiling console v0.15.11
+   Compiling aws-config v1.8.11
+   Compiling sp1-build v5.2.3
+   Compiling ctrlc v3.5.1
+   Compiling tower v0.4.13
+   Compiling twirp-rs v0.13.0-succinct
+   Compiling der-parser v9.0.0
+   Compiling aws-sdk-kms v1.96.0
+   Compiling alloy-transport v1.1.2
+   Compiling heapless v0.7.17
+   Compiling hyper-timeout v0.5.2
+   Compiling rustls-pemfile v2.2.0
+   Compiling pkcs1 v0.7.5
+   Compiling strum_macros v0.27.2
+   Compiling instant v0.1.13
+   Compiling num_enum_derive v0.7.5
+   Compiling data-encoding v2.9.0
+   Compiling number_prefix v0.4.0
+   Compiling sp1-sdk v5.2.3
+   Compiling indicatif v0.17.11
+   Compiling strum v0.27.2
+   Compiling x509-parser v0.16.0
+   Compiling num_enum v0.7.5
+   Compiling backoff v0.4.0
+   Compiling rsa v0.9.9
+   Compiling alloy-signer-aws v1.1.2
+   Compiling tonic v0.12.3
+   Compiling alloy-transport-http v1.1.2
+   Compiling sp1-methods v0.1.0 (/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/crates/sp1-methods)
+   Compiling alloy-signer-local v1.1.2
+   Compiling reqwest-middleware v0.3.3
+   Compiling eventsource-stream v0.2.3
+   Compiling p384 v0.13.1
+   Compiling hash32 v0.2.1
+   Compiling oid v0.2.1
+   Compiling half v1.8.3
+   Compiling serde_cbor v0.11.2
+   Compiling x509-verifier-rust-crypto v0.1.0 (/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/crates/x509-verifier-rust-crypto)
+warning: hiding a lifetime that's elided elsewhere is confusing
+  --> crates/x509-verifier-rust-crypto/src/cert.rs:75:19
+   |
+75 |     pub fn pubkey(&self) -> PubKey {
+   |                   ^^^^^     ^^^^^^ the same lifetime is hidden here
+   |                   |
+   |                   the lifetime is elided here
+   |
+   = help: the same lifetime is referred to in inconsistent ways, making the signature confusing
+   = note: `#[warn(mismatched_lifetime_syntaxes)]` on by default
+help: use `'_` for type paths
+   |
+75 |     pub fn pubkey(&self) -> PubKey<'_> {
+   |                                   ++++
+
+warning: hiding a lifetime that's elided elsewhere is confusing
+   --> crates/x509-verifier-rust-crypto/src/cert.rs:165:24
+    |
+165 |     pub fn leaf_pubkey(&self) -> PubKey {
+    |                        ^^^^^     ^^^^^^ the same lifetime is hidden here
+    |                        |
+    |                        the lifetime is elided here
+    |
+    = help: the same lifetime is referred to in inconsistent ways, making the signature confusing
+help: use `'_` for type paths
+    |
+165 |     pub fn leaf_pubkey(&self) -> PubKey<'_> {
+    |                                        ++++
+
+warning: `x509-verifier-rust-crypto` (lib) generated 2 warnings (run `cargo fix --lib -p x509-verifier-rust-crypto` to apply 2 suggestions)
+warning: sp1-methods@0.1.0: Skipping build for sp1-verifier (ELF exists at ./elf/sp1-verifier-elf)
+warning: sp1-methods@0.1.0: Skipping build for sp1-aggregator (ELF exists at ./elf/sp1-aggregator-elf)
+   Compiling alloy-rpc-client v1.1.2
+   Compiling alloy-chains v0.2.21
+   Compiling lru v0.13.0
+   Compiling dashmap v6.1.0
+   Compiling cobs v0.3.0
+   Compiling crossbeam-queue v0.3.12
+   Compiling serde_with v1.14.0
+   Compiling serde_bytes v0.11.19
+   Compiling aws-nitro-enclave-attestation-verifier v0.1.0 (/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/crates/verifier)
+warning: hiding a lifetime that's elided elsewhere is confusing
+  --> crates/verifier/src/doc.rs:27:23
+   |
+27 |     pub fn cert_chain(&self) -> anyhow::Result<CertChain> {
+   |                       ^^^^^                    ^^^^^^^^^ the same lifetime is hidden here
+   |                       |
+   |                       the lifetime is elided here
+   |
+   = help: the same lifetime is referred to in inconsistent ways, making the signature confusing
+   = note: `#[warn(mismatched_lifetime_syntaxes)]` on by default
+help: use `'_` for type paths
+   |
+27 |     pub fn cert_chain(&self) -> anyhow::Result<CertChain<'_>> {
+   |                                                         ++++
+
+warning: hiding a lifetime that's elided elsewhere is confusing
+  --> crates/verifier/src/doc.rs:43:9
+   |
+43 |         &self,
+   |         ^^^^^ the lifetime is elided here
+...
+46 |     ) -> anyhow::Result<CertChain> {
+   |                         ^^^^^^^^^ the same lifetime is hidden here
+   |
+   = help: the same lifetime is referred to in inconsistent ways, making the signature confusing
+help: use `'_` for type paths
+   |
+46 |     ) -> anyhow::Result<CertChain<'_>> {
+   |                                  ++++
+
+   Compiling crossbeam v0.8.4
+   Compiling postcard v1.1.3
+   Compiling alloy-provider v1.1.2
+warning: `aws-nitro-enclave-attestation-verifier` (lib) generated 2 warnings (run `cargo fix --lib -p aws-nitro-enclave-attestation-verifier` to apply 2 suggestions)
+   Compiling alloy-rpc-types v1.1.2
+   Compiling dotenvy v0.15.7
+   Compiling aws-nitro-enclave-attestation-prover v0.1.0 (/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/crates/prover)
+   Compiling nitro-attest-cli v0.1.0 (/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/crates/nitro-attest-cli)
+    Finished `release` profile [optimized + debuginfo] target(s) in 4m 46s

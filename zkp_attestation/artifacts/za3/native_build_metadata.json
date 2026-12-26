@@ -1,0 +1,22 @@
+{
+  "/local-home/hdvs-bmcs-v4e-zkp-attestation/za3/target/release/build/sp1-recursion-gnark-ffi-4a639cec6418508e/out/libsp1gnark.a": {
+    "bytes": 73703736,
+    "sha256": "5d0953f264d1854fae85c32b70e0191cf5335f0366e640f0df230d488bbb95c6"
+  },
+  "/local-home/hdvs-bmcs-v4e-zkp-attestation/za3/target/release/build/sp1-recursion-gnark-ffi-4a639cec6418508e/out/bindings.rs": {
+    "bytes": 58654,
+    "sha256": "278e1dc747e5c6d2266cecd0531753604f13547f742417081ca72df119e1f4b5"
+  },
+  "/local-home/hdvs-bmcs-v4e-zkp-attestation/za3/target/release/hdvs-za3-local-prover": {
+    "bytes": 70388184,
+    "sha256": "c7c846e93f4eec7c27787cdc3514b8935158b73c1d85f66e19bfa1653657c34f"
+  },
+  "/local-home/hdvs-bmcs-v4e-zkp-attestation/za3/driver/Cargo.lock": {
+    "bytes": 147209,
+    "sha256": "363372fd71a34e675251d8abda2da67431230c9746b4ae886d2d8eed0f160f68"
+  },
+  "/local-home/hdvs-bmcs-v4e-zkp-attestation/za3/toolchains/go/VERSION": {
+    "bytes": 35,
+    "sha256": "af5a1fb451df83e1860d0f76efe97200992ae1c39a2100fa294ffe95399d8a8c"
+  }
+}

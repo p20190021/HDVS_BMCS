@@ -1,0 +1,10 @@
+{
+  "name": "EIP-7825 cap-enforced approximation",
+  "transaction_gas_cap": 16777216,
+  "block_gas_limit": 30000000,
+  "execution_fork": "shanghai",
+  "compiler_target": "shanghai",
+  "native_eip7825": false,
+  "cap_enforcement": "Application middleware rejects gas allowances above cap for both eth_sendTransaction and signed eth_sendRawTransaction; actual receipt allowances checked. Ganache Shanghai is not the applicable Ethereum fork.",
+  "rpc_url": "http://127.0.0.1:18547"
+}

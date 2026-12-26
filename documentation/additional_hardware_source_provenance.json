@@ -1,0 +1,44 @@
+[
+  {
+    "path": "zkp_attestation/scripts/za2/run_experiments.py",
+    "original_sha256": "1804437c8c5b9fa05a8c2393befa95b937963ea3af1cb935ed3d80bc62e7e1b7",
+    "released_sha256": "1804437c8c5b9fa05a8c2393befa95b937963ea3af1cb935ed3d80bc62e7e1b7",
+    "origin": "Original read-only implementation; omitted from prior verified portable source subset",
+    "purpose": "Historical functional verification/registration driver; not executed during public packaging"
+  },
+  {
+    "path": "zkp_attestation/scripts/za2/analyze_traces.py",
+    "original_sha256": "b2e3e4d4e0da7694220a89941154bd6c529580e62c0503dd8b65b24e10124e2d",
+    "released_sha256": "b2e3e4d4e0da7694220a89941154bd6c529580e62c0503dd8b65b24e10124e2d",
+    "origin": "Original read-only implementation; omitted from prior verified portable source subset",
+    "purpose": "Historical functional verification/registration driver; not executed during public packaging"
+  },
+  {
+    "path": "zkp_attestation/scripts/za2_prepare_payloads.py",
+    "original_sha256": "0e667c458a813415f22ac64cbc62f0706473863d963d15bfb4821b205d3708fe",
+    "released_sha256": "0e667c458a813415f22ac64cbc62f0706473863d963d15bfb4821b205d3708fe",
+    "origin": "Original read-only implementation; omitted from prior verified portable source subset",
+    "purpose": "Historical functional verification/registration driver; not executed during public packaging"
+  },
+  {
+    "path": "zkp_attestation/scripts/za2_verify_local.py",
+    "original_sha256": "cfeca30f58951423bdac459e3c830baa13e2336ffe969df74e8fe8159cb2983c",
+    "released_sha256": "cfeca30f58951423bdac459e3c830baa13e2336ffe969df74e8fe8159cb2983c",
+    "origin": "Original read-only implementation; omitted from prior verified portable source subset",
+    "purpose": "Historical functional verification/registration driver; not executed during public packaging"
+  },
+  {
+    "path": "zkp_attestation/scripts/za3/verify_chain.py",
+    "original_sha256": "a89489f6cf0c0b2b2f638e8cca27cd5b989cd950f2f1750b114579445dd43b13",
+    "released_sha256": "a89489f6cf0c0b2b2f638e8cca27cd5b989cd950f2f1750b114579445dd43b13",
+    "origin": "Original read-only implementation; omitted from prior verified portable source subset",
+    "purpose": "Historical functional verification/registration driver; not executed during public packaging"
+  },
+  {
+    "path": "zkp_attestation/scripts/za5/run_experiments.py",
+    "original_sha256": "713005d7c50f7926a1804df059497b1bde41ceb44cc1a319955072a49c2f9d16",
+    "released_sha256": "713005d7c50f7926a1804df059497b1bde41ceb44cc1a319955072a49c2f9d16",
+    "origin": "Original read-only implementation; omitted from prior verified portable source subset",
+    "purpose": "Historical functional verification/registration driver; not executed during public packaging"
+  }
+]

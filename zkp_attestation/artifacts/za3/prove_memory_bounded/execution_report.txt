@@ -1,0 +1,49 @@
+ExecutionReport { opcode_counts: {ADD: 26540901, ADDI: 3129512, SUB: 3566160, XOR: 1672700, OR: 1423071, AND: 4086451, SLL: 1313333, SRL: 406042, SRA: 11231, SLT: 22, SLTU: 19574308, MUL: 2553821, MULH: 1, MULHU: 3720316, MULHSU: 0, DIV: 0, DIVU: 42, REM: 0, REMU: 13, ADDW: 335, SUBW: 1776953, SLLW: 10, SRLW: 59174, SRAW: 30, MULW: 10, DIVW: 0, DIVUW: 13, REMW: 0, REMUW: 0, LB: 2190, LH: 170, LW: 3159, LBU: 43129, LHU: 234, LWU: 552, LD: 5142061, SB: 25156, SH: 402, SW: 3811, SD: 4048125, BEQ: 49499, BNE: 196435, BLT: 1210, BGE: 11466, BLTU: 105511, BGEU: 22823, JAL: 23877, JALR: 505897, AUIPC: 298161, LUI: 6301, ECALL: 21, EBREAK: 0, UNIMP: 0}, syscall_counts: {HALT: 0, WRITE: 0, ENTER_UNCONSTRAINED: 0, EXIT_UNCONSTRAINED: 0, SHA_EXTEND: 0, SHA_COMPRESS: 0, ED_ADD: 0, ED_DECOMPRESS: 0, KECCAK_PERMUTE: 0, SECP256K1_ADD: 0, SECP256K1_DOUBLE: 0, SECP256K1_DECOMPRESS: 0, BN254_ADD: 0, BN254_DOUBLE: 0, COMMIT: 0, COMMIT_DEFERRED_PROOFS: 0, VERIFY_SP1_PROOF: 0, BLS12381_DECOMPRESS: 0, HINT_LEN: 0, HINT_READ: 0, UINT256_MUL: 0, U256XU2048_MUL: 0, BLS12381_ADD: 0, BLS12381_DOUBLE: 0, BLS12381_FP_ADD: 0, BLS12381_FP_SUB: 0, BLS12381_FP_MUL: 0, BLS12381_FP2_ADD: 0, BLS12381_FP2_SUB: 0, BLS12381_FP2_MUL: 0, BN254_FP_ADD: 0, BN254_FP_SUB: 0, BN254_FP_MUL: 0, BN254_FP2_ADD: 0, BN254_FP2_SUB: 0, BN254_FP2_MUL: 0, SECP256R1_ADD: 0, SECP256R1_DOUBLE: 0, SECP256R1_DECOMPRESS: 0, UINT256_ADD_CARRY: 0, UINT256_MUL_CARRY: 0, MPROTECT: 0, POSEIDON2: 0}, cycle_tracker: {}, invocation_tracker: {}, touched_memory_addresses: 0, exit_code: 0, gas: Some(1254675254) }
+gas: 65689803
+opcode counts (80324639 total instructions):
+    26540901 add
+    19574308 sltu
+     5142061 ld
+     4086451 and
+     4048125 sd
+     3720316 mulhu
+     3566160 sub
+     3129512 addi
+     2553821 mul
+     1776953 subw
+     1672700 xor
+     1423071 or
+     1313333 sll
+      505897 jalr
+      406042 srl
+      298161 auipc
+      196435 bne
+      105511 bltu
+       59174 srlw
+       49499 beq
+       43129 lbu
+       25156 sb
+       23877 jal
+       22823 bgeu
+       11466 bge
+       11231 sra
+        6301 lui
+        3811 sw
+        3159 lw
+        2190 lb
+        1210 blt
+         552 lwu
+         402 sh
+         335 addw
+         234 lhu
+         170 lh
+          42 divu
+          30 sraw
+          22 slt
+          21 ecall
+          13 remu
+          13 divuw
+          10 sllw
+          10 mulw
+           1 mulh
+syscall counts (0 total syscall instructions):

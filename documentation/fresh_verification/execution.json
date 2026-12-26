@@ -1,0 +1,26 @@
+[
+  {
+    "trial_id": "RQ1.3-gdh-c3-HDVS-i0",
+    "status": "PASS"
+  },
+  {
+    "trial_id": "RQ1.3-financial-E2-c1-HDVS-i0",
+    "status": "PASS"
+  },
+  {
+    "trial_id": "RQ2.1-GDH-c0-HDVS-i0",
+    "status": "PASS"
+  },
+  {
+    "trial_id": "RQ2.2-evidence-c0-HDVS-i0",
+    "status": "PASS"
+  },
+  {
+    "trial_id": "RQ3-adjudication-HDVS-c2-HDVS-i0",
+    "status": "PASS"
+  },
+  {
+    "trial_id": "RQ4-scalability-c5-HDVS-i0",
+    "status": "PASS"
+  }
+]

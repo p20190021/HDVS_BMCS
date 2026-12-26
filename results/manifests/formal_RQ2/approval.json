@@ -1,0 +1,17 @@
+{
+  "researcher_approved": true,
+  "scope": "RQ2 only; 90 GDH + 30 evidence measured observations, 12 catalog warmups, historical attestation reuse only",
+  "authorization_source": "local-home/.codex/attachments/473eaa99-cfbd-4afd-b2fb-c3ef3d009605/Pasted text.txt",
+  "experiments": [
+    "RQ2.1-GDH",
+    "RQ2.2-evidence",
+    "RQ2.3-attestation"
+  ],
+  "catalog_sha256": "99bc02fb0f3b36f5936d751e6191d2b58aefc010faa5ee4a3a257f049e492439",
+  "freeze_sha256": "b89f4179776b0fa6ba9ce74983169853d544d11d6f6fdb954251da6ac67d04d3",
+  "runner_source_sha256": "5f76b4796b6958ab45dac68d3c962314e571c3cebbcfae84ec76536ed9be145c",
+  "accepted_RQ1_summary_sha256": "970d9e1107d56ece74b943a686790ac243f28dec5e0061454f6bbb0bbe1a5f8c",
+  "accepted_RQ1_prerequisites": 217,
+  "E1c_already_corrected": true,
+  "no_new_proofs_or_RQ1_RQ3_RQ4": true
+}

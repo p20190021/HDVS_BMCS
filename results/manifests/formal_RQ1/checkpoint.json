@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "RQ1 only",
+  "completed_observations": 1417,
+  "failed_observations": 0,
+  "unattempted_observations": 0,
+  "prerequisite_observations": {
+    "planned": 217,
+    "completed": 217,
+    "status": "PASS"
+  },
+  "formal_root": "results\\formal\\phase4_7-v0.9",
+  "summary": "results/formal/RQ1/RQ1_execution_summary.json",
+  "report": "docs/RQ1_Execution_Report.md",
+  "workbook": "results/formal/RQ1/RQ1_Results.xlsx",
+  "stop_after": "RQ1",
+  "all_raw_records_preserved": true
+}

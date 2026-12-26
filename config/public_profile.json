@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "name": "HDVS-BMCS functional experimental profile",
+  "validation": {
+    "scores": "basis points 0..10000",
+    "thresholds": "exact integer comparisons",
+    "rounding": "final half-up only; no intermediate rounding",
+    "cohort": "frozen canonical publisher order; no reduced invalid cohort",
+    "invalid_report_fallback": "whole epoch zero scores and decisions with individual invalidity flags"
+  },
+  "keys": {
+    "task_group": "publishers and subscribers; excludes adjudicator",
+    "publisher_groups": "independent participant secrets including independent enclave participation",
+    "membership": "fresh independent secrets per group, membership version and setup attempt",
+    "derivation": "context-bound master keys and distinct epoch keys",
+    "mask": "common epoch additive transformation",
+    "reports": "AES-256-GCM; durable unique nonces; no rollback/clone recovery claim"
+  },
+  "accountability": {
+    "challenge": "first eligible publisher or nonvalidating subscriber; post-claim only",
+    "adjudication": "one successful computation per challenged epoch; no routine audits",
+    "invalid_input": "authoritative evidence defect distinct from incorrect sensing values",
+    "unresolved": "missing infrastructure/evidence/keys cannot establish authoritative outcome",
+    "settlement": "task end; per-subscriber per-row floor; immutable configured verification tariff and incentive; separate prefunded exceptional reserve",
+    "reputation": "initial 5000; floor(10000*successful/assessed); once per task; infrastructure-only inconclusive excluded"
+  },
+  "execution": {
+    "compiler": "Solidity 0.8.30 viaIR optimizer runs=200 Shanghai",
+    "profiles": "config/execution_profile.json",
+    "campaign": "results/manifests/phase4_7/campaign_catalog.json",
+    "seeds": "retained per trial",
+    "trials": "ten measured trials per workload, warmups separate",
+    "attestation": "current emulator simulated; genuine historical Nitro/SP1 evidence separate"
+  },
+  "limitations": [
+    "Measured subscriber path omits individual commitment rechecks.",
+    "Measured assurance interface adds publisher-specific signatures.",
+    "Functional GDH profile carries existing unproved security qualification.",
+    "Nonce journal rollback/cloning is not supported.",
+    "Majority honesty and synthetic sensing inputs; no proof of physical truth."
+  ]
+}

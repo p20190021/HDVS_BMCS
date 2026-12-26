@@ -1,0 +1,10 @@
+[package]
+name = "tdx-gcp-attestation"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tdx = { git = "https://github.com/automata-network/tdx-attestation-sdk", rev = "c168e4b", default-features = false, features = ["configfs"] }
+clap = { version = "4", features = ["derive"] }
+hex = "0.4"
+serde = { version = "=1.0.217", features = ["derive"] }

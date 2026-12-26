@@ -1,0 +1,14 @@
+{
+  "selected_trial_ids": [
+    "RQ1.1-boundaries-c13-MOCV-i0",
+    "RQ1.1-boundaries-c14-HDVS-M-i0",
+    "RQ1.1-boundaries-c14-MOCV-i0",
+    "RQ1.1-boundaries-c15-HDVS-M-i0",
+    "RQ1.1-boundaries-c15-MOCV-i0",
+    "RQ1.1-boundaries-c16-HDVS-M-i0",
+    "RQ1.1-boundaries-c16-MOCV-i0"
+  ],
+  "selection_only": true,
+  "source_files_changed": false,
+  "previous_failure_retained": "RQ1.1-boundaries-c13-HDVS-M-i0"
+}

@@ -1,0 +1,206 @@
+[
+  {
+    "figure_or_table": "E1a",
+    "experiments": [
+      "RQ1.1-seeded",
+      "RQ1.1-boundaries"
+    ],
+    "status": "READY",
+    "condition": "Formal observations and workbook approval precede plotting.",
+    "workbooks": [
+      "RQ1_Results.xlsx"
+    ]
+  },
+  {
+    "figure_or_table": "E1b",
+    "experiments": [
+      "RQ1.2-effectiveness"
+    ],
+    "status": "READY",
+    "condition": "Formal observations and workbook approval precede plotting.",
+    "workbooks": [
+      "RQ1_Results.xlsx"
+    ]
+  },
+  {
+    "figure_or_table": "E1c",
+    "experiments": [
+      "RQ1.2-effectiveness"
+    ],
+    "status": "READY",
+    "condition": "Formal observations and workbook approval precede plotting.",
+    "workbooks": [
+      "RQ1_Results.xlsx"
+    ]
+  },
+  {
+    "figure_or_table": "E2a",
+    "experiments": [
+      "RQ1.3-financial-E2"
+    ],
+    "status": "READY",
+    "condition": "Formal observations and workbook approval precede plotting.",
+    "workbooks": [
+      "RQ1_Results.xlsx"
+    ]
+  },
+  {
+    "figure_or_table": "E2b",
+    "experiments": [
+      "RQ1.3-financial-E2"
+    ],
+    "status": "READY",
+    "condition": "Formal observations and workbook approval precede plotting.",
+    "workbooks": [
+      "RQ1_Results.xlsx"
+    ]
+  },
+  {
+    "figure_or_table": "E3a",
+    "experiments": [
+      "RQ2.1-GDH"
+    ],
+    "status": "READY_WITH_CONDITIONS",
+    "condition": "Formal observations and workbook approval precede plotting.",
+    "workbooks": [
+      "RQ2_Results.xlsx"
+    ]
+  },
+  {
+    "figure_or_table": "E3b",
+    "experiments": [
+      "RQ2.1-GDH"
+    ],
+    "status": "READY_WITH_CONDITIONS",
+    "condition": "Formal observations and workbook approval precede plotting.",
+    "workbooks": [
+      "RQ2_Results.xlsx"
+    ]
+  },
+  {
+    "figure_or_table": "E3c",
+    "experiments": [
+      "RQ2.2-evidence"
+    ],
+    "status": "READY_WITH_CONDITIONS",
+    "condition": "Formal observations and workbook approval precede plotting.",
+    "workbooks": [
+      "RQ2_Results.xlsx"
+    ]
+  },
+  {
+    "figure_or_table": "E4a",
+    "experiments": [
+      "RQ3-scalability"
+    ],
+    "status": "READY_WITH_CONDITIONS",
+    "condition": "Formal observations and workbook approval precede plotting.",
+    "workbooks": [
+      "RQ3_Results.xlsx"
+    ]
+  },
+  {
+    "figure_or_table": "E4b",
+    "experiments": [
+      "RQ3-scalability"
+    ],
+    "status": "READY_WITH_CONDITIONS",
+    "condition": "Formal observations and workbook approval precede plotting.",
+    "workbooks": [
+      "RQ3_Results.xlsx"
+    ]
+  },
+  {
+    "figure_or_table": "E4c",
+    "experiments": [
+      "RQ3-scalability"
+    ],
+    "status": "READY_WITH_CONDITIONS",
+    "condition": "Formal observations and workbook approval precede plotting.",
+    "workbooks": [
+      "RQ3_Results.xlsx"
+    ]
+  },
+  {
+    "figure_or_table": "E4d",
+    "experiments": [
+      "RQ3-scalability"
+    ],
+    "status": "READY_WITH_CONDITIONS",
+    "condition": "Formal observations and workbook approval precede plotting.",
+    "workbooks": [
+      "RQ3_Results.xlsx"
+    ]
+  },
+  {
+    "figure_or_table": "E5a",
+    "experiments": [
+      "RQ3-adjudication-HDVS",
+      "RQ3-adjudication-references"
+    ],
+    "status": "READY_WITH_CONDITIONS",
+    "condition": "Formal observations and workbook approval precede plotting.",
+    "workbooks": [
+      "RQ3_Results.xlsx"
+    ]
+  },
+  {
+    "figure_or_table": "E5b",
+    "experiments": [
+      "RQ3-adjudication-HDVS",
+      "RQ3-adjudication-references"
+    ],
+    "status": "READY_WITH_CONDITIONS",
+    "condition": "Formal observations and workbook approval precede plotting.",
+    "workbooks": [
+      "RQ3_Results.xlsx"
+    ]
+  },
+  {
+    "figure_or_table": "Setup_Table",
+    "experiments": [
+      "RQ2.1-GDH"
+    ],
+    "status": "READY_WITH_CONDITIONS",
+    "condition": "Formal observations and workbook approval precede plotting.",
+    "workbooks": [
+      "RQ2_Results.xlsx"
+    ]
+  },
+  {
+    "figure_or_table": "Feasibility_Table",
+    "experiments": [
+      "RQ3-scalability",
+      "RQ3-reference-confirmations"
+    ],
+    "status": "READY_WITH_CONDITIONS",
+    "condition": "Formal observations and workbook approval precede plotting.",
+    "workbooks": [
+      "RQ3_Results.xlsx"
+    ]
+  },
+  {
+    "figure_or_table": "E6",
+    "experiments": [
+      "RQ4-scalability",
+      "RQ4-epoch-schedules"
+    ],
+    "status": "READY_WITH_CONDITIONS",
+    "condition": "Exact E6/E7 panels await post-measurement approval.",
+    "workbooks": [
+      "RQ4_Results.xlsx"
+    ]
+  },
+  {
+    "figure_or_table": "E7",
+    "experiments": [
+      "RQ4-scalability",
+      "RQ4-epoch-schedules"
+    ],
+    "status": "READY_WITH_CONDITIONS",
+    "condition": "Exact E6/E7 panels await post-measurement approval.",
+    "workbooks": [
+      "RQ4_Results.xlsx"
+    ]
+  }
+]

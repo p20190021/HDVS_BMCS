@@ -1,0 +1,8 @@
+{
+  "preservation_pass": true,
+  "report_count": 14,
+  "guest_native_matches": 4,
+  "upstream_source_statuses": "clean",
+  "errors": [],
+  "za2_scripts": "syntax checked only; never executed"
+}

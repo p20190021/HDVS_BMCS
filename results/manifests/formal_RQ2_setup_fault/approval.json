@@ -1,0 +1,17 @@
+{
+  "researcher_approved": true,
+  "scope": "Exactly one publisher_GC_fault diagnostic; no repetitions or other scenarios; no honest GDH/evidence reruns",
+  "source_sha256": "f53a29dd642aec9b165d894bdf7533f137266e040303233eccaf28481b678fb0",
+  "original_catalog_trial": "RQ1.3-gdh-c0-HDVS-i0",
+  "diagnostic_trial": "RQ2-supplement-publisher_GC_fault-1",
+  "actual_original_workload": {
+    "publishers": 2,
+    "subscribers": 2,
+    "rows": 5,
+    "columns": 10,
+    "epochs": 1,
+    "replacement_reserves": 2
+  },
+  "production_unchanged": true,
+  "nominal_catalog_configuration_preserved": true
+}

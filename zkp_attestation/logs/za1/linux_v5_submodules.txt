@@ -1,0 +1,14 @@
+ 77041d2ce690e692d6e03cc812b57d1ddaa4d505 contracts/lib/forge-std (v1.9.7)
+ e4f70216d759d8e6a64144a9e1f7bbeed78e7079 contracts/lib/openzeppelin-contracts (v4.8.0-870-ge4f70216)
+-8b1d7c2ac248c33c3506b1bff8321758943c5e11 contracts/lib/openzeppelin-contracts/lib/erc4626-tests
+-1eea5bae12ae557d589f9f0f0edae2faa47cb262 contracts/lib/openzeppelin-contracts/lib/forge-std
+-c0d865508c0fee0a11b97732c5e90f9cad6b65a5 contracts/lib/openzeppelin-contracts/lib/halmos-cheatcodes
+ 0e450a773165d86292875ab73bad40954f71c544 contracts/lib/risc0-ethereum (aggregation-v0.7.1)
+-8f24d6b04c92975e0795b5868aa0d783251cdeaa contracts/lib/risc0-ethereum/lib/forge-std
+-acd4ff74de833399287ed6b31b4debf6b2b35527 contracts/lib/risc0-ethereum/lib/openzeppelin-contracts
+ 2af06408b6a204824c2ecb245779ed400b535fb5 contracts/lib/solady (v0.1.23)
+ 512b5e029abc27f6e46a3c7eba220dac83ecc306 contracts/lib/sp1-contracts (v1.0.8-testnet-39-g512b5e0)
+-978ac6fadb62f5f0b723c996f64be52eddba6801 contracts/lib/sp1-contracts/contracts/lib/forge-std
+ dbb6104ce834628e473d2173bbc9d47f81a9eec3 contracts/lib/sp1-contracts/contracts/lib/openzeppelin-contracts (dbb6104c)
+-8b1d7c2ac248c33c3506b1bff8321758943c5e11 contracts/lib/sp1-contracts/contracts/lib/openzeppelin-contracts/lib/erc4626-tests
+-eb980e1d4f0e8173ec27da77297ae411840c8ccb contracts/lib/sp1-contracts/contracts/lib/openzeppelin-contracts/lib/forge-std

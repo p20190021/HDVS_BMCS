@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "original_files_stat_checked": 64526,
+  "changed": [],
+  "missing": [],
+  "copied_original_files_sha256_checked": 757,
+  "copied_original_hash_mismatches": [],
+  "scope": "original non-dependency files; excludes environments/build caches, inaccessible test temporaries",
+  "excluded_inaccessible_caches": [],
+  "final_recheck_changed_or_missing": []
+}

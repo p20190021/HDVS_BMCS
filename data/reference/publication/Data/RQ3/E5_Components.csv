@@ -1,0 +1,4 @@
+bar,n,claim,finalization,adjudication,actual_total,classification
+Primary claim only,10,857482,0,0,857482,"MEASURED primary boundary only, not a standalone protocol configuration"
+Honest claim,10,857482,999245,0,1856727,MEASURED additive arithmetic means from same trials
+Incorrect claim,10,857482,0,1765723.8,2623205.8,MEASURED additive arithmetic means from same trials

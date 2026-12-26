@@ -1,0 +1,12 @@
+[package]
+name = "sp1-methods"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+sp1-sdk.workspace = true
+lazy_static.workspace = true
+
+[build-dependencies]
+sp1-build = "^6.1.0"
+zkvm-program-build = { path = "../zkvm-program-build" }

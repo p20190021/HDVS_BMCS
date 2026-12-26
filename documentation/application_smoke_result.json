@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "workload": {
+    "NRP": 2,
+    "NR": 2,
+    "NS": 2,
+    "NE": 1,
+    "m": 2,
+    "n": 2
+  },
+  "failed_operation": null,
+  "actual_consumptions": 2,
+  "mandatory_verifications": 1,
+  "adjudications": 1,
+  "conservation_error_wei": 0
+}

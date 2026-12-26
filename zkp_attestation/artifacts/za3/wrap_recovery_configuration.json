@@ -1,0 +1,21 @@
+{
+  "timestamp_utc": "2026-11-28T13:32:37.828122+00:00",
+  "operation": "Only original official native Groth16 wrapping from retained original witness; no core/reduction/ShrinkWrap restart",
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "RAYON_NUM_THREADS": 8,
+  "GOMAXPROCS": 8,
+  "GOMEMLIMIT": "24GiB",
+  "GOGC": 50,
+  "hard_memory_budget_bytes": 34359738368,
+  "reason": "Separate process releases completed Rust core/recursion caches; Go soft GC target remains subordinate to unchanged total hard cap",
+  "witness_sha256": "b966e3078b43bbee4354a3d7dd5364768b496fef94174b1c51e772f35f58372a"
+}

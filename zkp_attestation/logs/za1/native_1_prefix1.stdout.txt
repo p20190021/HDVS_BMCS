@@ -1,0 +1,161 @@
+{
+  "application_policy_accepted": false,
+  "application_policy_reason": "Not our adjudication application; PCR0/1/2 require approved nonzero values",
+  "certificate_validity_at_document_time": true,
+  "certificate_validity_error": null,
+  "certificates": [
+    {
+      "issuer": "C=US, O=Amazon, OU=AWS, CN=aws.nitro-enclaves",
+      "key_algorithm": "Ok(ECDSA(P384))",
+      "sha256_der": "641a0321a3e244efe456463195d606317ed7cdcc3c1756e09893f3c68f79bb5b",
+      "subject": "C=US, O=Amazon, OU=AWS, CN=aws.nitro-enclaves",
+      "validity": "(ASN1Time(2019-10-28 13:28:05.0 +00:00:00), ASN1Time(2049-10-28 14:28:05.0 +00:00:00))"
+    },
+    {
+      "issuer": "C=US, O=Amazon, OU=AWS, CN=aws.nitro-enclaves",
+      "key_algorithm": "Ok(ECDSA(P384))",
+      "sha256_der": "d490affea3eac30098bf74c79dbd410853f1fe60619f7b948f9ab4b08b9315e9",
+      "subject": "C=US, O=Amazon, OU=AWS, CN=079cea40830f69a5.us-east-2.aws.nitro-enclaves",
+      "validity": "(ASN1Time(2024-08-15 3:20:59.0 +00:00:00), ASN1Time(2024-09-04 4:20:59.0 +00:00:00))"
+    },
+    {
+      "issuer": "C=US, O=Amazon, OU=AWS, CN=079cea40830f69a5.us-east-2.aws.nitro-enclaves",
+      "key_algorithm": "Ok(ECDSA(P384))",
+      "sha256_der": "5d52e44d1b1c5d48ad76f9a431ab8e12ab03b24a393f5c1f9bbfdedf32c80e19",
+      "subject": "CN=9816b9df3509a984.zonal.us-east-2.aws.nitro-enclaves, OU=AWS, O=Amazon, C=US, ST=WA, L=Seattle",
+      "validity": "(ASN1Time(2024-08-16 0:33:37.0 +00:00:00), ASN1Time(2024-08-21 13:33:37.0 +00:00:00))"
+    },
+    {
+      "issuer": "CN=9816b9df3509a984.zonal.us-east-2.aws.nitro-enclaves, OU=AWS, O=Amazon, C=US, ST=WA, L=Seattle",
+      "key_algorithm": "Ok(ECDSA(P384))",
+      "sha256_der": "2379f06dce61b6545b1ae049b73ee5a5636fc4b054ac6270be5b36c3115b2552",
+      "subject": "C=US, ST=Washington, L=Seattle, O=Amazon, OU=AWS, CN=i-07fd4cc4df935eab0.us-east-2.aws.nitro-enclaves",
+      "validity": "(ASN1Time(2024-08-16 9:11:11.0 +00:00:00), ASN1Time(2024-08-17 9:11:11.0 +00:00:00))"
+    },
+    {
+      "issuer": "C=US, ST=Washington, L=Seattle, O=Amazon, OU=AWS, CN=i-07fd4cc4df935eab0.us-east-2.aws.nitro-enclaves",
+      "key_algorithm": "Ok(ECDSA(P384))",
+      "sha256_der": "192d605fff2ffac0119ae3f70dbcb642e3384a85e48855c9e21d74b00012445d",
+      "subject": "C=US, ST=Washington, L=Seattle, O=Amazon, OU=AWS, CN=i-07fd4cc4df935eab0-enc01915a74e6ed4aa6.us-east-2.aws",
+      "validity": "(ASN1Time(2024-08-16 9:11:46.0 +00:00:00), ASN1Time(2024-08-16 12:11:49.0 +00:00:00))"
+    }
+  ],
+  "chain_signature_authentication_prefix0": true,
+  "hardware_attestation_signature_valid": true,
+  "input_sha256": "2e35545ebe87494d6fc8f8bdf9f92913162457b5cf1463bb739a4e49a55325c6",
+  "native_journal": {
+    "certs": [
+      "0x641a0321a3e244efe456463195d606317ed7cdcc3c1756e09893f3c68f79bb5b",
+      "0x348cc5b001ba75f7d3733ef512463194fea6781954fd416455699d4deb361acf",
+      "0x3792fe9068de61899676dfb2f31bf64a72439cf4883d3216629d3404b727c58d",
+      "0xb3b18683c518f2c462cd0252034e6a4758c42907add1880bd29a5e0a79aed71b",
+      "0x30941d6b61e8cd57b80a6da3705ec072adaa8acb514fbfd9b54ce3393a257e4f"
+    ],
+    "moduleId": "i-07fd4cc4df935eab0-enc01915a74e6ed4aa6",
+    "nonce": "0x31323334",
+    "pcrs": [
+      {
+        "index": 3,
+        "value": {
+          "first": "0xb0c424e9f3727f78f370d4332f3e6e2bb02a288d9bc3c4697102d70744de0b06",
+          "second": "0x4366fbb3190402deeb4d144e4ab17d4f"
+        }
+      },
+      {
+        "index": 4,
+        "value": {
+          "first": "0xdcd9866c46ee2878f5fd80f955c12a8c11de276346846579d0d0779337579881",
+          "second": "0x44c96dc4c5fb708c20c04a4ee34639ab"
+        }
+      }
+    ],
+    "publicKey": "0x5075626c69634b657928343032626137353561336335346339653737643937656233663035663562383232373732326666383631653465633537623137356634636263656135613463343534643437613863316637386466343931373533623931346231313738333335636334326435653332666337323864393932613064333337333662633137336529",
+    "result": "Success",
+    "timestamp": 1723799509167,
+    "trustedCertsPrefixLen": 1,
+    "userData": "0x4175746f6d617461204d50432044656d6f"
+  },
+  "native_journal_sha256": "d6f21bf05343cff1d3ea5f7043bd113d653a59ddda0ba810d258821a5b2ac5f1",
+  "native_journal_size": 1152,
+  "nonce_hex": "31323334",
+  "parse_success": true,
+  "pcrs": [
+    {
+      "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "index": 0
+    },
+    {
+      "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "index": 1
+    },
+    {
+      "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "index": 2
+    },
+    {
+      "hex": "b0c424e9f3727f78f370d4332f3e6e2bb02a288d9bc3c4697102d70744de0b064366fbb3190402deeb4d144e4ab17d4f",
+      "index": 3
+    },
+    {
+      "hex": "dcd9866c46ee2878f5fd80f955c12a8c11de276346846579d0d077933757988144c96dc4c5fb708c20c04a4ee34639ab",
+      "index": 4
+    },
+    {
+      "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "index": 5
+    },
+    {
+      "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "index": 6
+    },
+    {
+      "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "index": 7
+    },
+    {
+      "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "index": 8
+    },
+    {
+      "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "index": 9
+    },
+    {
+      "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "index": 10
+    },
+    {
+      "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "index": 11
+    },
+    {
+      "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "index": 12
+    },
+    {
+      "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "index": 13
+    },
+    {
+      "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "index": 14
+    },
+    {
+      "hex": "000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "index": 15
+    }
+  ],
+  "proof_generated": false,
+  "public_key_hex": "5075626c69634b657928343032626137353561336335346339653737643937656233663035663562383232373732326666383631653465633537623137356634636263656135613463343534643437613863316637386466343931373533623931346231313738333335636334326435653332666337323864393932613064333337333662633137336529",
+  "public_key_length": 139,
+  "report": "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v6/samples/attestation_1.report",
+  "sha256": "0637674127de25b7694e9ccd1d3f6a170e47ca470c266d601f5535afc8832aa4",
+  "size": 4620,
+  "timestamp_ms": 1723799509167,
+  "trusted_prefix_for_journal": 1,
+  "trusted_root_matches": true,
+  "trusted_root_sha256": "641a0321a3e244efe456463195d606317ed7cdcc3c1756e09893f3c68f79bb5b",
+  "upstream_authenticate_prefix0_success": true,
+  "user_data_hex": "4175746f6d617461204d50432044656d6f",
+  "zkp_public_output_authenticated": false
+}

@@ -1,0 +1,7 @@
+Error: Compiler run failed:
+Error (6275): Source "lib/sp1-contracts/contracts/lib/openzeppelin-contracts/contracts/access/Ownable.sol" not found: File not found. Searched the following locations: "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts".
+ParserError: Source "lib/sp1-contracts/contracts/lib/openzeppelin-contracts/contracts/access/Ownable.sol" not found: File not found. Searched the following locations: "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts".
+ --> lib/sp1-contracts/contracts/src/SP1VerifierGateway.sol:6:1:
+  |
+6 | import {Ownable} from "../lib/openzeppelin-contracts/contracts/access/Ownable.sol";
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

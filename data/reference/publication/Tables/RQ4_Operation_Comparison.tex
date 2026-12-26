@@ -1,0 +1,39 @@
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{3.5pt}
+\caption{Operation-wise processing (median accumulated operation work, ms/trial; $N_S=1$).}
+\label{tab:rq4-operations}
+\begin{tabular}{lrrrr}
+\hline
+Operation & HDVS (6) & TPV-D (6) & HDVS (30) & TPV-D (30) \\
+\hline
+\multicolumn{5}{l}{\emph{Evidence submission}} \\
+Transformation & 0.252 & \textemdash & 1.268 & \textemdash \\
+Encryption & 43.886 & 21.690 & 210.308 & 52.356 \\
+Signing & 40.029 & 37.629 & 199.320 & 192.010 \\
+SP authentication & 52.167 & \textemdash & 262.952 & \textemdash \\
+Aggregation & 0.202 & \textemdash & 0.643 & \textemdash \\
+IPFS publication & 38.850 & 295.886 & 36.140 & 1,303.359 \\
+Blockchain registration & 295.101 & 357.584 & 1,954.420 & 2,238.099 \\
+\multicolumn{5}{l}{\emph{Primary validation and recovery}} \\
+Evidence/CID reference & 6.461 & 69.560 & 6.679 & 342.289 \\
+IPFS retrieval & 9.229 & 99.425 & 13.038 & 309.422 \\
+Publisher authentication & \textemdash & 52.069 & \textemdash & 264.708 \\
+Extraction/decoding & 0.636 & 4.782 & 2.210 & 22.511 \\
+Decryption & 5.888 & 15.129 & 30.002 & 38.324 \\
+Similarity validation & 0.303 & 0.342 & 5.405 & 5.229 \\
+Original-data recovery & 0.244 & \textemdash & 1.154 & \textemdash \\
+\multicolumn{5}{l}{\emph{Recipient-specific delivery}} \\
+Recipient encryption & 0 (absent) & 6.796 & 0 (absent) & 33.675 \\
+Assessment signing & 0 (absent) & 6.514 & 0 (absent) & 7.175 \\
+Envelope publication & 0 (absent) & 38.546 & 0 (absent) & 39.883 \\
+CID retrieval & 0 (absent) & 8.483 & 0 (absent) & 8.767 \\
+Requester retrieval & 0 (absent) & 54.583 & 0 (absent) & 60.584 \\
+Requester decryption & 0 (absent) & 14.374 & 0 (absent) & 36.149 \\
+CID registration & 0 (absent) & 69.470 & 0 (absent) & 85.690 \\
+\hline
+\end{tabular}
+\par\smallskip\begin{minipage}{0.98\textwidth}\small
+Parentheses denote $N_{RP}$. Available entries use ten independent trials. Local receipt intervals include client/RPC/waiting, not isolated EVM time. Operation work is inclusive and may overlap or nest: do not sum rows to obtain elapsed processing time. E6(a) instead uses additive means of disjoint elapsed stages. A dash means not applicable, integrated or not separately timed; zeros mark structurally absent HDVS recipient delivery. TPV-D requester authentication and envelope encoding are not separately timed. Their measured inclusive intervals/residuals remain in the review data. Independent secondary verification and settlement are excluded.
+\end{minipage}
+\end{table*}

@@ -1,0 +1,45 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0 26 76.3M   26 20.0M    0     0  14.0M      0  0:00:05  0:00:01  0:00:04 19.3M 60 76.3M   60 46.3M    0     0  19.0M      0  0:00:04  0:00:02  0:00:02 22.6M 91 76.3M   91 70.0M    0     0  20.3M      0  0:00:03  0:00:03 --:--:-- 22.9M100 76.3M  100 76.3M    0     0  21.4M      0  0:00:03  0:00:03 --:--:-- 24.0M
+foundry_v1.5.0_linux_amd64.tar.gz: OK
+forge Version: 1.5.0-v1.5.0
+Commit SHA: 1c57854462289b2e71ee7654cd6666217ed86ffd
+Build Timestamp: 2025-11-24T06:05:14.965520784Z (1763964314)
+Build Profile: maxperf
+cast Version: 1.5.0-v1.5.0
+Commit SHA: 1c57854462289b2e71ee7654cd6666217ed86ffd
+Build Timestamp: 2025-11-24T06:05:14.965520784Z (1763964314)
+Build Profile: maxperf
+anvil Version: 1.5.0-v1.5.0
+Commit SHA: 1c57854462289b2e71ee7654cd6666217ed86ffd
+Build Timestamp: 2025-11-24T06:05:14.965520784Z (1763964314)
+Build Profile: maxperf
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100 24141  100 24141    0     0  63237      0 --:--:-- --:--:-- --:--:-- 63362
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0 3211k    0 11857    0     0  25726      0  0:02:07 --:--:--  0:02:07 25726100 3211k  100 3211k    0     0  5299k      0 --:--:-- --:--:-- --:--:-- 21.5M
+protoc sha256 3e866620c5be27664f3d2fa2d656b5f3e09b5152b42f1bedbf427b333e90021a release digest None
+Traceback (most recent call last):
+  File "<stdin>", line 10, in <module>
+  File "/usr/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/usr/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 403: Forbidden

@@ -1,0 +1,19 @@
+{
+  "configuration": {
+    "publishers": 2,
+    "subscribers": 2,
+    "rows": 5,
+    "columns": 10,
+    "epochs": 1,
+    "replacement_reserves": 2,
+    "reason": "Existing replacement/termination fixture exception in v0.9"
+  },
+  "scenario": "false_publisher",
+  "phase_gas": {
+    "Dispute resolution": 940579,
+    "Rejected initial setup": 3693899,
+    "Key re-establishment": 2115660
+  },
+  "receipt_count": 17,
+  "source": "results/formal/phase4_7-v0.9/HDVS_BMCS/HDVS/RQ1.3-gdh-c3-HDVS-i0/attempt-001"
+}

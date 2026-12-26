@@ -1,0 +1,17 @@
+{
+  "command": [
+    "/usr/bin/time",
+    "-v",
+    "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/guest-execute-v6",
+    "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v6/crates/sp1-methods/elf/sp1-verifier.elf",
+    "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/native/attestation_1.input.prefix1.abi",
+    "local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/guest-v6",
+    "attestation_1"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 12.033237264000036,
+  "peak_rss_tree_sum_bytes": 572231680,
+  "minimum_wsl_mem_available": 45134954496,
+  "stopped_reason": null,
+  "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+}

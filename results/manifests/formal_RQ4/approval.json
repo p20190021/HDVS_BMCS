@@ -1,0 +1,16 @@
+{
+  "researcher_approved": true,
+  "scope": "RQ4 only;180 scalability observations,80 chronological task paths,26 warmups,retained batching reference",
+  "authorization_source": "local-home/.codex/attachments/7da677fc-9737-41b0-9349-77e950658723/Pasted text.txt",
+  "experiments": [
+    "RQ4-scalability",
+    "RQ4-epoch-schedules",
+    "RQ4-batching-IPFS"
+  ],
+  "catalog_sha256": "99bc02fb0f3b36f5936d751e6191d2b58aefc010faa5ee4a3a257f049e492439",
+  "freeze_sha256": "b89f4179776b0fa6ba9ce74983169853d544d11d6f6fdb954251da6ac67d04d3",
+  "runner_source_sha256": "1ac760aba3ada77927640d69c91fc13afc05c1100a2a105accb2f58d63246b05",
+  "accepted_RQ1_summary_sha256": "970d9e1107d56ece74b943a686790ac243f28dec5e0061454f6bbb0bbe1a5f8c",
+  "accepted_RQ1_prerequisites": 217,
+  "detailed_RQ2_profiling": false
+}

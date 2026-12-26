@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "reader": "openpyxl 3.1.5",
+  "sheets": [
+    "Data_Submission",
+    "Data_Validation",
+    "Data_Delivery",
+    "Algorithm1_Benchmark",
+    "Signature_Benchmark",
+    "Gas_Comparison",
+    "IPFS_Operations",
+    "Raw_Observations",
+    "Summary"
+  ],
+  "raw_records": 768,
+  "QuaEva_gas_unchanged": 1420875,
+  "HDVS_gas_submission_plus_separate_claim": 1276327,
+  "HDVS_calldata_bytes": 5288,
+  "workbook_sha256": "26ceb558035f24ef0eb7ac40eaff0448bc7606ad3179242cc60636b9c888fab8"
+}

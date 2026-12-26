@@ -1,0 +1,46 @@
+Submodule 'contracts/lib/openzeppelin-contracts' (https://github.com/openzeppelin/openzeppelin-contracts) registered for path 'contracts/lib/openzeppelin-contracts'
+Cloning into '/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/lib/sp1-contracts/contracts/lib/openzeppelin-contracts'...
+From https://github.com/openzeppelin/openzeppelin-contracts
+ * branch              dbb6104ce834628e473d2173bbc9d47f81a9eec3 -> FETCH_HEAD
+Submodule path 'contracts/lib/openzeppelin-contracts': checked out 'dbb6104ce834628e473d2173bbc9d47f81a9eec3'
+{
+  "v5": [
+    {
+      "name": "sp1-build",
+      "version": "5.2.3"
+    },
+    {
+      "name": "sp1-core-machine",
+      "version": "5.2.3"
+    },
+    {
+      "name": "sp1-prover",
+      "version": "5.2.3"
+    },
+    {
+      "name": "sp1-sdk",
+      "version": "5.2.3"
+    }
+  ],
+  "v6": [
+    {
+      "name": "sp1-build",
+      "version": "6.1.0"
+    },
+    {
+      "name": "sp1-core-machine",
+      "version": "6.1.0"
+    },
+    {
+      "name": "sp1-prover",
+      "version": "6.1.0"
+    },
+    {
+      "name": "sp1-sdk",
+      "version": "6.1.0"
+    }
+  ]
+}
+['root.pem']
+Official AWS root fingerprint verified 641a0321a3e244efe456463195d606317ed7cdcc3c1756e09893f3c68f79bb5b
+{"command": ["forge", "build", "--root", "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts", "--use", "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/toolchains/solc-0.8.27", "--out", "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/solidity-v5/out", "--cache-path", "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/solidity-v5/cache", "--build-info", "--extra-output", "metadata", "--offline"], "exit_code": 0, "elapsed_seconds": 10.027298200000018, "peak_rss_tree_sum_bytes": 722567168, "minimum_wsl_mem_available": 46480486400, "stopped_reason": null, "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"}

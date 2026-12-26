@@ -1,0 +1,22 @@
+configuration,series,NRP,NDP,n,mean,median,Q1,Q3,unit,classification
+RQ3-scalability-c0,MOCV,6,50,10,1.2445458,1.2415937000000001,1.232070075,1.251407575,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c0,TPV,6,50,10,1.76116629,1.7668775499999998,1.7417384,1.7902293999999999,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c0,HDVS-BMCS,6,50,10,0.42848035,0.4266378,0.42165155,0.43370635,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c1,MOCV,6,250,10,4.72079058,4.710805000000001,4.7030024,4.72852615,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c1,TPV,6,250,10,1.76381293,1.7547674,1.7475240749999998,1.767244525,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c1,HDVS-BMCS,6,250,10,0.48117274,0.46605995,0.45236679999999996,0.51066535,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c2,MOCV,6,1000,10,17.63217414,17.60958815,17.552570475,17.722156675,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c2,TPV,6,1000,10,1.84425061,1.83876775,1.8217104499999999,1.8609534,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c2,HDVS-BMCS,6,1000,10,0.50856166,0.5117281499999999,0.4975588,0.5181505,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c3,MOCV,12,250,10,17.502842479999998,17.53639345,17.2111557,17.730815675000002,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c3,TPV,12,250,10,3.05950541,3.0804345,3.0081642,3.1084106499999997,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c3,HDVS-BMCS,12,250,10,0.58596463,0.5803732500000001,0.570587775,0.5851174499999999,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c4,MOCV,18,250,10,37.07644404,37.04989055,36.962162425,37.241968975,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c4,TPV,18,250,10,4.26119481,4.2163734,4.193083075,4.32554415,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c4,HDVS-BMCS,18,250,10,0.6875443,0.68542605,0.6735265,0.6898282,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c5,MOCV,24,250,10,64.96226279,65.0610491,64.6555371,65.3086897,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c5,TPV,24,250,10,5.53182973,5.48469545,5.388392550000001,5.6939035,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c5,HDVS-BMCS,24,250,10,0.80167261,0.7931813999999999,0.787756725,0.801073075,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c6,MOCV,30,250,10,100.98016506,101.1556813,100.46309845,101.525587375,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c6,TPV,30,250,10,6.7763375,6.7439750499999995,6.658778,6.8584996,s/epoch,MEASURED primary interval; TPV original compact recorder
+RQ3-scalability-c6,HDVS-BMCS,30,250,10,0.9061627800000001,0.8990277,0.8958928749999999,0.906244925,s/epoch,MEASURED primary interval; TPV original compact recorder

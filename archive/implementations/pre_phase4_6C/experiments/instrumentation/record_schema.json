@@ -1,0 +1,43 @@
+{
+  "schema_version": "1.0",
+  "required": [
+    "record_id",
+    "campaign_id",
+    "run_id",
+    "trial_id",
+    "paired_workload_id",
+    "architecture",
+    "experimental_path",
+    "kind",
+    "clock_id",
+    "process_id",
+    "thread_id",
+    "at_ns"
+  ],
+  "nullable": [
+    "task",
+    "epoch",
+    "actor",
+    "stage"
+  ],
+  "kinds": [
+    "operation",
+    "span",
+    "milestone",
+    "transaction",
+    "transaction_summary",
+    "object",
+    "ipfs",
+    "clock",
+    "environment",
+    "numerical",
+    "financial",
+    "validation_trial",
+    "lifecycle",
+    "tpv_delivery",
+    "execution"
+  ],
+  "export": "Public metadata and output references only; no call arguments/private return values",
+  "time_policy": "Nested inclusive intervals unioned for elapsed; per-thread CPU separate; virtual seconds never added",
+  "sample_policy": "trial_id immutable; successful attempts indexed once; interrupted attempts not new independent samples"
+}

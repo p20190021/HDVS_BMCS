@@ -1,0 +1,27 @@
+{
+  "origin": "genuine local CPU / official native Gnark",
+  "sdk": "6.1.0",
+  "circuit_version": "v6.1.0",
+  "version_evidence": "Pinned SDK, matched production embedded VK and successful original version-matched Solidity verification",
+  "source_revision": "65c4a4233029ea3bbe16110a80731fcfd47cf300",
+  "program_ids": {
+    "verifier_id": "0x00643c7149cf335e7ec9d3f3301e69658a7f0ef2bc7546509c257ed8809f28e1",
+    "verifier_proof_id": "0xa4381e329fd7cc73667e3a595896e6019577f8534219d571b1fd4a38e1289f00",
+    "aggregator_id": "0x00294928e44f0cdc9c74848c4cafcdb29f733a3bc07408c240be3d5afe750b3e"
+  },
+  "proof_bytes": 356,
+  "proof_sha256": "3e7d412dc922933f29c8b69dda0ad533db808f78a69b2db3a84b0e30124abe1e",
+  "proof_selector": "4388a21c",
+  "public_output_bytes": 1152,
+  "public_output_sha256": "d6f21bf05343cff1d3ea5f7043bd113d653a59ddda0ba810d258821a5b2ac5f1",
+  "public_key_hex": "5075626c69634b657928343032626137353561336335346339653737643937656233663035663562383232373732326666383631653465633537623137356634636263656135613463343534643437613863316637386466343931373533623931346231313738333335636334326435653332666337323864393932613064333337333662633137336529",
+  "public_key_bytes": 139,
+  "attestation_result": 0,
+  "elf_sha256": "5e0f43c66a46442c20d094fe3afa1a6519811e0e808da868831a9cca71593413",
+  "input_sha256": "2e35545ebe87494d6fc8f8bdf9f92913162457b5cf1463bb739a4e49a55325c6",
+  "sdk_serialized_proof_sha256": "7f9a70e42dd18889528b398820e11922fe31e4d9685d9460a805a689402d38c4",
+  "historical_sample_only": true,
+  "recovered_original_witness_sha256": "b966e3078b43bbee4354a3d7dd5364768b496fef94174b1c51e772f35f58372a",
+  "recovery_method": "Pinned public ffi::prove_groth16_bn254 on retained original witness; original core/reduction/ShrinkWrap not repeated",
+  "recovery_host_binary_sha256": "e67addb14e70a976d00c402a4de218ada58e8c2c011edafbaa6566aff6e84a51"
+}

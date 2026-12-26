@@ -1,0 +1,913 @@
+{
+  "architecture": "MOCV",
+  "status": "PASS",
+  "task": "0xF037d06DA5D6Ad4f6FeAED5E2DB22fE85B3770a4",
+  "workload": {
+    "NRP": 6,
+    "NR": 6,
+    "NS": 1,
+    "NE": 1,
+    "m": 5,
+    "n": 10
+  },
+  "outputs": [
+    {
+      "epoch": 0,
+      "output": {
+        "acceptance": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "scores": [
+          [
+            7200,
+            8200,
+            7800,
+            8600,
+            6400
+          ],
+          [
+            8000,
+            7200,
+            8000,
+            8000,
+            7600
+          ],
+          [
+            7500,
+            9000,
+            7200,
+            7800,
+            6000
+          ],
+          [
+            7600,
+            8000,
+            8000,
+            8000,
+            6400
+          ],
+          [
+            6750,
+            8000,
+            7200,
+            7800,
+            7000
+          ],
+          [
+            7000,
+            6800,
+            7800,
+            7800,
+            7400
+          ]
+        ]
+      },
+      "independent_reference": {
+        "publisher_rows": 30,
+        "acceptance_disagreements": 0,
+        "max_encoded_score_error": 0,
+        "expected": {
+          "acceptance": [
+            [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "scores": [
+            [
+              7200,
+              8200,
+              7800,
+              8600,
+              6400
+            ],
+            [
+              8000,
+              7200,
+              8000,
+              8000,
+              7600
+            ],
+            [
+              7500,
+              9000,
+              7200,
+              7800,
+              6000
+            ],
+            [
+              7600,
+              8000,
+              8000,
+              8000,
+              6400
+            ],
+            [
+              6750,
+              8000,
+              7200,
+              7800,
+              7000
+            ],
+            [
+              7000,
+              6800,
+              7800,
+              7800,
+              7400
+            ]
+          ],
+          "flags": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    }
+  ],
+  "milestones": [
+    {
+      "epoch": 0,
+      "ready": 1388052.9288753,
+      "frozen": 1388053.5647679,
+      "validation_start": 1388053.5660771,
+      "validated": 1388054.8502501,
+      "active_validation_seconds": 1.2841729999054223,
+      "uses": [
+        {
+          "recipient": "0x9f10A1C6023e4E3AB58131523173166d6b6a0161",
+          "started_at": 1388054.8599285,
+          "used_at": 1388055.6405143,
+          "checksum": 31197
+        }
+      ],
+      "L_all_seconds": 2.711638999870047
+    }
+  ],
+  "cryptographic_operations": [
+    {
+      "operation": "encrypt",
+      "role": "publisher_reconstruction",
+      "seconds": 0.01132229994982481,
+      "plaintext_bytes": 2016,
+      "ciphertext_bytes": 2044
+    },
+    {
+      "operation": "encrypt",
+      "role": "publisher_reconstruction",
+      "seconds": 0.00017399992793798447,
+      "plaintext_bytes": 2016,
+      "ciphertext_bytes": 2044
+    },
+    {
+      "operation": "decrypt",
+      "role": "subscriber_reconstruction",
+      "seconds": 0.00025829998776316643,
+      "plaintext_bytes": 2016,
+      "ciphertext_bytes": 2044
+    },
+    {
+      "operation": "encrypt",
+      "role": "publisher_reconstruction",
+      "seconds": 0.00013529998250305653,
+      "plaintext_bytes": 2016,
+      "ciphertext_bytes": 2044
+    },
+    {
+      "operation": "decrypt",
+      "role": "subscriber_reconstruction",
+      "seconds": 0.0001821999903768301,
+      "plaintext_bytes": 2016,
+      "ciphertext_bytes": 2044
+    },
+    {
+      "operation": "encrypt",
+      "role": "publisher_reconstruction",
+      "seconds": 0.00013689999468624592,
+      "plaintext_bytes": 2016,
+      "ciphertext_bytes": 2044
+    },
+    {
+      "operation": "decrypt",
+      "role": "subscriber_reconstruction",
+      "seconds": 0.00018400000408291817,
+      "plaintext_bytes": 2016,
+      "ciphertext_bytes": 2044
+    },
+    {
+      "operation": "encrypt",
+      "role": "publisher_reconstruction",
+      "seconds": 0.0001449999399483204,
+      "plaintext_bytes": 2016,
+      "ciphertext_bytes": 2044
+    },
+    {
+      "operation": "decrypt",
+      "role": "subscriber_reconstruction",
+      "seconds": 0.0001735000405460596,
+      "plaintext_bytes": 2016,
+      "ciphertext_bytes": 2044
+    },
+    {
+      "operation": "encrypt",
+      "role": "publisher_reconstruction",
+      "seconds": 0.00013109995052218437,
+      "plaintext_bytes": 2016,
+      "ciphertext_bytes": 2044
+    },
+    {
+      "operation": "decrypt",
+      "role": "subscriber_reconstruction",
+      "seconds": 0.00017370004206895828,
+      "plaintext_bytes": 2016,
+      "ciphertext_bytes": 2044
+    },
+    {
+      "operation": "decrypt",
+      "role": "subscriber_reconstruction",
+      "seconds": 0.00018330011516809464,
+      "plaintext_bytes": 2016,
+      "ciphertext_bytes": 2044
+    }
+  ],
+  "checks": [],
+  "settlement_reference_rewards_wei": [
+    382000,
+    388000,
+    375000,
+    380000,
+    367500,
+    368000
+  ],
+  "conservation_error_wei": 0,
+  "concurrency": "1 recipient threads; per-publisher release events; independent recipient keys",
+  "unsupported_flags": "N/A",
+  "ipfs": [
+    {
+      "operation": "block/put",
+      "started_at": 1388052.9335078,
+      "content_bytes": 1984,
+      "cid": "bafkreic6uulggfxxuc7pkl35omc5nkpkzn6kavturtiywhbbvlsf6dweuy",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 82,
+      "integrity_verified": true,
+      "seconds": 0.05929009988903999
+    },
+    {
+      "operation": "pin/add",
+      "started_at": 1388052.9936829,
+      "content_bytes": null,
+      "cid": "bafkreic6uulggfxxuc7pkl35omc5nkpkzn6kavturtiywhbbvlsf6dweuy",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 73,
+      "seconds": 0.014963299967348576
+    },
+    {
+      "operation": "pin/ls",
+      "started_at": 1388053.0095645,
+      "content_bytes": null,
+      "cid": "bafkreic6uulggfxxuc7pkl35omc5nkpkzn6kavturtiywhbbvlsf6dweuy",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 104,
+      "pin_confirmed": true,
+      "seconds": 0.010660700034350157
+    },
+    {
+      "operation": "block/put",
+      "started_at": 1388053.0716422,
+      "content_bytes": 1984,
+      "cid": "bafkreiavubjazhyax3rocwqz7eljkmw3f5savmvabf5lb2uj4mo3t5ksc4",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 82,
+      "integrity_verified": true,
+      "seconds": 0.015859500039368868
+    },
+    {
+      "operation": "pin/add",
+      "started_at": 1388053.088461,
+      "content_bytes": null,
+      "cid": "bafkreiavubjazhyax3rocwqz7eljkmw3f5savmvabf5lb2uj4mo3t5ksc4",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 73,
+      "seconds": 0.016333899926394224
+    },
+    {
+      "operation": "pin/ls",
+      "started_at": 1388053.1057776,
+      "content_bytes": null,
+      "cid": "bafkreiavubjazhyax3rocwqz7eljkmw3f5savmvabf5lb2uj4mo3t5ksc4",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 104,
+      "pin_confirmed": true,
+      "seconds": 0.02613529982045293
+    },
+    {
+      "operation": "block/put",
+      "started_at": 1388053.1834296,
+      "content_bytes": 1984,
+      "cid": "bafkreigfkzw7m6ak7eo4u5rtnptwva4m4j7yahalvrlpqa4j2gtoo7nh5u",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 82,
+      "integrity_verified": true,
+      "seconds": 0.015360200079157948
+    },
+    {
+      "operation": "pin/add",
+      "started_at": 1388053.1997437,
+      "content_bytes": null,
+      "cid": "bafkreigfkzw7m6ak7eo4u5rtnptwva4m4j7yahalvrlpqa4j2gtoo7nh5u",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 73,
+      "seconds": 0.013679000083357096
+    },
+    {
+      "operation": "pin/ls",
+      "started_at": 1388053.2144237,
+      "content_bytes": null,
+      "cid": "bafkreigfkzw7m6ak7eo4u5rtnptwva4m4j7yahalvrlpqa4j2gtoo7nh5u",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 104,
+      "pin_confirmed": true,
+      "seconds": 0.012436999939382076
+    },
+    {
+      "operation": "block/put",
+      "started_at": 1388053.2764196,
+      "content_bytes": 1984,
+      "cid": "bafkreicuwksuc2agij5wha3pqf7i5av6u3fu6z4gzcr2wazhb2zrl3jfxu",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 82,
+      "integrity_verified": true,
+      "seconds": 0.0046635998878628016
+    },
+    {
+      "operation": "pin/add",
+      "started_at": 1388053.2819328,
+      "content_bytes": null,
+      "cid": "bafkreicuwksuc2agij5wha3pqf7i5av6u3fu6z4gzcr2wazhb2zrl3jfxu",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 73,
+      "seconds": 0.02834149985574186
+    },
+    {
+      "operation": "pin/ls",
+      "started_at": 1388053.3110925,
+      "content_bytes": null,
+      "cid": "bafkreicuwksuc2agij5wha3pqf7i5av6u3fu6z4gzcr2wazhb2zrl3jfxu",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 104,
+      "pin_confirmed": true,
+      "seconds": 0.011945199919864535
+    },
+    {
+      "operation": "block/put",
+      "started_at": 1388053.373414,
+      "content_bytes": 1984,
+      "cid": "bafkreid65mjb6o6jnxs5lgftepbjdheuv4p54kj3ghpo6yaqf5t3uqgbzi",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 82,
+      "integrity_verified": true,
+      "seconds": 0.017300199950113893
+    },
+    {
+      "operation": "pin/add",
+      "started_at": 1388053.3915832,
+      "content_bytes": null,
+      "cid": "bafkreid65mjb6o6jnxs5lgftepbjdheuv4p54kj3ghpo6yaqf5t3uqgbzi",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 73,
+      "seconds": 0.014484499813988805
+    },
+    {
+      "operation": "pin/ls",
+      "started_at": 1388053.4069314,
+      "content_bytes": null,
+      "cid": "bafkreid65mjb6o6jnxs5lgftepbjdheuv4p54kj3ghpo6yaqf5t3uqgbzi",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 104,
+      "pin_confirmed": true,
+      "seconds": 0.012042699847370386
+    },
+    {
+      "operation": "block/put",
+      "started_at": 1388053.4746831,
+      "content_bytes": 1984,
+      "cid": "bafkreie4zakw3se3ctkf4ozesa7sltq7x2p7hd2g6rw6norpdgpvuzrfbi",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 82,
+      "integrity_verified": true,
+      "seconds": 0.011914500035345554
+    },
+    {
+      "operation": "pin/add",
+      "started_at": 1388053.4875295,
+      "content_bytes": null,
+      "cid": "bafkreie4zakw3se3ctkf4ozesa7sltq7x2p7hd2g6rw6norpdgpvuzrfbi",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 73,
+      "seconds": 0.014225500170141459
+    },
+    {
+      "operation": "pin/ls",
+      "started_at": 1388053.5026336,
+      "content_bytes": null,
+      "cid": "bafkreie4zakw3se3ctkf4ozesa7sltq7x2p7hd2g6rw6norpdgpvuzrfbi",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 104,
+      "pin_confirmed": true,
+      "seconds": 0.012646300019696355
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1388053.5885647,
+      "content_bytes": 1984,
+      "cid": "bafkreic6uulggfxxuc7pkl35omc5nkpkzn6kavturtiywhbbvlsf6dweuy",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 1984,
+      "integrity_verified": true,
+      "seconds": 0.0071000000461936
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1388053.6154185,
+      "content_bytes": 1984,
+      "cid": "bafkreiavubjazhyax3rocwqz7eljkmw3f5savmvabf5lb2uj4mo3t5ksc4",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 1984,
+      "integrity_verified": true,
+      "seconds": 0.01177249988541007
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1388053.6470056,
+      "content_bytes": 1984,
+      "cid": "bafkreigfkzw7m6ak7eo4u5rtnptwva4m4j7yahalvrlpqa4j2gtoo7nh5u",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 1984,
+      "integrity_verified": true,
+      "seconds": 0.01173890009522438
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1388053.6785008,
+      "content_bytes": 1984,
+      "cid": "bafkreicuwksuc2agij5wha3pqf7i5av6u3fu6z4gzcr2wazhb2zrl3jfxu",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 1984,
+      "integrity_verified": true,
+      "seconds": 0.01378490007482469
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1388053.7145243,
+      "content_bytes": 1984,
+      "cid": "bafkreid65mjb6o6jnxs5lgftepbjdheuv4p54kj3ghpo6yaqf5t3uqgbzi",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 1984,
+      "integrity_verified": true,
+      "seconds": 0.023800699971616268
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1388053.7582358,
+      "content_bytes": 1984,
+      "cid": "bafkreie4zakw3se3ctkf4ozesa7sltq7x2p7hd2g6rw6norpdgpvuzrfbi",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 1984,
+      "integrity_verified": true,
+      "seconds": 0.012702299980446696
+    },
+    {
+      "operation": "block/put",
+      "started_at": 1388054.8860423,
+      "content_bytes": 2044,
+      "cid": "bafkreigctm5vqersla2lrufnf4gotddy6o73wb2risahsk27nkv4b7zivm",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 82,
+      "integrity_verified": true,
+      "seconds": 0.017052500043064356
+    },
+    {
+      "operation": "pin/add",
+      "started_at": 1388054.9039576,
+      "content_bytes": null,
+      "cid": "bafkreigctm5vqersla2lrufnf4gotddy6o73wb2risahsk27nkv4b7zivm",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 73,
+      "seconds": 0.014755599899217486
+    },
+    {
+      "operation": "pin/ls",
+      "started_at": 1388054.9195524,
+      "content_bytes": null,
+      "cid": "bafkreigctm5vqersla2lrufnf4gotddy6o73wb2risahsk27nkv4b7zivm",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 104,
+      "pin_confirmed": true,
+      "seconds": 0.011649899883195758
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1388054.995195,
+      "content_bytes": 2044,
+      "cid": "bafkreigctm5vqersla2lrufnf4gotddy6o73wb2risahsk27nkv4b7zivm",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 2044,
+      "integrity_verified": true,
+      "seconds": 0.015631499933078885
+    },
+    {
+      "operation": "block/put",
+      "started_at": 1388054.9983392,
+      "content_bytes": 2044,
+      "cid": "bafkreibj5xrafsu6wrwszic2jz6wxpct2gcbyvcxvdx3phliweabahqwla",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 82,
+      "integrity_verified": true,
+      "seconds": 0.016047400189563632
+    },
+    {
+      "operation": "pin/add",
+      "started_at": 1388055.0158901,
+      "content_bytes": null,
+      "cid": "bafkreibj5xrafsu6wrwszic2jz6wxpct2gcbyvcxvdx3phliweabahqwla",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 73,
+      "seconds": 0.011386799858883023
+    },
+    {
+      "operation": "pin/ls",
+      "started_at": 1388055.0282575,
+      "content_bytes": null,
+      "cid": "bafkreibj5xrafsu6wrwszic2jz6wxpct2gcbyvcxvdx3phliweabahqwla",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 104,
+      "pin_confirmed": true,
+      "seconds": 0.013894299976527691
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1388055.0311408,
+      "content_bytes": 1984,
+      "cid": "bafkreic6uulggfxxuc7pkl35omc5nkpkzn6kavturtiywhbbvlsf6dweuy",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 1984,
+      "integrity_verified": true,
+      "seconds": 0.011310999980196357
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1388055.1114843,
+      "content_bytes": 2044,
+      "cid": "bafkreibj5xrafsu6wrwszic2jz6wxpct2gcbyvcxvdx3phliweabahqwla",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 2044,
+      "integrity_verified": true,
+      "seconds": 0.010232199914753437
+    },
+    {
+      "operation": "block/put",
+      "started_at": 1388055.1147992,
+      "content_bytes": 2044,
+      "cid": "bafkreibovhc6vqhfou3ztcmg747ptmpemj2oh67uvlgh3to72rwr63njxy",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 82,
+      "integrity_verified": true,
+      "seconds": 0.025489899795502424
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1388055.1397707,
+      "content_bytes": 1984,
+      "cid": "bafkreiavubjazhyax3rocwqz7eljkmw3f5savmvabf5lb2uj4mo3t5ksc4",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 1984,
+      "integrity_verified": true,
+      "seconds": 0.0018615000881254673
+    },
+    {
+      "operation": "pin/add",
+      "started_at": 1388055.1411187,
+      "content_bytes": null,
+      "cid": "bafkreibovhc6vqhfou3ztcmg747ptmpemj2oh67uvlgh3to72rwr63njxy",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 73,
+      "seconds": 0.014067700132727623
+    },
+    {
+      "operation": "pin/ls",
+      "started_at": 1388055.1559755,
+      "content_bytes": null,
+      "cid": "bafkreibovhc6vqhfou3ztcmg747ptmpemj2oh67uvlgh3to72rwr63njxy",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 104,
+      "pin_confirmed": true,
+      "seconds": 0.012447400018572807
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1388055.2343254,
+      "content_bytes": 2044,
+      "cid": "bafkreibovhc6vqhfou3ztcmg747ptmpemj2oh67uvlgh3to72rwr63njxy",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 2044,
+      "integrity_verified": true,
+      "seconds": 0.014086199924349785
+    },
+    {
+      "operation": "block/put",
+      "started_at": 1388055.2378548,
+      "content_bytes": 2044,
+      "cid": "bafkreidom32bof7sg5ohr7alzkjhn4dx7hczmwtyx6bcy2lhck62mmea2y",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 82,
+      "integrity_verified": true,
+      "seconds": 0.01418370008468628
+    },
+    {
+      "operation": "pin/add",
+      "started_at": 1388055.2537401,
+      "content_bytes": null,
+      "cid": "bafkreidom32bof7sg5ohr7alzkjhn4dx7hczmwtyx6bcy2lhck62mmea2y",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 73,
+      "seconds": 0.011895400006324053
+    },
+    {
+      "operation": "pin/ls",
+      "started_at": 1388055.2664129,
+      "content_bytes": null,
+      "cid": "bafkreidom32bof7sg5ohr7alzkjhn4dx7hczmwtyx6bcy2lhck62mmea2y",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 104,
+      "pin_confirmed": true,
+      "seconds": 0.0020179999992251396
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1388055.2674994,
+      "content_bytes": 1984,
+      "cid": "bafkreigfkzw7m6ak7eo4u5rtnptwva4m4j7yahalvrlpqa4j2gtoo7nh5u",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 1984,
+      "integrity_verified": true,
+      "seconds": 0.0016709000337868929
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1388055.3380032,
+      "content_bytes": 2044,
+      "cid": "bafkreidom32bof7sg5ohr7alzkjhn4dx7hczmwtyx6bcy2lhck62mmea2y",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 2044,
+      "integrity_verified": true,
+      "seconds": 0.021724299993366003
+    },
+    {
+      "operation": "block/put",
+      "started_at": 1388055.3419605,
+      "content_bytes": 2044,
+      "cid": "bafkreiexgpbpgfjobjkzx3bjdx7jdwv2bdhshoec3jqwvleivyoclmkizy",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 82,
+      "integrity_verified": true,
+      "seconds": 0.02163750003091991
+    },
+    {
+      "operation": "pin/add",
+      "started_at": 1388055.3653761,
+      "content_bytes": null,
+      "cid": "bafkreiexgpbpgfjobjkzx3bjdx7jdwv2bdhshoec3jqwvleivyoclmkizy",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 73,
+      "seconds": 0.013987499987706542
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1388055.3791848,
+      "content_bytes": 1984,
+      "cid": "bafkreicuwksuc2agij5wha3pqf7i5av6u3fu6z4gzcr2wazhb2zrl3jfxu",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 1984,
+      "integrity_verified": true,
+      "seconds": 0.012373300036415458
+    },
+    {
+      "operation": "pin/ls",
+      "started_at": 1388055.3802702,
+      "content_bytes": null,
+      "cid": "bafkreiexgpbpgfjobjkzx3bjdx7jdwv2bdhshoec3jqwvleivyoclmkizy",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 104,
+      "pin_confirmed": true,
+      "seconds": 0.027078599901869893
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1388055.469813,
+      "content_bytes": 2044,
+      "cid": "bafkreiexgpbpgfjobjkzx3bjdx7jdwv2bdhshoec3jqwvleivyoclmkizy",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 2044,
+      "integrity_verified": true,
+      "seconds": 0.01760450005531311
+    },
+    {
+      "operation": "block/put",
+      "started_at": 1388055.4733288,
+      "content_bytes": 2044,
+      "cid": "bafkreiflfg6zwm7eqmchzopxt57dkij5syyudlaezztz5nzgchubvuyd5y",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 82,
+      "integrity_verified": true,
+      "seconds": 0.017578799976035953
+    },
+    {
+      "operation": "pin/add",
+      "started_at": 1388055.4918881,
+      "content_bytes": null,
+      "cid": "bafkreiflfg6zwm7eqmchzopxt57dkij5syyudlaezztz5nzgchubvuyd5y",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 73,
+      "seconds": 0.011173199862241745
+    },
+    {
+      "operation": "pin/ls",
+      "started_at": 1388055.5038409,
+      "content_bytes": null,
+      "cid": "bafkreiflfg6zwm7eqmchzopxt57dkij5syyudlaezztz5nzgchubvuyd5y",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 104,
+      "pin_confirmed": true,
+      "seconds": 0.014381200075149536
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1388055.5059635,
+      "content_bytes": 1984,
+      "cid": "bafkreid65mjb6o6jnxs5lgftepbjdheuv4p54kj3ghpo6yaqf5t3uqgbzi",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 1984,
+      "integrity_verified": true,
+      "seconds": 0.012483000056818128
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1388055.5814056,
+      "content_bytes": 2044,
+      "cid": "bafkreiflfg6zwm7eqmchzopxt57dkij5syyudlaezztz5nzgchubvuyd5y",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 2044,
+      "integrity_verified": true,
+      "seconds": 0.015968099934980273
+    },
+    {
+      "operation": "block/get",
+      "started_at": 1388055.6155633,
+      "content_bytes": 1984,
+      "cid": "bafkreie4zakw3se3ctkf4ozesa7sltq7x2p7hd2g6rw6norpdgpvuzrfbi",
+      "success": true,
+      "scope": "single native local Kubo service; no inter-peer or Internet latency",
+      "response_bytes": 1984,
+      "integrity_verified": true,
+      "seconds": 0.013782999943941832
+    }
+  ],
+  "fixture_notice": "SYNTHETIC EXPORT ROUTE TEST; not an experimental execution or feasible workload claim"
+}

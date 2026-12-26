@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "architecture": "SYNTHETIC",
+  "experimental_path": "CHECK",
+  "run_id": "logical-one",
+  "trial_id": "logical-one",
+  "observation_class": "DEVELOPMENT_ONLY",
+  "trial_kind": "readiness",
+  "source_sha256": "00af59cf497785d8baba95ee3df49645fb59c37addacc2e587462f7fa35325da",
+  "configuration_sha256": "d30d18226779d5e55722f52f99aca354eb03bb9cee6366b561fd890887efd772",
+  "profile": "synthetic",
+  "successful_attempt": "attempt-002",
+  "independent_trial_id": "logical-one"
+}

@@ -1,0 +1,23 @@
+{
+  "observation_class": "DEVELOPMENT_ONLY",
+  "attempts": [
+    {
+      "attempt": 1,
+      "status": "FAILED",
+      "scope": "record-check harness",
+      "reason": "Compared raw bytes with JSON hexadecimal hash strings; serialization normalization corrected."
+    },
+    {
+      "attempt": 2,
+      "status": "FAILED",
+      "scope": "bookkeeping harness",
+      "reason": "Windows restricted temporary-directory permissions; moved synthetic evidence into explicit workspace archive path."
+    },
+    {
+      "attempt": 3,
+      "status": "PASS",
+      "reference": "readiness_checks.json"
+    }
+  ],
+  "protocol_experiments_repeated_for_harness_corrections": false
+}

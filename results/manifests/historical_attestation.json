@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "no_new_proof": true,
+  "current_application_hardware_attested": false,
+  "records": [
+    {
+      "metric": "proof_bytes",
+      "value": 356,
+      "unit": "bytes",
+      "observation_class": "HISTORICAL_ARTIFACT",
+      "source": "zkp_attestation/artifacts/za3/wrap_recovered/proof.evm.bin",
+      "sha256": "3e7d412dc922933f29c8b69dda0ad533db808f78a69b2db3a84b0e30124abe1e"
+    },
+    {
+      "metric": "journal_bytes",
+      "value": 1152,
+      "unit": "bytes",
+      "observation_class": "HISTORICAL_ARTIFACT",
+      "source": "zkp_attestation/artifacts/za3/wrap_recovered/journal.abi",
+      "sha256": "d6f21bf05343cff1d3ea5f7043bd113d653a59ddda0ba810d258821a5b2ac5f1"
+    },
+    {
+      "metric": "SDK_verification_seconds",
+      "value": 0.381631934,
+      "unit": "seconds",
+      "observation_class": "HISTORICAL",
+      "source": "zkp_attestation\\logs\\za3\\verify_wrapped.stdout.txt",
+      "sha256": "be5358a27664cd6e90fbe95adc3b4adc4449eeae060cdf1dd03ec46c9a724066",
+      "boundary": "SDK verification only; not46.93s command wall duration or proving time"
+    },
+    {
+      "metric": "historical_full_registration_gas",
+      "value": 591842,
+      "unit": "gas",
+      "observation_class": "HISTORICAL_REPORTED_IN_ACCEPTED_SPEC",
+      "source": "docs/HDVS_BMCS_Experimental_Specification_v0.8.md",
+      "limitation": "Not new final BRSC registration; original receipt linkage retained in historical artifacts and remains a readiness provenance check."
+    },
+    {
+      "metric": "historical_registration_amortization_K1",
+      "value": "591842",
+      "unit": "gas/task",
+      "observation_class": "DERIVED_FROM_HISTORICAL_REPORTED_GAS",
+      "source": "docs/HDVS_BMCS_Experimental_Specification_v0.8.md",
+      "K": 1
+    },
+    {
+      "metric": "historical_registration_amortization_K5",
+      "value": "591842/5",
+      "unit": "gas/task",
+      "observation_class": "DERIVED_FROM_HISTORICAL_REPORTED_GAS",
+      "source": "docs/HDVS_BMCS_Experimental_Specification_v0.8.md",
+      "K": 5
+    },
+    {
+      "metric": "historical_registration_amortization_K10",
+      "value": "295921/5",
+      "unit": "gas/task",
+      "observation_class": "DERIVED_FROM_HISTORICAL_REPORTED_GAS",
+      "source": "docs/HDVS_BMCS_Experimental_Specification_v0.8.md",
+      "K": 10
+    },
+    {
+      "metric": "historical_registration_amortization_K20",
+      "value": "295921/10",
+      "unit": "gas/task",
+      "observation_class": "DERIVED_FROM_HISTORICAL_REPORTED_GAS",
+      "source": "docs/HDVS_BMCS_Experimental_Specification_v0.8.md",
+      "K": 20
+    }
+  ]
+}

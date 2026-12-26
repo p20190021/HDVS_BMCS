@@ -1,0 +1,111 @@
+{
+  "status": "PASS_WITH_CONDITIONS",
+  "external_publication": "NOT_PERFORMED",
+  "archived_reproduction": {
+    "status": "PASS",
+    "datasets": 28,
+    "pixel_identical_PNGs": 9,
+    "original_tables_numeric_agreement": 5,
+    "report": "documentation/public_archived_verification.json"
+  },
+  "fresh_public_copy": {
+    "status": "PASS_WITH_CONDITIONS",
+    "distinct_successful_configurations": 4,
+    "selector_rows": 56,
+    "all_transaction_counts_calldata_sizes_validation_outputs_agree": true,
+    "unexplained_gas_delta_rows": 0,
+    "raw_asset": "HDVS_BMCS_public_checks.zip",
+    "separate_from_archived_statistics": true
+  },
+  "source_isolation": {
+    "status": "PASS",
+    "original_source_read_denied": true,
+    "hook_loaded": true,
+    "allowed_external_inputs": "Installed isolated Python dependencies and tool binaries only; no original implementation or measurement reads"
+  },
+  "content_audit": "documentation/content_audit.json",
+  "retained_formal_attempts": 2256,
+  "retained_separate_setup_fault_attempts": 1,
+  "retained_preceding_fresh_attempts": 1414,
+  "public_packaging_successful_attempts": 4,
+  "not_reexecuted": [
+    "Full ten-trial campaign",
+    "Fresh genuine hardware proof generation",
+    "Complete Linux application campaign"
+  ],
+  "conditions": [
+    "Existing protocol and measured implementation qualifications retained in README",
+    "One explicitly unavailable catalogue case has no executed record",
+    "Generic immutable guest build paths retained with pinned digest",
+    "Reported GC-fault signing-time precision and illustrative fee rounding differences disclosed"
+  ],
+  "resolved_packaging_failures": [
+    {
+      "case_id": "PUBLIC-KUBO-INIT",
+      "status": "RESOLVED",
+      "stage": "before any experiment",
+      "cause": "Kubo parent directory absent in clean source tree",
+      "fix": "Create ignored tools/tmp parent before init"
+    },
+    {
+      "case_id": "PUBLIC-MOCV-DOC-BINDING",
+      "status": "RESOLVED",
+      "stage": "before RunStore begin",
+      "cause": "Comparison configuration hashed an excluded internal document",
+      "fix": "Bind public config/public_profile.json"
+    },
+    {
+      "case_id": "PUBLIC-TPVV-DOC-BINDING",
+      "status": "RESOLVED",
+      "stage": "before RunStore begin",
+      "cause": "Comparison configuration hashed an excluded internal document",
+      "fix": "Bind public config/public_profile.json"
+    },
+    {
+      "case_id": "PUBLIC-TPVD-DOC-BINDING",
+      "status": "RESOLVED",
+      "stage": "before RunStore begin",
+      "cause": "Comparison configuration hashed an excluded internal document",
+      "fix": "Bind public config/public_profile.json"
+    },
+    {
+      "case_id": "PUBLIC-GAS-DECODER",
+      "status": "RESOLVED",
+      "stage": "processing completed fresh executions",
+      "cause": "Legacy selector ABI and repeated TPVDelivery constructor signature checks missing from decoder",
+      "fix": "Decode exact legacy ABI and creation-code constructor arguments; count base and derived proof checks. Reprocess existing receipts; no experiment rerun."
+    }
+  ],
+  "clean_distribution_check": {
+    "status": "PASS",
+    "clean_bundle_generated_outputs_initially_absent": true,
+    "original_and_prepared_working_source_access_denied": true,
+    "external_read_allowlist": "Installed isolated Python dependencies and tool binaries only",
+    "datasets_passed": 28,
+    "pixel_identical_figures": 9,
+    "original_table_numeric_comparisons_passed": 5,
+    "core_source_files_compared_to_final_tree": 142,
+    "core_source_unchanged": true,
+    "frozen_workloads_seeds_statistics_unchanged": true,
+    "post_check_additions": "Historical hardware drivers and subcase inventory, documentation, public authority digest metadata; none changes the checked main processing/application implementations",
+    "experiments_rerun_in_bundle_check": 0,
+    "additional_comparison_reference_and_native_source_files_compared": 200
+  },
+  "hardware_functional_subcases": 28,
+  "restored_hardware_drivers": 6,
+  "release_cleanup": {
+    "status": "PASS",
+    "scope": "Tracking/documentation/release packaging only",
+    "protected_execution_and_processing_files_unchanged": 929,
+    "experimental_records_and_archives_unchanged": true,
+    "experiments_rerun": 0,
+    "archived_figure_table_reproduction_rerun": false,
+    "reason_not_rerun": "All validation/processing implementations, seeds, configuration catalogues, original evidence and comparison references are unchanged. Only README, duplicate reports/plots and release packaging changed.",
+    "superseded_or_generated_files_local_only": 19,
+    "historical_compatibility_tree": "Retained: old-ABI MOCV/TPV-V core, relative contract/config/verifier inputs and version-specific test context; no additional historical implementation directories exist",
+    "optional_complete_zip": "Retained locally as the preceding verified snapshot; excluded from public release assets/checksums; explicit --bundle refresh only",
+    "public_assets_manifest": "data/assets.json",
+    "local_fetch_check": "PASS: existing CLI verified all three separate archives without the optional complete ZIP",
+    "planned_git_file_visibility_check": "PASS: no required included file ignored; no local-only/archive/cache file exposed"
+  }
+}

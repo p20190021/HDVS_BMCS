@@ -1,0 +1,162 @@
+{
+  "status": "PASS_WITH_CONDITIONS",
+  "modified_existing_source_files": [
+    "contracts/TSSC.sol",
+    "experiments/baselines/hdvs_batch/candidate/TSSC.sol",
+    "experiments/baselines/hdvs_batch/run_hdvs.py",
+    "src/protocol/evidence_workflow.py"
+  ],
+  "BRSC_TaskTypes_and_other_Solidity_unchanged": true,
+  "only_submitBatchData_changed_in_TSSC": true,
+  "storage_layouts_identical": true,
+  "shared_helper_byte_identical_in_legacy_isolation": true,
+  "shared_helper_sha256": "000c326ba47bfa95a72b01da1fa2dffe6e6e563a180e30313408f3abed240055",
+  "production_Test_D": {
+    "before_collection_rejected": true,
+    "CID_replacement_rejected": true,
+    "cross_batch_duplicate_rejected": true,
+    "invalid_signature_rejected": true,
+    "empty_batch_rejected": true,
+    "partial_registration_not_complete_at_freeze": true,
+    "after_freeze_submission_rejected": true
+  },
+  "comparison_Test_D": {
+    "CID_replacement_rejected": true,
+    "cross_batch_duplicate_rejected": true,
+    "invalid_signature_rejected": true,
+    "logical_revert_propagates_without_successful_splitting": true,
+    "empty_batch_rejected": true,
+    "partial_registration_not_complete_at_freeze": true,
+    "after_freeze_submission_rejected": true,
+    "before_collection_rejected_retained_prestate": true
+  },
+  "aggregate_CID_storage_writes_per_B_transaction": [
+    1,
+    0
+  ],
+  "results": [
+    {
+      "implementation": "production",
+      "case": "A",
+      "batch_sizes": [
+        6
+      ],
+      "transaction_count": 1,
+      "estimated_gas": [
+        1000081
+      ],
+      "actual_gas_per_tx": [
+        987457
+      ],
+      "total_gas": 987457,
+      "calldata_bytes": 2084,
+      "registration_elapsed_ms": 490.7284,
+      "functional_budget": 12000000
+    },
+    {
+      "implementation": "production",
+      "case": "B",
+      "batch_sizes": [
+        3,
+        3
+      ],
+      "transaction_count": 2,
+      "estimated_gas": [
+        540590,
+        515085
+      ],
+      "actual_gas_per_tx": [
+        534278,
+        508773
+      ],
+      "total_gas": 1043051,
+      "calldata_bytes": 2248,
+      "registration_elapsed_ms": 722.3634,
+      "functional_budget": 12000000
+    },
+    {
+      "implementation": "production",
+      "case": "C",
+      "batch_sizes": [
+        3,
+        3
+      ],
+      "transaction_count": 2,
+      "estimated_gas": [
+        540616,
+        514993
+      ],
+      "actual_gas_per_tx": [
+        534304,
+        508681
+      ],
+      "total_gas": 1042985,
+      "calldata_bytes": 2248,
+      "registration_elapsed_ms": 841.2923,
+      "functional_budget": 680598
+    },
+    {
+      "implementation": "comparison",
+      "case": "A",
+      "batch_sizes": [
+        6
+      ],
+      "transaction_count": 1,
+      "estimated_gas": [
+        1000149
+      ],
+      "actual_gas_per_tx": [
+        987525
+      ],
+      "total_gas": 987525,
+      "calldata_bytes": 2084,
+      "registration_elapsed_ms": 490.9265,
+      "functional_budget": 16777216
+    },
+    {
+      "implementation": "comparison",
+      "case": "B",
+      "batch_sizes": [
+        3,
+        3
+      ],
+      "transaction_count": 2,
+      "estimated_gas": [
+        540612,
+        515083
+      ],
+      "actual_gas_per_tx": [
+        534300,
+        508771
+      ],
+      "total_gas": 1043071,
+      "calldata_bytes": 2248,
+      "registration_elapsed_ms": 799.4352,
+      "functional_budget": 16777216
+    },
+    {
+      "implementation": "comparison",
+      "case": "C",
+      "batch_sizes": [
+        3,
+        3
+      ],
+      "transaction_count": 2,
+      "estimated_gas": [
+        540636,
+        515039
+      ],
+      "actual_gas_per_tx": [
+        534324,
+        508727
+      ],
+      "total_gas": 1043051,
+      "calldata_bytes": 2248,
+      "registration_elapsed_ms": 854.8457,
+      "functional_budget": 680627
+    }
+  ],
+  "historical_Phase4_6C_records_byte_identical": true,
+  "scope": "New functional submission tests only; existing comparative workbooks/results not repeated or modified",
+  "timing_note": "Registration elapsed includes live estimation; TestB also includes rollback-only TestD diagnostics. Receipt latency remains separate and derives from canonical RPC records. Two final timing-only metadata fields do not change the tested split policy."
+}

@@ -1,0 +1,18 @@
+{
+  "researcher_approved": true,
+  "scope": "RQ3 only: 280 scalability, 28 actual cap confirmations, 70 tasks/1400 epochs; 35 catalog warmups",
+  "authorization_source": "local-home/.codex/attachments/bfe9aa90-55a8-4020-9bdb-d2adac90b2b8/Pasted text.txt",
+  "experiments": [
+    "RQ3-scalability",
+    "RQ3-reference-confirmations",
+    "RQ3-adjudication-HDVS",
+    "RQ3-adjudication-references"
+  ],
+  "catalog_sha256": "99bc02fb0f3b36f5936d751e6191d2b58aefc010faa5ee4a3a257f049e492439",
+  "freeze_sha256": "b89f4179776b0fa6ba9ce74983169853d544d11d6f6fdb954251da6ac67d04d3",
+  "runner_source_sha256": "1ac760aba3ada77927640d69c91fc13afc05c1100a2a105accb2f58d63246b05",
+  "accepted_RQ1_summary_sha256": "970d9e1107d56ece74b943a686790ac243f28dec5e0061454f6bbb0bbe1a5f8c",
+  "accepted_RQ1_prerequisites": 217,
+  "compiler_cache": "results\\formal\\phase4_7-v0.9\\MOCV\\MOCV\\RQ1.1-boundaries-c0-MOCV-i0\\attempt-001\\compiler",
+  "detailed_RQ2_profiling": false
+}

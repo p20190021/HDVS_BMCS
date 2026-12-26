@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "policy": "Public bindings point to safe release bytes; original digests explicitly retained, not silently replaced",
+  "reference_updates": [],
+  "public_profile_sha256": "6bff17e15318661de93c1c072e167ff9146ff3bea127d0e8cfcbedebfa76f3b5"
+}

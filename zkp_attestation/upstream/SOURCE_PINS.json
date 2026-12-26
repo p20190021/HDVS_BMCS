@@ -1,0 +1,21 @@
+{
+  "primary": {
+    "url": "https://github.com/automata-network/aws-nitro-enclave-attestation",
+    "revision": "65c4a4233029ea3bbe16110a80731fcfd47cf300",
+    "role": "current source analysis and proposed ZA1"
+  },
+  "tutorial": {
+    "url": "https://github.com/sparsity-xyz/zkp-tee-tutorial",
+    "revision": "33117da00d8cbfbab5df3ebac1df3ffeb73354c7"
+  },
+  "historical_automata": {
+    "url": "https://github.com/automata-network/aws-nitro-enclave-attestation",
+    "revision": "26c90565cb009e6539643a0956f9502a12ade672",
+    "role": "v5 proof compatibility candidate; VK derivation pending"
+  },
+  "sp1_contracts": {
+    "url": "https://github.com/succinctlabs/sp1-contracts",
+    "revision": "d3629729c3216eb51bd4859d027a8eb729399fa4"
+  },
+  "rule": "Future runs must check exact revisions; do not build floating main."
+}

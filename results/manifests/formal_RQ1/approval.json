@@ -1,0 +1,24 @@
+{
+  "researcher_approved": true,
+  "scope": "RQ1 only",
+  "authorization_source": "local-home\\.codex\\attachments\\1e1e3890-971e-4683-9261-18d973b3d4dd\\Pasted text.txt",
+  "experiments": [
+    "RQ1.1-boundaries"
+  ],
+  "catalog_sha256": "99bc02fb0f3b36f5936d751e6191d2b58aefc010faa5ee4a3a257f049e492439",
+  "freeze_sha256": "b89f4179776b0fa6ba9ce74983169853d544d11d6f6fdb954251da6ac67d04d3",
+  "runner_source_sha256": "5f76b4796b6958ab45dac68d3c962314e571c3cebbcfae84ec76536ed9be145c",
+  "fixture_correction_authorization": "archive/source_changes/formal_RQ1/fixture_correction/researcher_approval.json",
+  "authorized_retry_trial_ids": [
+    "RQ1.1-boundaries-c13-HDVS-M-i0",
+    "RQ1.1-boundaries-c16-HDVS-M-i0"
+  ],
+  "freeze_exception": {
+    "path": "experiments/baselines/shared/fixture.py",
+    "original_sha256": "9b5b8158ab144dbec4be20d697be2e8f04da7f02406135a5d9a13aa08c7b72f7",
+    "updated_sha256": "c3df1daecbd2aad849df32d7cb24ea1e7fbaea2989e1a8cb6b4b5e78ed96a381",
+    "authorization": "Researcher final RQ1 completion prompt: exact interval correction only",
+    "original_freeze_sha256": "078ced73874ba11b14ba7ecf334b379d28b983038ee46b2b0b0482a256a836fd"
+  },
+  "final_completion_authorization": "Latest researcher prompt authorizes only the exact fixture correction, two retries, analysis and E1/E2 figures."
+}

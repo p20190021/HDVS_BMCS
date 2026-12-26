@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{3.5pt}
+\caption{Measured key-establishment overhead (medians of ten setups).}
+\label{tab:rq2-setup}
+\begin{tabular}{rrrrrrr}
+\hline
+$N_{RP}$ & $N_S$ & Gas ($\times10^6$) & Transactions & Object (B) & Retrieved (B) & Calldata (B) \\
+\hline
+6 & 1 & 4.219698 & 10 & 10,592 & 95,328 & 4,424 \\
+30 & 1 & 16.191928 & 34 & 51,296 & 1,692,768 & 16,808 \\
+6 & 5 & 6.494160 & 14 & 24,032 & 312,416 & 6,360 \\
+\hline
+\end{tabular}
+\par\smallskip\begin{minipage}{0.98\textwidth}\small
+Gas includes mixed-purpose publisher/subscriber admission and DH registration and dedicated enclave DH authentication, group-information/commitment and activation transactions; neither category isolates cryptographic gas. Service registration and task creation are excluded. Object size is one group-information object. Retrieved bytes are application payload over recipients, not network traffic. Independently calculated medians need not add. E3(d) uses one actual setup (16,191,910 gas), not this table\textquotesingle s median.
+\end{minipage}
+\end{table*}

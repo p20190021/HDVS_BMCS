@@ -1,0 +1,26 @@
+{
+  "status": "PASS_WITH_LIMITATIONS",
+  "QuaEva_reexecuted": false,
+  "common_benchmarks_reexecuted": false,
+  "both_architectures_numerically_identical": true,
+  "both_original_hashes_identical": true,
+  "HDVS_NS1_and_NS2_one_aggregate_retrieval_per_subscriber": true,
+  "all_publisher_signatures_onchain": true,
+  "no_individual_subscriber_commitment_reads": true,
+  "no_subscriber_signature_reverification": true,
+  "no_subscriber_commitment_checks": true,
+  "independent_enclave_verification_completed_each_task": true,
+  "enclave_TMK_unavailable": true,
+  "modified_ciphertext_rejected": true,
+  "NS2_concurrent_flow_overlap_ms": 27.7156,
+  "workbook_original_rows_preserved": true,
+  "actual_receipt_gas_calldata_checked": true,
+  "workbook_cell_roundtrip": "PASS",
+  "raw_rows": 768,
+  "not_claimed": [
+    "hardware TEE execution",
+    "parallel Python CPU execution",
+    "public-chain or Internet IPFS latency",
+    "formal repeated-trial comparison"
+  ]
+}

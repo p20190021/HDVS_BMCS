@@ -1,0 +1,13 @@
+trial_id,participant_index,task_scenario,reward_wei_exact_text,source_record_reference
+RQ1.3-financial-E2-c0-HDVS-i0,1,honest,2407500,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS\RQ1.3-financial-E2-c0-HDVS-i0\attempt-001\financial_audit.json
+RQ1.3-financial-E2-c0-HDVS-i0,2,honest,2407500,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS\RQ1.3-financial-E2-c0-HDVS-i0\attempt-001\financial_audit.json
+RQ1.3-financial-E2-c0-HDVS-i0,3,honest,2362500,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS\RQ1.3-financial-E2-c0-HDVS-i0\attempt-001\financial_audit.json
+RQ1.3-financial-E2-c0-HDVS-i0,4,honest,2430000,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS\RQ1.3-financial-E2-c0-HDVS-i0\attempt-001\financial_audit.json
+RQ1.3-financial-E2-c0-HDVS-i0,5,honest,1507500,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS\RQ1.3-financial-E2-c0-HDVS-i0\attempt-001\financial_audit.json
+RQ1.3-financial-E2-c0-HDVS-i0,6,honest,900000,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS\RQ1.3-financial-E2-c0-HDVS-i0\attempt-001\financial_audit.json
+RQ1.3-financial-E2-c1-HDVS-i0,1,corrected,2640000,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS\RQ1.3-financial-E2-c1-HDVS-i0\attempt-001\financial_audit.json
+RQ1.3-financial-E2-c1-HDVS-i0,2,corrected,2640000,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS\RQ1.3-financial-E2-c1-HDVS-i0\attempt-001\financial_audit.json
+RQ1.3-financial-E2-c1-HDVS-i0,3,corrected,2600000,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS\RQ1.3-financial-E2-c1-HDVS-i0\attempt-001\financial_audit.json
+RQ1.3-financial-E2-c1-HDVS-i0,4,corrected,2660000,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS\RQ1.3-financial-E2-c1-HDVS-i0\attempt-001\financial_audit.json
+RQ1.3-financial-E2-c1-HDVS-i0,5,corrected,1840000,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS\RQ1.3-financial-E2-c1-HDVS-i0\attempt-001\financial_audit.json
+RQ1.3-financial-E2-c1-HDVS-i0,6,corrected,1300000,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS\RQ1.3-financial-E2-c1-HDVS-i0\attempt-001\financial_audit.json

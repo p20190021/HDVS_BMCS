@@ -1,0 +1,347 @@
+{
+  "status": "PASS",
+  "classification": "Preserved-record reproduction; not fresh experimental execution",
+  "datasets": {
+    "RQ1/E1a_Numerical.csv": {
+      "status": "PASS",
+      "rows": 48,
+      "numeric_cells_compared": 240,
+      "differences": []
+    },
+    "RQ1/E1b_Recall.csv": {
+      "status": "PASS",
+      "rows": 11,
+      "numeric_cells_compared": 74,
+      "differences": []
+    },
+    "RQ1/E1c_FPR.csv": {
+      "status": "PASS",
+      "rows": 11,
+      "numeric_cells_compared": 77,
+      "differences": []
+    },
+    "RQ1/E2a_Liability.csv": {
+      "status": "PASS",
+      "rows": 6,
+      "numeric_cells_compared": 42,
+      "differences": []
+    },
+    "RQ1/E2b_Rewards.csv": {
+      "status": "PASS",
+      "rows": 12,
+      "numeric_cells_compared": 24,
+      "differences": []
+    },
+    "RQ2/E3a_Publishers.csv": {
+      "status": "PASS",
+      "rows": 15,
+      "numeric_cells_compared": 75,
+      "differences": []
+    },
+    "RQ2/E3b_Subscribers.csv": {
+      "status": "PASS",
+      "rows": 15,
+      "numeric_cells_compared": 75,
+      "differences": []
+    },
+    "RQ2/E3c_Evidence.csv": {
+      "status": "PASS",
+      "rows": 9,
+      "numeric_cells_compared": 54,
+      "differences": []
+    },
+    "RQ2/E3d_Setup_Gas.csv": {
+      "status": "PASS",
+      "rows": 5,
+      "numeric_cells_compared": 20,
+      "differences": []
+    },
+    "RQ2/E3d_Setup_Recovery_Gas.csv": {
+      "status": "PASS",
+      "rows": 17,
+      "numeric_cells_compared": 170,
+      "differences": []
+    },
+    "RQ3/Authentication_Increments.csv": {
+      "status": "PASS",
+      "rows": 7,
+      "numeric_cells_compared": 49,
+      "differences": []
+    },
+    "RQ3/E4_Gas_Summary.csv": {
+      "status": "PASS",
+      "rows": 21,
+      "numeric_cells_compared": 315,
+      "differences": []
+    },
+    "RQ3/E4_Measured_Gas_Inputs.csv": {
+      "status": "PASS",
+      "rows": 140,
+      "numeric_cells_compared": 560,
+      "differences": []
+    },
+    "RQ3/E4_Primary_Intervals.csv": {
+      "status": "PASS",
+      "rows": 210,
+      "numeric_cells_compared": 1260,
+      "differences": []
+    },
+    "RQ3/E4_Time_Summary.csv": {
+      "status": "PASS",
+      "rows": 21,
+      "numeric_cells_compared": 147,
+      "differences": []
+    },
+    "RQ3/E5_Component_Trials.csv": {
+      "status": "PASS",
+      "rows": 20,
+      "numeric_cells_compared": 80,
+      "differences": []
+    },
+    "RQ3/E5_Components.csv": {
+      "status": "PASS",
+      "rows": 3,
+      "numeric_cells_compared": 15,
+      "differences": []
+    },
+    "RQ3/E5_Frequency_Summary.csv": {
+      "status": "PASS",
+      "rows": 10,
+      "numeric_cells_compared": 60,
+      "differences": []
+    },
+    "RQ3/E5_Task_Inputs.csv": {
+      "status": "PASS",
+      "rows": 50,
+      "numeric_cells_compared": 350,
+      "differences": []
+    },
+    "RQ3/Feasibility.csv": {
+      "status": "PASS",
+      "rows": 28,
+      "numeric_cells_compared": 140,
+      "differences": []
+    },
+    "RQ4/E6a_Elapsed_Stacks.csv": {
+      "status": "PASS",
+      "rows": 4,
+      "numeric_cells_compared": 24,
+      "differences": []
+    },
+    "RQ4/Epoch_Summaries.csv": {
+      "status": "PASS",
+      "rows": 23,
+      "numeric_cells_compared": 207,
+      "differences": []
+    },
+    "RQ4/Epoch_Trial_Inputs.csv": {
+      "status": "PASS",
+      "rows": 230,
+      "numeric_cells_compared": 460,
+      "differences": []
+    },
+    "RQ4/Figure_Summaries.csv": {
+      "status": "PASS",
+      "rows": 383,
+      "numeric_cells_compared": 3830,
+      "differences": []
+    },
+    "RQ4/Figure_Trial_Metrics.csv": {
+      "status": "PASS",
+      "rows": 3830,
+      "numeric_cells_compared": 15320,
+      "differences": []
+    },
+    "RQ4/HDVS_Individual_Timing.csv": {
+      "status": "PASS",
+      "rows": 150,
+      "numeric_cells_compared": 2850,
+      "differences": []
+    },
+    "RQ4/Operation_Comparison.csv": {
+      "status": "PASS",
+      "rows": 84,
+      "numeric_cells_compared": 438,
+      "differences": []
+    },
+    "RQ4/TPVD_Recipient_Timing.csv": {
+      "status": "PASS",
+      "rows": 150,
+      "numeric_cells_compared": 2400,
+      "differences": []
+    }
+  },
+  "figures": {
+    "E1_validation_correctness.png": {
+      "reference_pixels": [
+        2148,
+        624
+      ],
+      "generated_pixels": [
+        2148,
+        624
+      ],
+      "pixel_identical": true,
+      "reference_sha256": "ba67bd48d227a91efc95e39d0be3995c84b60d5a7e6302ed2ff5f44ff0b09744",
+      "generated_sha256": "ba67bd48d227a91efc95e39d0be3995c84b60d5a7e6302ed2ff5f44ff0b09744"
+    },
+    "E2_financial_accountability.png": {
+      "reference_pixels": [
+        1045,
+        450
+      ],
+      "generated_pixels": [
+        1045,
+        450
+      ],
+      "pixel_identical": true,
+      "reference_sha256": "a5b3f7cd9fe6d06f68acbcc53529c45e0431154d86d83cb90a74d442b2191687",
+      "generated_sha256": "a5b3f7cd9fe6d06f68acbcc53529c45e0431154d86d83cb90a74d442b2191687"
+    },
+    "E3_confidentiality_authentication_overhead.png": {
+      "reference_pixels": [
+        1045,
+        491
+      ],
+      "generated_pixels": [
+        1045,
+        491
+      ],
+      "pixel_identical": true,
+      "reference_sha256": "5a8151014958aedcaf2d4b5de98566c546f55949d16b4dc25d4fde9fcdb82539",
+      "generated_sha256": "5a8151014958aedcaf2d4b5de98566c546f55949d16b4dc25d4fde9fcdb82539"
+    },
+    "E3d_setup_gas_breakdown.png": {
+      "reference_pixels": [
+        1045,
+        541
+      ],
+      "generated_pixels": [
+        1045,
+        541
+      ],
+      "pixel_identical": true,
+      "reference_sha256": "7e7e6b1e115283fe7e476a00ae7cd88bf437c646923c0fdc0ce60968b14ef2c9",
+      "generated_sha256": "7e7e6b1e115283fe7e476a00ae7cd88bf437c646923c0fdc0ce60968b14ef2c9"
+    },
+    "E4_primary_validation_efficiency.png": {
+      "reference_pixels": [
+        1045,
+        450
+      ],
+      "generated_pixels": [
+        1045,
+        450
+      ],
+      "pixel_identical": true,
+      "reference_sha256": "4567a12b9d18a2a52216cb45771fb99d209ccaca51f65b5b9052a1e6f0999b61",
+      "generated_sha256": "4567a12b9d18a2a52216cb45771fb99d209ccaca51f65b5b9052a1e6f0999b61"
+    },
+    "E5_accountability_overhead.png": {
+      "reference_pixels": [
+        1045,
+        450
+      ],
+      "generated_pixels": [
+        1045,
+        450
+      ],
+      "pixel_identical": true,
+      "reference_sha256": "84f93dcb7a3357d81af56afc40f2251f19710035dc805608f860a784ac915b90",
+      "generated_sha256": "84f93dcb7a3357d81af56afc40f2251f19710035dc805608f860a784ac915b90"
+    },
+    "E6_data_utilization_scalability.png": {
+      "reference_pixels": [
+        1045,
+        450
+      ],
+      "generated_pixels": [
+        1045,
+        450
+      ],
+      "pixel_identical": true,
+      "reference_sha256": "4dfd60f17cb71e66df74585c5e0c9faaded987e99a788a717a5885a692fe7104",
+      "generated_sha256": "4dfd60f17cb71e66df74585c5e0c9faaded987e99a788a717a5885a692fe7104"
+    },
+    "E6a_processing_stages.png": {
+      "reference_pixels": [
+        1045,
+        408
+      ],
+      "generated_pixels": [
+        1045,
+        408
+      ],
+      "pixel_identical": true,
+      "reference_sha256": "70da6108221191eda82bc3a7e1983ad875ca9713eb49b39f5e6243189d85aeda",
+      "generated_sha256": "70da6108221191eda82bc3a7e1983ad875ca9713eb49b39f5e6243189d85aeda"
+    },
+    "E7_epoch_submission_scalability.png": {
+      "reference_pixels": [
+        1045,
+        450
+      ],
+      "generated_pixels": [
+        1045,
+        450
+      ],
+      "pixel_identical": true,
+      "reference_sha256": "0112717e03310f9ebe5017b7bf17879242c690c7ed90623d7a586cc029d5f2d9",
+      "generated_sha256": "0112717e03310f9ebe5017b7bf17879242c690c7ed90623d7a586cc029d5f2d9"
+    }
+  },
+  "tables": {
+    "RQ2_setup_overhead_table.tex": {
+      "generated": true,
+      "byte_identical": false,
+      "numeric_cells_agree": true
+    },
+    "RQ3_blockchain_feasibility_table.tex": {
+      "generated": true,
+      "byte_identical": true,
+      "numeric_cells_agree": true
+    },
+    "RQ4_Epoch_Feasibility.tex": {
+      "generated": true,
+      "byte_identical": true,
+      "numeric_cells_agree": true
+    },
+    "RQ4_Operation_Comparison.tex": {
+      "generated": true,
+      "byte_identical": true,
+      "numeric_cells_agree": true
+    },
+    "RQ4_Subscriber_Timing_Decomposition.tex": {
+      "generated": true,
+      "byte_identical": true,
+      "numeric_cells_agree": true
+    }
+  },
+  "evidence_integrity": {
+    "status": "PASS",
+    "archive_sha256": "ea97feb1fda2abb4007a8fb27eb5497b8167c19149a7bb695d071a1dd6c29582",
+    "retained_paths": 20716,
+    "unique_blobs": 13733,
+    "identities_checked": 2256,
+    "distinct_snapshot_source_pairs_checked": 4,
+    "formal_identities": 2177,
+    "warmup_identities": 79
+  },
+  "correctness_and_failures": {
+    "status": "PASS",
+    "selected_measured_successes": {
+      "RQ1": 1417,
+      "RQ2": 120,
+      "RQ3": 373,
+      "RQ4": 250
+    },
+    "numerical_publisher_rows_compared": 5160,
+    "financial_audits_rechecked": 3,
+    "accepted_claims": 40,
+    "independent_verifications": 40,
+    "incorrect_claims": 30,
+    "failed_attempts_retained": 20,
+    "policy": "Failed attempts and warmups remain in the evidence archive; they are not successful numerical observations."
+  },
+  "evidence_archive_sha256": "ea97feb1fda2abb4007a8fb27eb5497b8167c19149a7bb695d071a1dd6c29582"
+}

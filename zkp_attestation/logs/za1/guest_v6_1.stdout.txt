@@ -1,0 +1,48 @@
+{
+  "elf": "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v6/crates/sp1-methods/elf/sp1-verifier.elf",
+  "elf_sha256": "5e0f43c66a46442c20d094fe3afa1a6519811e0e808da868831a9cca71593413",
+  "execution_seconds": 3.360913622,
+  "input_sha256": "2e35545ebe87494d6fc8f8bdf9f92913162457b5cf1463bb739a4e49a55325c6",
+  "instruction_count": 80324639,
+  "journal": {
+    "certs": [
+      "0x641a0321a3e244efe456463195d606317ed7cdcc3c1756e09893f3c68f79bb5b",
+      "0x348cc5b001ba75f7d3733ef512463194fea6781954fd416455699d4deb361acf",
+      "0x3792fe9068de61899676dfb2f31bf64a72439cf4883d3216629d3404b727c58d",
+      "0xb3b18683c518f2c462cd0252034e6a4758c42907add1880bd29a5e0a79aed71b",
+      "0x30941d6b61e8cd57b80a6da3705ec072adaa8acb514fbfd9b54ce3393a257e4f"
+    ],
+    "moduleId": "i-07fd4cc4df935eab0-enc01915a74e6ed4aa6",
+    "nonce": "0x31323334",
+    "pcrs": [
+      {
+        "index": 3,
+        "value": {
+          "first": "0xb0c424e9f3727f78f370d4332f3e6e2bb02a288d9bc3c4697102d70744de0b06",
+          "second": "0x4366fbb3190402deeb4d144e4ab17d4f"
+        }
+      },
+      {
+        "index": 4,
+        "value": {
+          "first": "0xdcd9866c46ee2878f5fd80f955c12a8c11de276346846579d0d0779337579881",
+          "second": "0x44c96dc4c5fb708c20c04a4ee34639ab"
+        }
+      }
+    ],
+    "publicKey": "0x5075626c69634b657928343032626137353561336335346339653737643937656233663035663562383232373732326666383631653465633537623137356634636263656135613463343534643437613863316637386466343931373533623931346231313738333335636334326435653332666337323864393932613064333337333662633137336529",
+    "result": "Success",
+    "timestamp": 1723799509167,
+    "trustedCertsPrefixLen": 1,
+    "userData": "0x4175746f6d617461204d50432044656d6f"
+  },
+  "journal_length": 1152,
+  "journal_sha256": "d6f21bf05343cff1d3ea5f7043bd113d653a59ddda0ba810d258821a5b2ac5f1",
+  "mode": "LightProver execution/setup only",
+  "program_vk": "0x00643c7149cf335e7ec9d3f3301e69658a7f0ef2bc7546509c257ed8809f28e1",
+  "proof_generated": false,
+  "sdk": "6.1.0",
+  "setup_seconds": 8.004757084,
+  "syscall_count": 0,
+  "zkp_authenticated_output": false
+}

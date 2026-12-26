@@ -1,0 +1,15 @@
+{
+  "command": [
+    "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/v6/release/nitro-attest-cli",
+    "debug",
+    "doc",
+    "--report",
+    "samples/attestation_1.report"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 2.012065560999986,
+  "peak_rss_tree_sum_bytes": 3432448,
+  "minimum_wsl_mem_available": 47315902464,
+  "stopped_reason": null,
+  "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+}

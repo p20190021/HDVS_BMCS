@@ -1,0 +1,297 @@
+{
+  "assessment_timestamp": "2026-11-24T12:14:28.064644+00:00",
+  "user_date": "2026-11-24",
+  "user_timezone": "Europe/Helsinki",
+  "scope": "Phase 0 only; observed process environment, not an exhaustive host inventory",
+  "workspace": {
+    "path": "local-home\\HDVS_Workspace\\HDVS_BMCS_V4E",
+    "initial_state": "Existing and empty before first write",
+    "ancestor_reparse_points": false,
+    "permissions": "ACL grants user FullControl; file creation succeeded",
+    "sync_status": "Outside named OneDrive path; no ancestor reparse points; third-party sync configuration UNCONFIRMED"
+  },
+  "cpu": {
+    "ProcessorNameString": "Intel(R) Xeon(R) Silver 4216 CPU @ 2.10GHz",
+    "VendorIdentifier": "GenuineIntel",
+    "Identifier": "Intel64 Family 6 Model 85 Stepping 7",
+    "logical_processors_visible": 64,
+    "physical_cores": "UNCONFIRMED: CIM denied; vendor specifies 16 per package, not measured total",
+    "instruction_extensions": "Vendor specification: SSE4.2, AVX, AVX2, AVX-512, AES-NI; runtime exposure UNCONFIRMED",
+    "virtualization_enabled": "UNCONFIRMED"
+  },
+  "os": {
+    "ProductName": "Windows 10 Enterprise",
+    "DisplayVersion": "24H2",
+    "CurrentBuild": "26100",
+    "UBR": 9711,
+    "EditionID": "Enterprise",
+    "process_platform": "Windows-11-10.0.26100-SP0",
+    "architecture": "AMD64",
+    "naming_note": "Registry ProductName is legacy Windows 10 Enterprise; build 26100/24H2 corresponds to Windows 11; CIM edition verification denied."
+  },
+  "powershell": "5.1.26100.9711",
+  "bios": {
+    "SystemManufacturer": "Dell Inc.",
+    "SystemProductName": "Precision 7920 Rack",
+    "BIOSVendor": "Dell Inc.",
+    "BIOSVersion": "2.14.2"
+  },
+  "memory": {
+    "load": 32,
+    "total_physical": 101602861056,
+    "available_physical": 68738334720,
+    "installed_dimm_total": "UNCONFIRMED; total_physical is OS-visible RAM"
+  },
+  "storage": {
+    "TotalSize": 1919083868160,
+    "AvailableFreeSpace": 453947576320,
+    "DriveFormat": "NTFS",
+    "devices_and_media_type": "UNCONFIRMED: Get-PhysicalDisk access denied"
+  },
+  "cim_checks": {
+    "Win32_Processor": {
+      "status": "UNCONFIRMED",
+      "reason": "Access denied "
+    },
+    "Win32_OperatingSystem": {
+      "status": "UNCONFIRMED",
+      "reason": "Access denied "
+    },
+    "Win32_ComputerSystem": {
+      "status": "UNCONFIRMED",
+      "reason": "Access denied "
+    },
+    "Win32_LogicalDisk": {
+      "status": "UNCONFIRMED",
+      "reason": "Access denied "
+    },
+    "Win32_VideoController": {
+      "status": "UNCONFIRMED",
+      "reason": "Access denied "
+    }
+  },
+  "gpu": {
+    "status": "UNCONFIRMED",
+    "reason": "Win32_VideoController access denied; no GPU dependency required"
+  },
+  "virtualization": {
+    "wsl_status": {
+      "status": "UNCONFIRMED",
+      "output": "Access is denied. \r\nError code: Wsl/EnumerateDistros/Service/E_ACCESSDENIED\r\n"
+    },
+    "wsl_distributions": {
+      "status": "UNCONFIRMED",
+      "output": "Access is denied. \r\nError code: Wsl/EnumerateDistros/Service/E_ACCESSDENIED\r\n"
+    },
+    "services": [
+      {
+        "Name": "vmcompute",
+        "Status": "Stopped"
+      },
+      {
+        "Name": "WslService",
+        "Status": "Running"
+      }
+    ],
+    "hyper_v_feature": "UNCONFIRMED; no elevation/feature configuration attempted",
+    "memory_limits": "UNCONFIRMED; no VM established"
+  },
+  "tools": {
+    "python": {
+      "path": "C:\\ProgramData\\Anaconda3\\python.EXE",
+      "status": "FOUND_ON_PATH",
+      "version": "Python 3.12.7"
+    },
+    "py": {
+      "path": "local-home\\AppData\\Local\\Programs\\Python\\Launcher\\py.EXE",
+      "status": "FOUND_ON_PATH"
+    },
+    "pip": {
+      "path": "C:\\ProgramData\\Anaconda3\\Scripts\\pip.EXE",
+      "status": "FOUND_ON_PATH",
+      "version": "pip 24.2 from C:\\ProgramData\\Anaconda3\\Lib\\site-packages\\pip (python 3.12)"
+    },
+    "node": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "npm": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "git": {
+      "path": "C:\\Program Files\\Git\\cmd\\git.EXE",
+      "status": "FOUND_ON_PATH",
+      "version": "git version 2.53.0.windows.3"
+    },
+    "rustc": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "cargo": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "cl": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "gcc": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "g++": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "clang": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "cmake": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "make": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "ninja": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "docker": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "wsl": {
+      "path": "C:\\Windows\\system32\\wsl.EXE",
+      "status": "FOUND_ON_PATH"
+    },
+    "solc": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "forge": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "cast": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "anvil": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "hardhat": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "brownie": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "ganache": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "openssl": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "sgx_sign": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "sgx_detect": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "oesign": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "gramine-sgx": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    },
+    "gramine-direct": {
+      "path": null,
+      "status": "NOT_FOUND_ON_PATH"
+    }
+  },
+  "python": {
+    "executable": "C:\\ProgramData\\Anaconda3\\python.exe",
+    "version": "3.12.7",
+    "venv_module": true,
+    "venv_creation_tested": false,
+    "packages": {
+      "cryptography": "43.0.0",
+      "PyNaCl": "1.5.0",
+      "pycryptodome": null,
+      "numpy": "1.26.4",
+      "scipy": "1.13.1",
+      "pandas": "2.2.2",
+      "matplotlib": "3.9.2",
+      "pytest": "7.4.4",
+      "hypothesis": null,
+      "psutil": "5.9.0",
+      "web3": null,
+      "eth-brownie": null
+    }
+  },
+  "tee_registry": {
+    "status": "UNCONFIRMED",
+    "output": ""
+  },
+  "connectivity": {
+    "https://pypi.org/simple/": {
+      "method": "HEAD",
+      "outcome": "UNCONFIRMED_OR_RESTRICTED",
+      "reason": "<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+    },
+    "https://registry.npmjs.org/": {
+      "method": "HEAD",
+      "outcome": "UNCONFIRMED_OR_RESTRICTED",
+      "reason": "<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+    },
+    "https://github.com/": {
+      "method": "HEAD",
+      "outcome": "UNCONFIRMED_OR_RESTRICTED",
+      "reason": "<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+    },
+    "https://crates.io/": {
+      "method": "HEAD",
+      "outcome": "UNCONFIRMED_OR_RESTRICTED",
+      "reason": "<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+    },
+    "https://packages.microsoft.com/": {
+      "method": "HEAD",
+      "outcome": "UNCONFIRMED_OR_RESTRICTED",
+      "reason": "<urlopen error [WinError 10061] No connection could be made because the target machine actively refused it>"
+    }
+  },
+  "tee": {
+    "classification": "TEE_AVAILABILITY_UNCONFIRMED",
+    "sgx": "Not established; CPU-specific SGX support not demonstrated, no runtime execution or quote tested",
+    "tdx": "Not supported by observed second-generation Xeon model",
+    "sev_snp": "Not supported by observed Intel CPU",
+    "actual_hardware_execution": false,
+    "genuine_attestation_demonstrated": false,
+    "simulation": "Not implemented or installed; future functional-only option requiring approval"
+  },
+  "unconfirmed": [
+    "Physical core/socket count",
+    "Installed DIMM total",
+    "GPU/VRAM/driver",
+    "Storage devices/media",
+    "Firmware virtualization/SGX status",
+    "Runtime instruction exposure",
+    "Hyper-V feature/host virtualization status",
+    "WSL distributions",
+    "Hardware TEE execution/attestation",
+    "Non-PATH tools and unregistered SDK installations",
+    "Third-party sync configuration"
+  ]
+}

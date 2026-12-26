@@ -1,0 +1,89 @@
+{
+  "status": "PASS",
+  "observation_class": "DEVELOPMENT_ONLY",
+  "formal_trials_executed": 0,
+  "checks": {
+    "catalog_and_partition_pairing": {
+      "status": "PASS",
+      "experiments": 20,
+      "trial_slots": 2178,
+      "warmup_slots": 77,
+      "RQ4_measured_scalability": 180
+    },
+    "tpv-6-5": {
+      "status": "PASS",
+      "N": 6,
+      "NS": 5,
+      "primary_evaluations": 1,
+      "sequential_ingress": true,
+      "distinct_recipient_keys_and_CIDs": true,
+      "recipient_pipeline_overlap": true,
+      "runtime_bytes": 4430,
+      "receipts": 18,
+      "logical_puts": 11,
+      "logical_gets": 11,
+      "all_IPFS_integrity_checks": true
+    },
+    "tpv-30-1": {
+      "status": "PASS",
+      "N": 30,
+      "NS": 1,
+      "primary_evaluations": 1,
+      "sequential_ingress": true,
+      "distinct_recipient_keys_and_CIDs": true,
+      "recipient_pipeline_overlap": false,
+      "runtime_bytes": 4430,
+      "receipts": 62,
+      "logical_puts": 31,
+      "logical_gets": 31,
+      "all_IPFS_integrity_checks": true
+    },
+    "final_HDVS_instrumentation": {
+      "status": "PASS",
+      "concurrent_recipients": 2,
+      "aggregate_gets_per_recipient": 1,
+      "python_profiler_disabled": true,
+      "completion_timestamp_matches_verifier_event": true,
+      "default_batch": [
+        6
+      ],
+      "receipts": 52,
+      "logical_puts": 2,
+      "logical_gets": 13,
+      "all_IPFS_integrity_checks": true
+    },
+    "legacy_MOCV": {
+      "status": "PASS",
+      "dependency_root": "archive/implementations/pre_phase4_6C",
+      "receipts": 37,
+      "logical_puts": 12,
+      "logical_gets": 18,
+      "all_IPFS_integrity_checks": true
+    },
+    "legacy_TPV-V": {
+      "status": "PASS",
+      "dependency_root": "archive/implementations/pre_phase4_6C",
+      "receipts": 40,
+      "logical_puts": 7,
+      "logical_gets": 15,
+      "all_IPFS_integrity_checks": true
+    },
+    "lightweight_child_environment": {
+      "status": "PASS"
+    },
+    "retry_selection_and_lossless_export": {
+      "status": "PASS",
+      "failed_attempt_retained": true,
+      "selected_samples": 1,
+      "development_in_formal_export": 0,
+      "type7_statistics_verified": true,
+      "large_integer_and_money_readback": true
+    },
+    "architecture_freeze": {
+      "status": "PASS",
+      "unchanged_files": 77,
+      "changed_files": []
+    }
+  },
+  "limitations": "Limited endpoint/measurement checks only; see matrix for blocked or unverified formal adapters."
+}

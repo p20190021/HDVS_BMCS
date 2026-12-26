@@ -1,0 +1,7 @@
+trial_id,participant_index,task_scenario,sensing_obligation_wei_exact_text,additional_liability_wei_exact_text,verification_tariff_wei_exact_text,liability_wei_exact_text,source_record_reference,ordinary_sensing_wei_exact_text,plotted_total_wei_exact_text
+RQ1.3-financial-E2-c0-HDVS-i0,1,honest,4005000,0,0,4005000,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS\RQ1.3-financial-E2-c0-HDVS-i0\attempt-001\financial_audit.json,4005000,4005000
+RQ1.3-financial-E2-c0-HDVS-i0,2,honest,4005000,0,0,4005000,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS\RQ1.3-financial-E2-c0-HDVS-i0\attempt-001\financial_audit.json,4005000,4005000
+RQ1.3-financial-E2-c0-HDVS-i0,3,honest,4005000,0,0,4005000,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS\RQ1.3-financial-E2-c0-HDVS-i0\attempt-001\financial_audit.json,4005000,4005000
+RQ1.3-financial-E2-c1-HDVS-i0,1,corrected,4005000,0,0,4005000,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS\RQ1.3-financial-E2-c1-HDVS-i0\attempt-001\financial_audit.json,4005000,4005000
+RQ1.3-financial-E2-c1-HDVS-i0,2,corrected,5670000,1665000,50000,5720000,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS\RQ1.3-financial-E2-c1-HDVS-i0\attempt-001\financial_audit.json,4005000,5720000
+RQ1.3-financial-E2-c1-HDVS-i0,3,corrected,4005000,0,0,4005000,results\formal\phase4_7-v0.9\HDVS_BMCS\HDVS\RQ1.3-financial-E2-c1-HDVS-i0\attempt-001\financial_audit.json,4005000,4005000

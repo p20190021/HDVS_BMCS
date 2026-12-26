@@ -1,0 +1,22 @@
+{
+  "command": [
+    "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/toolchains/cargo-v6/bin/cargo",
+    "+1.91.1",
+    "build",
+    "--locked",
+    "--release",
+    "-p",
+    "nitro-attest-cli",
+    "--no-default-features",
+    "--features",
+    "sp1",
+    "-j",
+    "4"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 288.4944467759999,
+  "peak_rss_tree_sum_bytes": 3261480960,
+  "minimum_wsl_mem_available": 45633277952,
+  "stopped_reason": null,
+  "memory_method": "2-second /proc process-tree RSS sum; shared pages may be counted more than once"
+}

@@ -1,0 +1,23 @@
+	Command being timed: "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/guest-execute-v6 /local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v6/crates/sp1-methods/elf/sp1-verifier.elf local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/native/attestation_2.input.prefix1.abi local-home/HDVS_Workspace/HDVS_BMCS_V4E/zkp_attestation/artifacts/za1/guest-v6 attestation_2"
+	User time (seconds): 31.28
+	System time (seconds): 0.52
+	Percent of CPU this job got: 273%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.64
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 669448
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 36692
+	Minor (reclaiming a frame) page faults: 35967
+	Voluntary context switches: 1124
+	Involuntary context switches: 39
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

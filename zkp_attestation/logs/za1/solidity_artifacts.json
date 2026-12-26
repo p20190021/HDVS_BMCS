@@ -1,0 +1,304 @@
+[
+  {
+    "version": "v5",
+    "contract": "NitroEnclaveVerifier",
+    "artifact": "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/solidity-v5/out/NitroEnclaveVerifier.sol/NitroEnclaveVerifier.json",
+    "artifact_sha256": "90cf1805b1b2c370119270eb3ef3c68c946a02b03226cffcd592834c34947fb8",
+    "compiler": {
+      "version": "0.8.27+commit.40a35a09"
+    },
+    "settings": {
+      "remappings": [
+        "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+        "@risc0-ethereum/=lib/risc0-ethereum/contracts/src/",
+        "@risc0/=lib/risc0-ethereum/contracts/src/",
+        "@solady/=lib/solady/src/",
+        "@sp1-contracts/=lib/sp1-contracts/contracts/src/",
+        "forge-std/=lib/forge-std/src/",
+        "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+        "openzeppelin/=lib/openzeppelin-contracts/",
+        "risc0-ethereum/=lib/risc0-ethereum/contracts/src/",
+        "solady/=lib/solady/src/",
+        "sp1-contracts/=lib/sp1-contracts/"
+      ],
+      "optimizer": {
+        "enabled": true,
+        "runs": 200
+      },
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "compilationTarget": {
+        "src/NitroEnclaveVerifier.sol": "NitroEnclaveVerifier"
+      },
+      "evmVersion": "prague",
+      "libraries": {}
+    },
+    "creation_bytes": 13431,
+    "runtime_bytes": 12886,
+    "link_references": {},
+    "runtime_link_references": {},
+    "constructor": [
+      {
+        "type": "constructor",
+        "inputs": [
+          {
+            "name": "_owner",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "_maxTimeDiff",
+            "type": "uint64",
+            "internalType": "uint64"
+          },
+          {
+            "name": "_initializeTrustedCerts",
+            "type": "bytes32[]",
+            "internalType": "bytes32[]"
+          }
+        ],
+        "stateMutability": "nonpayable"
+      }
+    ],
+    "creation_sha256": "89697c80f514dcd80c1d7f40a6096e4fae036f7496112b90d2a521564fb5561e",
+    "runtime_sha256": "ad576154567060ee7117ebacbc2bf772d83454eefe55c94eacd5ab7ea650fed7"
+  },
+  {
+    "version": "v5",
+    "contract": "SP1Verifier",
+    "artifact": "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/solidity-v5/out/SP1VerifierGroth16.sol/SP1Verifier.json",
+    "artifact_sha256": "89748d1639871510836d7faedd0b5256362decf602ea29473d4b916f11752359",
+    "compiler": {
+      "version": "0.8.27+commit.40a35a09"
+    },
+    "settings": {
+      "remappings": [
+        "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+        "@risc0-ethereum/=lib/risc0-ethereum/contracts/src/",
+        "@risc0/=lib/risc0-ethereum/contracts/src/",
+        "@solady/=lib/solady/src/",
+        "@sp1-contracts/=lib/sp1-contracts/contracts/src/",
+        "forge-std/=lib/forge-std/src/",
+        "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+        "openzeppelin/=lib/openzeppelin-contracts/",
+        "risc0-ethereum/=lib/risc0-ethereum/contracts/src/",
+        "solady/=lib/solady/src/",
+        "sp1-contracts/=lib/sp1-contracts/"
+      ],
+      "optimizer": {
+        "enabled": true,
+        "runs": 200
+      },
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "compilationTarget": {
+        "lib/sp1-contracts/contracts/src/v5.0.0/SP1VerifierGroth16.sol": "SP1Verifier"
+      },
+      "evmVersion": "prague",
+      "libraries": {}
+    },
+    "creation_bytes": 6155,
+    "runtime_bytes": 6127,
+    "link_references": {},
+    "runtime_link_references": {},
+    "constructor": [],
+    "creation_sha256": "1f709565baa6480db20c7e4a742c1e482b6a33d9a695ece49baa560799b141c6",
+    "runtime_sha256": "88a0134ace7a4fd689892c34991095027170f93657b98b1d34638b8817c71500"
+  },
+  {
+    "version": "v5",
+    "contract": "INitroEnclaveVerifier",
+    "artifact": "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/solidity-v5/out/INitroEnclaveVerifier.sol/INitroEnclaveVerifier.json",
+    "artifact_sha256": "d7dd08de13d75cf09411b7121279ebda94acc246c261c18a77f759add781edb0",
+    "compiler": {
+      "version": "0.8.27+commit.40a35a09"
+    },
+    "settings": {
+      "remappings": [
+        "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+        "@risc0-ethereum/=lib/risc0-ethereum/contracts/src/",
+        "@risc0/=lib/risc0-ethereum/contracts/src/",
+        "@solady/=lib/solady/src/",
+        "@sp1-contracts/=lib/sp1-contracts/contracts/src/",
+        "forge-std/=lib/forge-std/src/",
+        "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+        "openzeppelin/=lib/openzeppelin-contracts/",
+        "risc0-ethereum/=lib/risc0-ethereum/contracts/src/",
+        "solady/=lib/solady/src/",
+        "sp1-contracts/=lib/sp1-contracts/"
+      ],
+      "optimizer": {
+        "enabled": true,
+        "runs": 200
+      },
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "compilationTarget": {
+        "src/interfaces/INitroEnclaveVerifier.sol": "INitroEnclaveVerifier"
+      },
+      "evmVersion": "prague",
+      "libraries": {}
+    },
+    "creation_bytes": 0,
+    "runtime_bytes": 0,
+    "link_references": {},
+    "runtime_link_references": {},
+    "constructor": [],
+    "creation_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runtime_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "version": "v6",
+    "contract": "NitroEnclaveVerifier",
+    "artifact": "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/solidity-v6/out/NitroEnclaveVerifier.sol/NitroEnclaveVerifier.json",
+    "artifact_sha256": "08f6ce97ec3ead6cbb0706a59bc0d4b616799716fdd619f17ff4d399dbb2957a",
+    "compiler": {
+      "version": "0.8.27+commit.40a35a09"
+    },
+    "settings": {
+      "remappings": [
+        "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+        "@risc0-ethereum/=lib/risc0-ethereum/contracts/src/",
+        "@risc0/=lib/risc0-ethereum/contracts/src/",
+        "@solady/=lib/solady/src/",
+        "@sp1-contracts/=lib/sp1-contracts/contracts/src/",
+        "forge-std/=lib/forge-std/src/",
+        "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+        "openzeppelin/=lib/openzeppelin-contracts/",
+        "risc0-ethereum/=lib/risc0-ethereum/contracts/src/",
+        "solady/=lib/solady/src/",
+        "sp1-contracts/=lib/sp1-contracts/"
+      ],
+      "optimizer": {
+        "enabled": true,
+        "runs": 200
+      },
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "compilationTarget": {
+        "src/NitroEnclaveVerifier.sol": "NitroEnclaveVerifier"
+      },
+      "evmVersion": "prague",
+      "libraries": {}
+    },
+    "creation_bytes": 13431,
+    "runtime_bytes": 12886,
+    "link_references": {},
+    "runtime_link_references": {},
+    "constructor": [
+      {
+        "type": "constructor",
+        "inputs": [
+          {
+            "name": "_owner",
+            "type": "address",
+            "internalType": "address"
+          },
+          {
+            "name": "_maxTimeDiff",
+            "type": "uint64",
+            "internalType": "uint64"
+          },
+          {
+            "name": "_initializeTrustedCerts",
+            "type": "bytes32[]",
+            "internalType": "bytes32[]"
+          }
+        ],
+        "stateMutability": "nonpayable"
+      }
+    ],
+    "creation_sha256": "89697c80f514dcd80c1d7f40a6096e4fae036f7496112b90d2a521564fb5561e",
+    "runtime_sha256": "ad576154567060ee7117ebacbc2bf772d83454eefe55c94eacd5ab7ea650fed7"
+  },
+  {
+    "version": "v6",
+    "contract": "SP1Verifier",
+    "artifact": "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/solidity-v6/out/SP1VerifierGroth16.sol/SP1Verifier.json",
+    "artifact_sha256": "dd716151934c4ab3b4c1d9dea5e822db2d80c62de7b21ce3a093af1ff1515491",
+    "compiler": {
+      "version": "0.8.27+commit.40a35a09"
+    },
+    "settings": {
+      "remappings": [
+        "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+        "@risc0-ethereum/=lib/risc0-ethereum/contracts/src/",
+        "@risc0/=lib/risc0-ethereum/contracts/src/",
+        "@solady/=lib/solady/src/",
+        "@sp1-contracts/=lib/sp1-contracts/contracts/src/",
+        "forge-std/=lib/forge-std/src/",
+        "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+        "openzeppelin/=lib/openzeppelin-contracts/",
+        "risc0-ethereum/=lib/risc0-ethereum/contracts/src/",
+        "solady/=lib/solady/src/",
+        "sp1-contracts/=lib/sp1-contracts/"
+      ],
+      "optimizer": {
+        "enabled": true,
+        "runs": 200
+      },
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "compilationTarget": {
+        "lib/sp1-contracts/contracts/src/v6.1.0/SP1VerifierGroth16.sol": "SP1Verifier"
+      },
+      "evmVersion": "prague",
+      "libraries": {}
+    },
+    "creation_bytes": 6756,
+    "runtime_bytes": 6728,
+    "link_references": {},
+    "runtime_link_references": {},
+    "constructor": [],
+    "creation_sha256": "7217eb725714f142fb0a8e6a20d90417f266bc23532a0ae9bf39b941ef2243de",
+    "runtime_sha256": "377fea0eabeadfe39e9584d3c6526f7768bf315ef1114666f5aa3b06fdf60064"
+  },
+  {
+    "version": "v6",
+    "contract": "INitroEnclaveVerifier",
+    "artifact": "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/build/solidity-v6/out/INitroEnclaveVerifier.sol/INitroEnclaveVerifier.json",
+    "artifact_sha256": "425366da43e2f0807837fb1cede3fc43bc0b0d87468fbffd7097759c7dcf7985",
+    "compiler": {
+      "version": "0.8.27+commit.40a35a09"
+    },
+    "settings": {
+      "remappings": [
+        "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+        "@risc0-ethereum/=lib/risc0-ethereum/contracts/src/",
+        "@risc0/=lib/risc0-ethereum/contracts/src/",
+        "@solady/=lib/solady/src/",
+        "@sp1-contracts/=lib/sp1-contracts/contracts/src/",
+        "forge-std/=lib/forge-std/src/",
+        "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+        "openzeppelin/=lib/openzeppelin-contracts/",
+        "risc0-ethereum/=lib/risc0-ethereum/contracts/src/",
+        "solady/=lib/solady/src/",
+        "sp1-contracts/=lib/sp1-contracts/"
+      ],
+      "optimizer": {
+        "enabled": true,
+        "runs": 200
+      },
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "compilationTarget": {
+        "src/interfaces/INitroEnclaveVerifier.sol": "INitroEnclaveVerifier"
+      },
+      "evmVersion": "prague",
+      "libraries": {}
+    },
+    "creation_bytes": 0,
+    "runtime_bytes": 0,
+    "link_references": {},
+    "runtime_link_references": {},
+    "constructor": [],
+    "creation_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runtime_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

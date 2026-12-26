@@ -1,0 +1,8 @@
+configuration,NRP,NDP,paired_n,increment_min,increment_median,increment_max,extra_calldata_bytes,source
+RQ3-scalability-c0,6,50,1,6725,6725,6725,160,functionality_matched_gas_supplement/Pairs.json; pair IDs 0
+RQ3-scalability-c1,6,250,2,6715,6726.0,6737,160,"functionality_matched_gas_supplement/Pairs.json; pair IDs 1,8"
+RQ3-scalability-c2,6,1000,1,6737,6737,6737,160,functionality_matched_gas_supplement/Pairs.json; pair IDs 2
+RQ3-scalability-c3,12,250,1,6715,6715,6715,160,functionality_matched_gas_supplement/Pairs.json; pair IDs 3
+RQ3-scalability-c4,18,250,1,6737,6737,6737,160,functionality_matched_gas_supplement/Pairs.json; pair IDs 4
+RQ3-scalability-c5,24,250,1,6703,6703,6703,160,functionality_matched_gas_supplement/Pairs.json; pair IDs 5
+RQ3-scalability-c6,30,250,2,6703,6709.0,6715,160,"functionality_matched_gas_supplement/Pairs.json; pair IDs 6,7"

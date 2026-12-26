@@ -1,0 +1,205 @@
+2026-11-27T21:06:56+00:00
+uid=0(root) gid=0(root) groups=0(root)
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.4 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+Linux LUT11048 5.15.153.1-microsoft-standard-WSL2 #1 SMP Fri Mar 29 23:14:13 UTC 2024 x86_64 x86_64 x86_64 GNU/Linux
+Architecture:                       x86_64
+CPU op-mode(s):                     32-bit, 64-bit
+Address sizes:                      46 bits physical, 48 bits virtual
+Byte Order:                         Little Endian
+CPU(s):                             64
+On-line CPU(s) list:                0-63
+Vendor ID:                          GenuineIntel
+Model name:                         Intel(R) Xeon(R) Silver 4216 CPU @ 2.10GHz
+CPU family:                         6
+Model:                              85
+Thread(s) per core:                 2
+Core(s) per socket:                 32
+Socket(s):                          1
+Stepping:                           7
+BogoMIPS:                           4190.16
+Flags:                              fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ss ht syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon rep_good nopl xtopology tsc_reliable nonstop_tsc cpuid pni pclmulqdq vmx ssse3 fma cx16 pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm abm 3dnowprefetch invpcid_single ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow vnmi ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid avx512f avx512dq rdseed adx smap clflushopt clwb avx512cd avx512bw avx512vl xsaveopt xsavec xgetbv1 xsaves avx512_vnni md_clear flush_l1d arch_capabilities
+Virtualization:                     VT-x
+Hypervisor vendor:                  Microsoft
+Virtualization type:                full
+L1d cache:                          1 MiB (32 instances)
+L1i cache:                          1 MiB (32 instances)
+L2 cache:                           32 MiB (32 instances)
+L3 cache:                           22 MiB (1 instance)
+Vulnerability Gather data sampling: Unknown: Dependent on hypervisor status
+Vulnerability Itlb multihit:        KVM: Mitigation: VMX disabled
+Vulnerability L1tf:                 Not affected
+Vulnerability Mds:                  Not affected
+Vulnerability Meltdown:             Not affected
+Vulnerability Mmio stale data:      Mitigation; Clear CPU buffers; SMT Host state unknown
+Vulnerability Retbleed:             Mitigation; Enhanced IBRS
+Vulnerability Spec rstack overflow: Not affected
+Vulnerability Spec store bypass:    Mitigation; Speculative Store Bypass disabled via prctl and seccomp
+Vulnerability Spectre v1:           Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:           Mitigation; Enhanced IBRS, IBPB conditional, RSB filling, PBRSB-eIBRS SW sequence
+Vulnerability Srbds:                Not affected
+Vulnerability Tsx async abort:      Mitigation; TSX disabled
+               total        used        free      shared  buff/cache   available
+Mem:     49780002816  1490489344 48445988864     3137536   350298112 48289513472
+Swap:    12884901888           0 12884901888
+NAME     TYPE             SIZE USED PRIO
+/dev/sdb partition 12884901888    0   -2
+Filesystem         1B-blocks          Used     Available Use% Mounted on
+/dev/sdc       1081101176832   18945822720 1007162998784   2% /
+/dev/sdc       1081101176832   18945822720 1007162998784   2% /
+C:\            1919083868160 1458940669952  460143198208  77% /mnt/c
+27:misc:/
+26:rdma:/
+25:hugetlb:/
+24:net_prio:/
+23:perf_event:/
+22:net_cls:/
+21:freezer:/
+20:blkio:/
+19:cpuacct:/
+18:cpuset:/
+15:name=systemd:/init.scope
+12:pids:/init.scope
+6:devices:/init.scope
+5:memory:/init.scope
+2:cpu:/
+0::/init.scope
+/sys/fs/cgroup/memory/memory.limit_in_bytes: 9223372036854771712
+/sys/fs/cgroup/memory/init.scope/memory.limit_in_bytes: 9223372036854771712
+/sys/fs/cgroup/cpu/cpu.cfs_quota_us: -1
+/sys/fs/cgroup/cpu/cpu.cfs_period_us: 100000
+/sys/fs/cgroup/cpuset/cpuset.cpus: 0-63
+your 131072x1 screen size is bogus. expect trouble
+    PID COMMAND           RSS %CPU
+    159 snapd           43788 10.3
+    182 unattended-upgr 22468  5.8
+    163 wsl-pro-service 18012  4.9
+      1 systemd         12928  9.7
+     51 systemd-journal 12552  4.0
+    129 systemd-resolve 11880  4.8
+    160 systemd-logind   8220  3.6
+    130 systemd-timesyn  6660  3.2
+    252 systemd-timedat  6596  5.2
+     74 systemd-udevd    6112  6.1
+    177 rsyslogd         5144  1.8
+    153 dbus-daemon      5112  1.2
+    112 (udev-worker)    4896  0.0
+    114 (udev-worker)    4560  0.0
+    111 (udev-worker)    4452  0.5
+    118 (udev-worker)    4324  0.0
+    119 (udev-worker)    4320  0.5
+    300 login            4104  0.0
+    344 ps               3828  0.0
+/local-home/.cargo/bin:
+total 20628
+lrwxrwxrwx 1 root root        6 Oct 17 21:53 cargo -> rustup
+lrwxrwxrwx 1 root root        6 Oct 17 21:53 cargo-clippy -> rustup
+lrwxrwxrwx 1 root root        6 Oct 17 21:53 cargo-fmt -> rustup
+lrwxrwxrwx 1 root root        6 Oct 17 21:53 cargo-miri -> rustup
+lrwxrwxrwx 1 root root       85 Oct 17 21:55 cargo-risczero -> /local-home/.risc0/extensions/v3.0.6-cargo-risczero-x86_64-unknown-linux-gnu/cargo-risczero
+lrwxrwxrwx 1 root root        6 Oct 17 21:53 clippy-driver -> rustup
+lrwxrwxrwx 1 root root       75 Oct 17 21:55 r0vm -> /local-home/.risc0/extensions/v3.0.6-cargo-risczero-x86_64-unknown-linux-gnu/r0vm
+lrwxrwxrwx 1 root root        6 Oct 17 21:53 rls -> rustup
+lrwxrwxrwx 1 root root        6 Oct 17 21:53 rust-analyzer -> rustup
+lrwxrwxrwx 1 root root        6 Oct 17 21:53 rust-gdb -> rustup
+lrwxrwxrwx 1 root root        6 Oct 17 21:53 rust-gdbgui -> rustup
+lrwxrwxrwx 1 root root        6 Oct 17 21:53 rust-lldb -> rustup
+lrwxrwxrwx 1 root root        6 Oct 17 21:53 rustc -> rustup
+lrwxrwxrwx 1 root root        6 Oct 17 21:53 rustdoc -> rustup
+lrwxrwxrwx 1 root root        6 Oct 17 21:53 rustfmt -> rustup
+-rwxr-xr-x 1 root root 21113232 Oct 17 21:53 rustup
+
+/local-home/.rustup/toolchains:
+total 8
+lrwxrwxrwx 1 root root   61 Oct 17 21:55 risc0 -> /local-home/.risc0/toolchains/v1.97.0-rust-x86_64-unknown-linux-gnu
+drwxr-xr-x 7 root root 4096 Oct 17 21:53 stable-x86_64-unknown-linux-gnu
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Ubuntu clang version 18.1.3 (1ubuntu1)
+cmake version 3.28.3
+GNU Make 4.3
+1.8.1
+Python 3.12.3
+git version 2.43.0
+curl 8.5.0 (x86_64-pc-linux-gnu) libcurl/8.5.0 OpenSSL/3.0.13 zlib/1.3 brotli/1.1.0 zstd/1.5.5 libidn2/2.3.7 libpsl/0.21.2 (+libidn2/2.3.7) libssh/0.10.6/openssl/zlib nghttp2/1.59.0 librtmp/2.3 OpenLDAP/2.6.10
+rustup 1.29.1 (d95a37b6a 2026-08-13)
+info: This is the version for the rustup toolchain manager, not the rustc compiler.
+info: the currently active `rustc` version is `rustc 1.99.1 (58cf8f9c3 2026-10-13)`
+rustc 1.99.1 (58cf8f9c3 2026-10-13)
+cargo 1.99.1 (5f94df478 2026-08-27)
+3.0.13
+Fri Nov 27 23:06:57 2026       
++---------------------------------------------------------------------------------------+
+| NVIDIA-SMI 530.30.02              Driver Version: 531.14       CUDA Version: 12.1     |
+|-----------------------------------------+----------------------+----------------------+
+| GPU  Name                  Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf            Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                                         |                      |               MIG M. |
+|=========================================+======================+======================|
+|   0  NVIDIA RTX A5000                On | 00000000:3B:00.0 Off |                  Off |
+| 30%   33C    P0               62W / 230W|    979MiB / 24564MiB |      0%      Default |
+|                                         |                      |                  N/A |
++-----------------------------------------+----------------------+----------------------+
+                                                                                         
++---------------------------------------------------------------------------------------+
+| Processes:                                                                            |
+|  GPU   GI   CI        PID   Type   Process name                            GPU Memory |
+|        ID   ID                                                             Usage      |
+|=======================================================================================|
+|    0   N/A  N/A        24      G   /Xwayland                                 N/A      |
++---------------------------------------------------------------------------------------+
+etag: "f6cf5d0766fa15b94ddd5e362451d39e"
+x-amz-version-id: 5QBI.F2zbHCPBc.tBxw.QmkUXSLoG4Q9
+content-type: binary/octet-stream
+x-amz-server-side-encryption: AES256
+x-amz-storage-class: INTELLIGENT_TIERING
+accept-ranges: bytes
+age: 1
+date: Fri, 27 Nov 2026 21:06:59 GMT
+via: 1.1 varnish
+x-served-by: cache-hel1410026-HEL
+x-cache: MISS
+x-cache-hits: 0
+x-timer: S1795813618.283658,VS0,VE1543
+content-length: 1033721
+
+last-modified: Tue, 12 Mar 2024 07:31:15 GMT
+etag: "652b69f181634dbf60fc8c3ec9f776e5"
+x-amz-version-id: oJr.VPzoI2MIgYxW8Lam7ayZJlnQq_9z
+content-type: application/octet-stream
+x-amz-server-side-encryption: AES256
+accept-ranges: bytes
+date: Fri, 27 Nov 2026 21:06:59 GMT
+via: 1.1 varnish
+age: 1350
+x-served-by: cache-hel1410021-HEL
+x-cache: HIT
+x-cache-hits: 29
+x-timer: S1795813620.927528,VS0,VE0
+content-length: 76
+
+x-frame-options: deny
+x-content-type-options: nosniff
+x-xss-protection: 0
+referrer-policy: origin-when-cross-origin, strict-origin-when-cross-origin
+content-security-policy: default-src 'none'
+server: github.com
+accept-ranges: bytes
+x-ratelimit-limit: 60
+x-ratelimit-remaining: 59
+x-ratelimit-used: 1
+x-ratelimit-resource: core
+x-ratelimit-reset: 1795817220
+x-github-request-id: CC0E:51161:4F4B9E3:76DB7FC:6B09F0F4
+x-github-edge-region: fra
+

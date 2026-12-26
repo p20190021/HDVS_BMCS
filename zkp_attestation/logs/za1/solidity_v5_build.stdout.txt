@@ -1,0 +1,16 @@
+Unable to resolve imports:
+      "../lib/openzeppelin-contracts/contracts/access/Ownable.sol" in "/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/lib/sp1-contracts/contracts/src/SP1VerifierGateway.sol"
+with remappings:
+      @risc0/=/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/lib/risc0-ethereum/contracts/src/
+      @solady/=/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/lib/solady/src/
+      @sp1-contracts/=/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/lib/sp1-contracts/contracts/src/
+      @risc0-ethereum/=/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/lib/risc0-ethereum/contracts/src/
+      openzeppelin/=/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/lib/openzeppelin-contracts/
+      @openzeppelin/contracts/=/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/lib/openzeppelin-contracts/contracts/
+      forge-std/=/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/lib/forge-std/src/
+      openzeppelin-contracts/=/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/lib/openzeppelin-contracts/
+      risc0-ethereum/=/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/lib/risc0-ethereum/contracts/src/
+      solady/=/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/lib/solady/src/
+      sp1-contracts/=/local-home/hdvs-bmcs-v4e-zkp-attestation/za1/upstream/automata-v5/contracts/lib/sp1-contracts/
+Compiling 52 files with Solc 0.8.27
+Solc 0.8.27 finished in 152.21ms

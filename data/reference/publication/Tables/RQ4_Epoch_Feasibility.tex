@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering\small
+\setlength{\tabcolsep}{3.5pt}
+\caption{Fixed-total epoch schedules: feasibility and evidence submission.}
+\label{tab:rq4-epoch}
+\begin{tabular}{rrlrrrrl}
+\hline
+$N_E$ & Values/epoch & Path & Completed & First use (s) & Gas ($\times10^6$) & Transactions & Outcome \\
+\hline
+1 & 1000 & HDVS-BMCS & 10/10 & 1.404 & 0.987513 & 1 & Pass \\
+1 & 1000 & MOCV & 0/10 & \textemdash & 0.901104 & 6 & Gas-cap failure \\
+5 & 200 & HDVS-BMCS & 10/10 & 1.276 & 4.937510 & 5 & Pass \\
+5 & 200 & MOCV & 10/10 & 6.436 & 4.505892 & 30 & Pass \\
+10 & 100 & HDVS-BMCS & 10/10 & 1.300 & 9.875091 & 10 & Pass \\
+10 & 100 & MOCV & 10/10 & 4.367 & 9.011874 & 60 & Pass \\
+20 & 50 & HDVS-BMCS & 10/10 & 1.332 & 19.750126 & 20 & Pass \\
+20 & 50 & MOCV & 10/10 & 3.405 & 18.023724 & 120 & Pass \\
+\hline
+\end{tabular}
+\par\smallskip\begin{minipage}{0.98\textwidth}\small
+$N_{RP}=6$, $N_S=1$, total 1,000 values/publisher, ten independent tasks per path/schedule. First use is actual first-epoch post-collection processing, not sensing/collection time. Costs sum actual chronological evidence submissions. All ten MOCV $N_E=1$ validations fail at the imposed 16,777,216-gas transaction cap; utilization time is unavailable. Their displayed submission gas/counts were successfully incurred before failure. The higher observed HDVS submission gas is preserved; its submissions include publisher-signature and evidence-binding checks. Neither these totals nor their difference isolate pure authentication gas. Validation/reconstruction, secondary verification and settlement are excluded from submission. No virtual sensing horizon is included.
+\end{minipage}
+\end{table*}

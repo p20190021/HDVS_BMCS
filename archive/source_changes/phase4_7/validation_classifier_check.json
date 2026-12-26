@@ -1,0 +1,18 @@
+{
+  "MOCV": {
+    "status": "PASS",
+    "actual_validation_receipts": 1,
+    "gas_used": 1627574
+  },
+  "TPV-V": {
+    "status": "PASS",
+    "actual_validation_receipts": 1,
+    "gas_used": 162763
+  },
+  "HDVS-M": {
+    "status": "PASS",
+    "actual_validation_receipts": 2,
+    "gas_used": 572359
+  },
+  "scope": "DEVELOPMENT_ONLY retained-record classifier and syntax check; no new workflow execution"
+}

@@ -1,0 +1,8 @@
+{
+  "experiment": "RQ2.3-attestation",
+  "warmup": false,
+  "status": "PASS",
+  "utc_start_ns": 1797129986639342300,
+  "utc_end_ns": 1797130025760767300,
+  "elapsed_seconds": 39.121420699870214
+}

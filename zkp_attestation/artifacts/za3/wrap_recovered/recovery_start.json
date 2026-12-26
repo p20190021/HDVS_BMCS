@@ -1,0 +1,9 @@
+{
+  "circuit_version": "v6.1.0",
+  "only_groth16_wrapping": true,
+  "proof_generated": false,
+  "sdk": "6.1.0",
+  "source": "original worker-bounded Gnark witness",
+  "witness_bytes": 2802334,
+  "witness_sha256": "b966e3078b43bbee4354a3d7dd5364768b496fef94174b1c51e772f35f58372a"
+}

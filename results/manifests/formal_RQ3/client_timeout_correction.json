@@ -1,0 +1,8 @@
+{
+  "scope": "orchestrator and isolated baseline process HTTP client wait budget only",
+  "old_timeout_seconds": 10,
+  "new_timeout_seconds": 600,
+  "timing_intervals_not_shortened": true,
+  "failed_warmup_retained": true,
+  "no_contract_or_methodology_change": true
+}
