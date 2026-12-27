@@ -107,5 +107,46 @@
     "public_assets_manifest": "data/assets.json",
     "local_fetch_check": "PASS: existing CLI verified all three separate archives without the optional complete ZIP",
     "planned_git_file_visibility_check": "PASS: no required included file ignored; no local-only/archive/cache file exposed"
+  },
+  "historical_record_context": {
+    "record_type": "Historical verification snapshot",
+    "external_publication_scope": "The existing external_publication value NOT_PERFORMED describes publication status at the time of the verification recorded here. It does not describe the current GitHub repository, tag or release state.",
+    "preservation": "Original verification statuses, conditions, experimental outcomes and any recorded timestamps are retained unchanged."
+  },
+  "historical_authorization_provenance": {
+    "preservation_reason": "All six approval records are integrity-bound by released_sha256 entries in documentation/redaction_ledger.json. Their exact bytes and original authorization_source values are retained. The neutral descriptions below explain the provenance without rewriting the historical records.",
+    "dependency_scope": "Reproduction does not read authorization_source. Historical processing and runner checks consume the existing runner_source_sha256, catalog_sha256 and freeze_sha256 fields, which are unchanged. None of these six complete files is stored in the three public data archives or their nine distinct source snapshots.",
+    "records": [
+      {
+        "path": "results/manifests/formal_RQ1/approval.json",
+        "released_sha256": "b5ea792ca17718ec5645020faee373df91d317e3e2b02d42d54b79f0dbaa6309",
+        "authorization_provenance": "Recorded researcher authorization for RQ1 only. The recorded source identifier refers to private researcher-supplied authorization material; that material is not distributed with the artifact and is not required for reproduction."
+      },
+      {
+        "path": "results/manifests/formal_RQ1/approval.initial.json",
+        "released_sha256": "316489e084d50a579e518ec0598c1ca213322dd5e579fa7a5ffb12ba18f6859b",
+        "authorization_provenance": "Recorded researcher authorization for RQ1 only. The recorded source identifier refers to private researcher-supplied authorization material; that material is not distributed with the artifact and is not required for reproduction."
+      },
+      {
+        "path": "results/manifests/formal_RQ1/approval.before_fixture_correction.json",
+        "released_sha256": "259243b78301e9b6268e744206816fc9755ab22d43f27ad56aef91ca387d03a0",
+        "authorization_provenance": "Recorded researcher authorization for RQ1 only. The recorded source identifier refers to private researcher-supplied authorization material; that material is not distributed with the artifact and is not required for reproduction."
+      },
+      {
+        "path": "results/manifests/formal_RQ2/approval.json",
+        "released_sha256": "fa948e84e9c65234cb93e499ef3c2cd30291fc8ab299df962e29eb236ea4b84a",
+        "authorization_provenance": "Recorded researcher authorization for RQ2 only; 90 GDH + 30 evidence measured observations, 12 catalog warmups, historical attestation reuse only. The recorded source identifier refers to private researcher-supplied authorization material; that material is not distributed with the artifact and is not required for reproduction."
+      },
+      {
+        "path": "results/manifests/formal_RQ3/approval.json",
+        "released_sha256": "a320af82c2d119b045cc1c2cf81c200ff0ee94b9b03a13de5f4c75c9170190ab",
+        "authorization_provenance": "Recorded researcher authorization for RQ3 only: 280 scalability, 28 actual cap confirmations, 70 tasks/1400 epochs; 35 catalog warmups. The recorded source identifier refers to private researcher-supplied authorization material; that material is not distributed with the artifact and is not required for reproduction."
+      },
+      {
+        "path": "results/manifests/formal_RQ4/approval.json",
+        "released_sha256": "2fd64659a4b2fc49d4ac143e832a9dbf8830390b08427fcd2642fd52ea567e60",
+        "authorization_provenance": "Recorded researcher authorization for RQ4 only;180 scalability observations,80 chronological task paths,26 warmups,retained batching reference. The recorded source identifier refers to private researcher-supplied authorization material; that material is not distributed with the artifact and is not required for reproduction."
+      }
+    ]
   }
 }

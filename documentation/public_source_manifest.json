@@ -964,8 +964,8 @@
     "bytes": 271
   },
   "documentation/public_verification.json": {
-    "sha256": "09dba6e2de6331de66536bbb36255c79c3afd273a1c72d898d244b6dc7fc98d3",
-    "bytes": 5410
+    "sha256": "d84554a1ee35060dbdf211bda435617a0249f8df475e5c98d7b185815a9f0747",
+    "bytes": 9462
   },
   "documentation/redaction_ledger.json": {
     "sha256": "19f91d8badd28955e59922b954579e4edd3405e36ff9616873c5cf4e3102abfe",
@@ -1300,8 +1300,8 @@
     "bytes": 160
   },
   "README.md": {
-    "sha256": "b349f735c23f5f2321e91e68db1063324d3bd0bce743538423b9660f59a4d3fd",
-    "bytes": 20216
+    "sha256": "22070937206fee0a04323dea335f95b342c90b9ef54bb7bc0e3cd3d245797657",
+    "bytes": 15950
   },
   "reproduce.py": {
     "sha256": "c28574d0fd10e54167c000772afba5fa6660c821229c6157cb851cd114aec982",
